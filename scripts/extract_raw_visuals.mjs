@@ -954,6 +954,10 @@ async function main() {
   const unitEntries = new Map(); // unit_id -> debut entry
 
   for (const ch of selectedChapters) {
+    const chMids = [
+      ...(ch.missions || []).map(m => m.mission_id),
+      ...(ch.visual_plan?.recommended_screenshot_maps || []).map(m => m.mission_id),
+    ].filter(Boolean);
     for (const m of ch.visual_plan.recommended_screenshot_maps || []) {
       if (!mapEntries.has(m.mission_id)) mapEntries.set(m.mission_id, m);
     }
@@ -961,7 +965,7 @@ async function main() {
     for (const bucket of ['heroes', 'vehicles', 'aircraft', 'infantry', 'structures']) {
       for (const u of d[bucket] || []) {
         if (isGagUnit(u.id)) continue;
-        if (!unitEntries.has(u.id)) unitEntries.set(u.id, { ...u, bucket });
+        if (!unitEntries.has(u.id)) unitEntries.set(u.id, { ...u, bucket, _chapterMids: chMids });
       }
     }
   }
@@ -986,18 +990,46 @@ async function main() {
   }
 
   // 2B. Units
+  const mapIniCache = new Map();
+  const getMapIni = (mid) => {
+    if (!mid) return null;
+    if (mapIniCache.has(mid)) return mapIniCache.get(mid);
+    const mp = path.join(CACHE_ROOT, 'maps', mid, `${mid}.map`);
+    const parsed = fs.existsSync(mp) ? parseIniSections(fs.readFileSync(mp, 'latin1')) : null;
+    mapIniCache.set(mid, parsed);
+    return parsed;
+  };
+
   const unitPlan = new Map();
   if (!mapsOnly) {
     for (const [uid, u] of unitEntries.entries()) {
       const gt = gtUnits[uid] || {};
       const rSec = rulesIni.get(uid);
-      const imgKey = (rSec?.get('Image') || gt.image || u.visual?.image_key || uid).trim();
+      let mapUnitSec = null;
+      if (!rSec || (!rSec.get('Image') && !artIni.get(uid))) {
+        const candMids = [...new Set([...(u.first_seen_in_missions || []), ...(u._chapterMids || [])])];
+        for (const mid of candMids) {
+          const mIni = getMapIni(mid);
+          if (mIni && mIni.has(uid)) {
+            mapUnitSec = mIni.get(uid);
+            break;
+          }
+        }
+      }
+      const imgKey = (
+        rSec?.get('Image') ||
+        mapUnitSec?.get('Image') ||
+        gt.image ||
+        (u.visual?.image_key && u.visual.image_key !== uid ? u.visual.image_key : null) ||
+        uid
+      ).trim();
       const aSec = artIni.get(imgKey) || artIni.get(uid);
       const trueImg = (aSec?.get('Image') || imgKey).trim();
+      const effectiveRSec = rSec || mapUnitSec || rulesIni.get(trueImg) || rulesIni.get(imgKey);
       const isVoxel = /^yes|true$/i.test(aSec?.get('Voxel') || '') || Boolean(gt.voxel) || u.visual?.model_type === 'VXL';
-      const hasTurret = /^yes|true$/i.test(rSec?.get('Turret') || '');
-      const turretAnim = rSec?.get('TurretAnim')?.trim() || null;
-      const turretAnimIsVxl = /^yes|true$/i.test(rSec?.get('TurretAnimIsVoxel') || '');
+      const hasTurret = /^yes|true$/i.test(effectiveRSec?.get('Turret') || '');
+      const turretAnim = effectiveRSec?.get('TurretAnim')?.trim() || null;
+      const turretAnimIsVxl = /^yes|true$/i.test(effectiveRSec?.get('TurretAnimIsVoxel') || '');
       const activeAnim = aSec?.get('ActiveAnim')?.trim() || null;
       const activeAnim2 = aSec?.get('ActiveAnimTwo')?.trim() || null;
       const activeAnim3 = aSec?.get('ActiveAnimThree')?.trim() || null;
@@ -1014,7 +1046,7 @@ async function main() {
       const rawDir = path.join(uDir, 'raw');
       fs.mkdirSync(rawDir, { recursive: true });
 
-      const plan = { uid, u, gt, rSec, imgKey, trueImg, isVoxel, hasTurret, turretAnim, turretAnimIsVxl, activeAnim, activeAnim2, activeAnim3, specialAnim, idleAnim, superAnim, buildupName, bibName, turretOff, newTheater, cameoName, files: {} };
+      const plan = { uid, u, gt, rSec: effectiveRSec, imgKey, trueImg, isVoxel, hasTurret, turretAnim, turretAnimIsVxl, activeAnim, activeAnim2, activeAnim3, specialAnim, idleAnim, superAnim, buildupName, bibName, turretOff, newTheater, cameoName, files: {} };
       unitPlan.set(uid, plan);
 
       if (isVoxel) {
@@ -1224,12 +1256,13 @@ async function main() {
               fs.readFileSync(plan.files.vxl),
               fs.existsSync(plan.files.hva) ? fs.readFileSync(plan.files.hva) : null
             );
+            const vxlTurOff = plan.turretOff * 0.18;
             let turPts = [];
             if (plan.files.turVxl && fs.existsSync(plan.files.turVxl)) {
               turPts = gatherVxlPoints(
                 fs.readFileSync(plan.files.turVxl),
                 fs.existsSync(plan.files.turHva) ? fs.readFileSync(plan.files.turHva) : null,
-                [plan.turretOff, 0, 0]
+                [vxlTurOff, 0, 0]
               );
             }
             let barlPts = [];
@@ -1237,7 +1270,7 @@ async function main() {
               barlPts = gatherVxlPoints(
                 fs.readFileSync(plan.files.barlVxl),
                 fs.existsSync(plan.files.barlHva) ? fs.readFileSync(plan.files.barlHva) : null,
-                [plan.turretOff, 0, 0]
+                [vxlTurOff, 0, 0]
               );
             }
             const allPts = [...hullPts, ...turPts, ...barlPts];
