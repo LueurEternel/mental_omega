@@ -1,0 +1,1603 @@
+{
+  "metadata": {
+    "title": "Mental Omega 3.3.6 Official Simplified Chinese Terminology Glossary",
+    "version": "3.3.6",
+    "language": "zh-CN (简体中文)",
+    "policy": "Canonical official localization terminology only. Zero unofficial fan nicknames, machine translations, or fanfic terms.",
+    "primary_sources": [
+      {
+        "id": "mo_official_ch_home",
+        "type": "official_website",
+        "url": "http://mentalomega.com/ch/index.php",
+        "description": "Mental Omega Official Simplified Chinese Website"
+      },
+      {
+        "id": "mo_official_ch_factions",
+        "type": "official_website",
+        "url": "http://mentalomega.com/ch/factions",
+        "description": "Official ZH Factions, Subfactions, Units, Infantry, Structures, Stolen Tech, and Tech Structures pages"
+      },
+      {
+        "id": "mo_official_ch_story",
+        "type": "official_website",
+        "url": "http://mentalomega.com/ch/story",
+        "description": "Official ZH Story perspectives"
+      },
+      {
+        "id": "mo_official_ch_campaign",
+        "type": "official_website",
+        "url": "http://mentalomega.com/ch/campaign",
+        "description": "Official ZH Campaign mission titles (Act 1, Act 2, Foehn Origins, Special Ops, Co-Op)"
+      },
+      {
+        "id": "mo_official_ch_credits",
+        "type": "official_website",
+        "url": "http://mentalomega.com/ch/credits",
+        "description": "Official ZH Credits including Simplified & Traditional Chinese localization team and canonical unit/building names"
+      },
+      {
+        "id": "mo_official_ch_langpack",
+        "type": "official_download",
+        "url": "http://mentalomega.com/game/lang/MentalOmega336ChineseSimplified.rar",
+        "description": "Official 3.3.6 Simplified Chinese Language Pack"
+      },
+      {
+        "id": "local_csf",
+        "type": "local_game_file",
+        "path": "D:\\Mental Omega\\ra2md.csf",
+        "description": "Installed MO 3.3.6 Simplified Chinese CSF string table (4854 labels)"
+      },
+      {
+        "id": "local_battle_ini",
+        "type": "local_game_file",
+        "path": "D:\\Mental Omega\\INI\\BattleClient.ini",
+        "description": "Installed MO 3.3.6 Simplified Chinese campaign & special ops briefings"
+      },
+      {
+        "id": "local_gameoptions_ini",
+        "type": "local_game_file",
+        "path": "D:\\Mental Omega\\Resources\\GameOptions.ini",
+        "description": "Installed MO 3.3.6 Simplified Chinese skirmish/multiplayer subfaction names & rules"
+      },
+      {
+        "id": "local_campaignselector_ini",
+        "type": "local_game_file",
+        "path": "D:\\Mental Omega\\Resources\\CampaignSelector.ini",
+        "description": "Installed MO 3.3.6 campaign selector UI and difficulty labels"
+      },
+      {
+        "id": "local_readme",
+        "type": "local_game_file",
+        "path": "D:\\Mental Omega\\readmeMO.txt",
+        "description": "Mental Omega 3.3.6 readme"
+      }
+    ],
+    "anti_drift_warnings": [
+      {
+        "canonical_zh": "西格弗里德",
+        "rejected_variants": ["齐格弗里德"],
+        "en": "Siegfried",
+        "reason": "Official CSF (Name:SIEGFRIED) and mentalomega.com/ch use 西格弗里德."
+      },
+      {
+        "canonical_zh": "友川纪夫",
+        "rejected_variants": ["诺里奥", "阿姆莉可", "阿姆里奇"],
+        "en": "Norio / Norio Tomokawa",
+        "reason": "Official CSF (Name:ARMR) and mentalomega.com/ch use 友川纪夫."
+      },
+      {
+        "canonical_zh": "马尔翁",
+        "rejected_variants": ["马尔弗"],
+        "en": "Malver",
+        "reason": "Official CSF (Name:UNDER) and mentalomega.com/ch use 马尔翁."
+      },
+      {
+        "canonical_zh": "菲因",
+        "rejected_variants": ["芬"],
+        "en": "Fin",
+        "reason": "Official CSF (Name:SIBFIN) and mentalomega.com/ch use 菲因."
+      },
+      {
+        "canonical_zh": "阿莉兹",
+        "rejected_variants": ["阿里兹"],
+        "en": "Alize",
+        "reason": "Official CSF (Name:SICALI) and mentalomega.com/ch use 阿莉兹."
+      },
+      {
+        "canonical_zh": "优莱卡",
+        "rejected_variants": ["尤里卡"],
+        "en": "Eureka",
+        "reason": "Official CSF (Name:EUREKA) and mentalomega.com/ch use 优莱卡."
+      },
+      {
+        "canonical_zh": "Midgard (not in MO 3.3.6)",
+        "rejected_variants": ["米德加德", "米德加尔特"],
+        "en": "Midgard (non-canonical / absent in MO 3.3.6)",
+        "reason": "No entity named Midgard exists in MO 3.3.6 ra2md.csf, INI/*.ini, or mentalomega.com. Likely confusion with internal mission ID EMIGDAL (Babel / 通天之塔), Aegis Cruiser (神盾巡洋舰), or Force Shield (力场护盾)."
+      }
+    ]
+  },
+  "factions_and_subfactions": {
+    "factions": [
+      {
+        "en": "Allied Nations",
+        "en_short": "Allies",
+        "zh": "同盟国联军",
+        "zh_short": "盟军",
+        "random_selector_zh": "任一盟军",
+        "sources": [
+          "http://mentalomega.com/ch/factions",
+          "D:\\Mental Omega\\INI\\BattleClient.ini#[XACTONEALL]",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[RandomSelectors]"
+        ]
+      },
+      {
+        "en": "Soviet Union",
+        "en_short": "Soviets",
+        "zh": "苏维埃联盟",
+        "zh_short": "苏联",
+        "random_selector_zh": "任一苏联",
+        "sources": [
+          "http://mentalomega.com/ch/factions",
+          "D:\\Mental Omega\\INI\\BattleClient.ini#[XACTONESOV]",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[RandomSelectors]"
+        ]
+      },
+      {
+        "en": "Epsilon Army",
+        "en_short": "Epsilon",
+        "zh": "厄普西隆军",
+        "zh_short": "厄普西隆",
+        "zh_act1_prefix": "尤里·厄普西隆",
+        "random_selector_zh": "任一厄普西隆",
+        "sources": [
+          "http://mentalomega.com/ch/factions",
+          "D:\\Mental Omega\\INI\\BattleClient.ini#[XACTONEYUR]",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[RandomSelectors]"
+        ]
+      },
+      {
+        "en": "Foehn Revolt",
+        "en_short": "Foehn / The Revolt",
+        "zh": "焚风反抗军",
+        "zh_short": "焚风",
+        "zh_lore_alias": "大反抗军",
+        "random_selector_zh": "任一焚风",
+        "sources": [
+          "http://mentalomega.com/ch/factions",
+          "D:\\Mental Omega\\INI\\BattleClient.ini#[XORIGINF]",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[RandomSelectors]"
+        ]
+      }
+    ],
+    "subfactions": [
+      {
+        "faction_en": "Allied Nations",
+        "faction_zh": "同盟国联军",
+        "en": "United States of America",
+        "en_short": "United States",
+        "zh": "美利坚合众国",
+        "zh_short": "美国",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=allied_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides",
+          "D:\\Mental Omega\\ra2md.csf#Name:Americans"
+        ]
+      },
+      {
+        "faction_en": "Allied Nations",
+        "faction_zh": "同盟国联军",
+        "en": "European Alliance",
+        "en_short": "Euro Alliance",
+        "zh": "欧洲联盟",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=allied_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Allied Nations",
+        "faction_zh": "同盟国联军",
+        "en": "Pacific Front",
+        "zh": "太平洋阵线",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=allied_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Soviet Union",
+        "faction_zh": "苏维埃联盟",
+        "en": "Russia",
+        "en_full": "Soviet Russia",
+        "zh": "苏维埃俄罗斯",
+        "zh_short": "苏俄",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=soviet_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides",
+          "D:\\Mental Omega\\ra2md.csf#Name:Russians"
+        ]
+      },
+      {
+        "faction_en": "Soviet Union",
+        "faction_zh": "苏维埃联盟",
+        "en": "Latin Confederation",
+        "zh": "拉丁同盟",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=soviet_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Soviet Union",
+        "faction_zh": "苏维埃联盟",
+        "en": "China",
+        "zh": "中国",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=soviet_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Epsilon Army",
+        "faction_zh": "厄普西隆军",
+        "en": "PsiCorps",
+        "zh": "心灵军团",
+        "zh_act1_predecessor": "心灵部门",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=epsilon_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides",
+          "D:\\Mental Omega\\INI\\BattleClient.ini#[EPEACE]"
+        ]
+      },
+      {
+        "faction_en": "Epsilon Army",
+        "faction_zh": "厄普西隆军",
+        "en": "Scorpion Cell",
+        "zh": "天蝎组织",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=epsilon_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Epsilon Army",
+        "faction_zh": "厄普西隆军",
+        "en": "Epsilon Headquarters",
+        "en_short": "Epsilon HQ",
+        "zh": "厄普西隆总部守卫",
+        "zh_short": "总部守卫",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=epsilon_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Foehn Revolt",
+        "faction_zh": "焚风反抗军",
+        "en": "Haihead",
+        "zh": "狂鲨先锋",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=foehn_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Foehn Revolt",
+        "faction_zh": "焚风反抗军",
+        "en": "Wings of Coronia",
+        "zh": "科洛尼亚侧翼",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=foehn_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      },
+      {
+        "faction_en": "Foehn Revolt",
+        "faction_zh": "焚风反抗军",
+        "en": "Last Bastion",
+        "zh": "最后堡垒",
+        "sources": [
+          "http://mentalomega.com/ch/index.php?page=foehn_info",
+          "D:\\Mental Omega\\Resources\\GameOptions.ini#[General]/Sides"
+        ]
+      }
+    ]
+  },
+  "heroes": [
+    {
+      "en": "Tanya",
+      "en_full": "Tanya Adams",
+      "zh": "谭雅",
+      "zh_full": "谭雅·亚当斯",
+      "faction_zh": "同盟国联军",
+      "subfaction_zh": "美利坚合众国",
+      "weapons_zh": ["激光步枪原型", "C4炸弹"],
+      "lore_notes_zh": "代号源自秘密训练任务“战争王牌”（bellum regalem）。",
+      "csf_key": "Name:TANYA",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:TANYA",
+        "http://mentalomega.com/ch/index.php?page=allied_infantry"
+      ]
+    },
+    {
+      "en": "Siegfried",
+      "zh": "西格弗里德",
+      "faction_zh": "同盟国联军",
+      "subfaction_zh": "欧洲联盟",
+      "weapons_zh": ["“时代精神”装置", "超时空冻结"],
+      "lore_notes_zh": "命运科技（SteinsTech）领导者，阿尔伯特·爱因斯坦的继承者。",
+      "csf_key": "Name:SIEGFRIED",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:SIEGFRIED",
+        "http://mentalomega.com/ch/index.php?page=allied_infantry",
+        "http://mentalomega.com/ch/index.php?page=allied_info"
+      ]
+    },
+    {
+      "en": "Norio",
+      "en_full": "Norio Tomokawa",
+      "zh": "友川纪夫",
+      "faction_zh": "同盟国联军",
+      "subfaction_zh": "太平洋阵线",
+      "weapons_zh": ["逆温步枪", "“岚”式制导导弹"],
+      "equipment_zh": "“金翅鸟”动力装甲",
+      "csf_key": "Name:ARMR",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:ARMR",
+        "http://mentalomega.com/ch/index.php?page=allied_infantry",
+        "http://mentalomega.com/ch/index.php?page=allied_info"
+      ]
+    },
+    {
+      "en": "Volkov",
+      "zh": "沃尔科夫",
+      "faction_zh": "苏维埃联盟",
+      "subfaction_zh": "苏维埃俄罗斯",
+      "weapons_zh": ["磁能连锁炮", "磁能榴弹"],
+      "csf_key": "Name:volkov",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:volkov",
+        "http://mentalomega.com/ch/index.php?page=soviet_infantry"
+      ]
+    },
+    {
+      "en": "Chitzkoi",
+      "zh": "契特卡伊",
+      "faction_zh": "苏维埃联盟",
+      "subfaction_zh": "苏维埃俄罗斯",
+      "weapons_zh": ["铁齿铜牙"],
+      "lore_notes_zh": "沃尔科夫的半机械犬，世界上第一个完全进行半机械化改造的生物。",
+      "csf_key": "Name:CHITZ",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CHITZ",
+        "http://mentalomega.com/ch/index.php?page=soviet_infantry"
+      ]
+    },
+    {
+      "en": "Morales",
+      "en_full": "José Arcadio Morales",
+      "zh": "莫拉莱斯",
+      "zh_full": "何塞·阿尔卡迪奥·莫拉莱斯",
+      "rank_zh": "上校",
+      "faction_zh": "苏维埃联盟",
+      "subfaction_zh": "拉丁同盟",
+      "weapons_zh": ["“德拉贡诺夫”热线狙击步枪", "战术核空袭"],
+      "csf_key": "Name:Morales",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:Morales",
+        "http://mentalomega.com/ch/index.php?page=soviet_infantry",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SHBD]"
+      ]
+    },
+    {
+      "en": "Yunru",
+      "zh": "云茹",
+      "faction_zh": "苏维埃联盟 / 焚风反抗军",
+      "subfaction_zh": "中国",
+      "weapons_zh": ["便携式EMP发射器", "“裂地者”装置"],
+      "lore_notes_zh": "中国天才科学家，后成为焚风反抗军创始人（The Architect -> 创始人）。",
+      "csf_key": "Name:YUNRU",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:YUNRU",
+        "http://mentalomega.com/ch/index.php?page=soviet_infantry",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "Boris",
+      "zh": "鲍里斯",
+      "faction_zh": "苏维埃联盟",
+      "subfaction_zh": "苏维埃俄罗斯",
+      "lore_notes_zh": "第一幕苏联战斗英雄。",
+      "csf_key": "Name:Boris",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:Boris",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "Libra",
+      "zh": "天秤",
+      "codename_en": "Ace",
+      "codename_zh": "“王牌”",
+      "faction_zh": "厄普西隆军",
+      "subfaction_zh": "心灵军团",
+      "weapons_zh": ["定制飞镖", "重力场"],
+      "equipment_zh": "CAS（大脑增幅 / 抑制器）",
+      "clones_en": "Libra Clones",
+      "clones_zh": "天秤复制人",
+      "csf_key": "Name:LIBRA",
+      "clones_csf_key": "Name:LIBRC",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:LIBRA",
+        "D:\\Mental Omega\\ra2md.csf#Name:LIBRC",
+        "http://mentalomega.com/ch/index.php?page=epsilon_infantry",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ERAGE]"
+      ]
+    },
+    {
+      "en": "Malver",
+      "zh": "马尔翁",
+      "faction_zh": "厄普西隆军",
+      "subfaction_zh": "天蝎组织",
+      "weapons_zh": ["动能刀刃", "大脑（心灵压制）"],
+      "equipment_zh": "单兵式幻象核心",
+      "csf_key": "Name:UNDER",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:UNDER",
+        "http://mentalomega.com/ch/index.php?page=epsilon_infantry"
+      ]
+    },
+    {
+      "en": "Rahn",
+      "zh": "拉恩",
+      "faction_zh": "厄普西隆军",
+      "subfaction_zh": "厄普西隆总部守卫",
+      "weapons_zh": ["“大地新星”粒子束射线"],
+      "csf_key": "Name:ASSN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:ASSN",
+        "http://mentalomega.com/ch/index.php?page=epsilon_infantry"
+      ]
+    },
+    {
+      "en": "Fin",
+      "zh": "菲因",
+      "faction_zh": "焚风反抗军",
+      "subfaction_zh": "狂鲨先锋",
+      "weapons_zh": ["自动狙击步枪"],
+      "lore_notes_zh": "与妹妹阿莉兹（Alize）为逃过心灵控制的兄妹搭档。",
+      "csf_key": "Name:SIBFIN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:SIBFIN",
+        "http://mentalomega.com/ch/index.php?page=foehn_infantry"
+      ]
+    },
+    {
+      "en": "Alize",
+      "zh": "阿莉兹",
+      "faction_zh": "焚风反抗军",
+      "subfaction_zh": "狂鲨先锋",
+      "weapons_zh": ["冲击步枪"],
+      "lore_notes_zh": "与哥哥菲因（Fin）为逃过心灵控制的兄妹搭档。",
+      "csf_key": "Name:SICALI",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:SICALI",
+        "http://mentalomega.com/ch/index.php?page=foehn_infantry"
+      ]
+    },
+    {
+      "en": "Eureka",
+      "zh": "优莱卡",
+      "faction_zh": "焚风反抗军",
+      "subfaction_zh": "科洛尼亚侧翼",
+      "weapons_zh": ["等离子冲击波"],
+      "csf_key": "Name:EUREKA",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:EUREKA",
+        "http://mentalomega.com/ch/index.php?page=foehn_infantry"
+      ]
+    },
+    {
+      "en": "Uragan",
+      "zh": "乌拉甘",
+      "faction_zh": "焚风反抗军",
+      "subfaction_zh": "最后堡垒",
+      "weapons_zh": ["等离子炸弹"],
+      "lore_notes_zh": "沃克网AI的最新产物，被奉为最后堡垒基地的守护之魂。",
+      "csf_key": "Name:URAGAN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:URAGAN",
+        "http://mentalomega.com/ch/index.php?page=foehn_infantry"
+      ]
+    }
+  ],
+  "commanders_characters_and_ai": [
+    {
+      "en": "Yuri",
+      "zh": "尤里",
+      "titles_zh": ["尤里总理", "大领袖"],
+      "csf_keys": ["Name:YURI", "Name:YURIHIMSELF", "Name:YuriPrime", "Name:YURIPR"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:YURIHIMSELF",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "Proselyte",
+      "zh": "异教",
+      "role": "Epsilon campaign player commander rank / key operative",
+      "csf_key": "Name:pros",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:pros",
+        "http://mentalomega.com/ch/story",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ETOTAL]"
+      ]
+    },
+    {
+      "en": "Rashidi",
+      "zh": "拉什迪",
+      "role": "Leader of Scorpion Cell",
+      "csf_keys": ["Name:RHAD", "Name:CAAZIZ"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:RHAD",
+        "http://mentalomega.com/ch/index.php?page=epsilon_info",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ESCRAP]"
+      ]
+    },
+    {
+      "en": "VOLKNET",
+      "zh": "沃克网",
+      "role": "Foehn Revolt experimental AI",
+      "sources": [
+        "http://mentalomega.com/ch/story",
+        "http://mentalomega.com/ch/index.php?page=foehn_infantry"
+      ]
+    },
+    {
+      "en": "The Architect",
+      "zh": "创始人",
+      "role": "Yunru's title in Foehn Origins campaign & story",
+      "sources": [
+        "http://mentalomega.com/ch/story",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FNOBODY]"
+      ]
+    },
+    {
+      "en": "Premier Alexander Romanov",
+      "zh": "亚历山大·罗曼诺夫",
+      "zh_short": "罗曼诺夫总理",
+      "csf_key": "Name:RMNV",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:RMNV",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "President Michael Dugan",
+      "zh": "杜根总统",
+      "csf_key": "Name:PRESD",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:PRESD",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "General Ben Carville",
+      "zh": "卡维利将军",
+      "csf_key": "Name:CARV",
+      "sources": ["D:\\Mental Omega\\ra2md.csf#Name:CARV"]
+    },
+    {
+      "en": "General Vladimir",
+      "zh": "弗拉基米尔",
+      "csf_keys": ["Name:VLADIMIR", "Name:VLADBOAT"],
+      "sources": ["D:\\Mental Omega\\ra2md.csf#Name:VLADIMIR"]
+    },
+    {
+      "en": "General Krukov",
+      "zh": "库可夫",
+      "csf_key": "Name:KRUKOV",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:KRUKOV",
+        "http://mentalomega.com/ch/credits"
+      ]
+    },
+    {
+      "en": "Reznov",
+      "zh": "雷泽诺夫",
+      "csf_key": "Name:REZNOV",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:REZNOV",
+        "http://mentalomega.com/ch/credits"
+      ]
+    },
+    {
+      "en": "Albert Einstein",
+      "zh": "阿尔伯特·爱因斯坦",
+      "zh_short": "爱因斯坦",
+      "csf_key": "Name:EINS",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:EINS",
+        "http://mentalomega.com/ch/index.php?page=allied_info"
+      ]
+    },
+    {
+      "en": "Nikola Tesla",
+      "zh": "尼古拉·特斯拉",
+      "sources": ["http://mentalomega.com/ch/index.php?page=soviet_info"]
+    },
+    {
+      "en": "Dr. Floyd",
+      "zh": "弗洛伊德博士",
+      "csf_key": "Name:FLOYD",
+      "sources": ["D:\\Mental Omega\\ra2md.csf#Name:FLOYD"]
+    }
+  ],
+  "organizations": [
+    {
+      "en": "SteinsTech",
+      "zh": "命运科技",
+      "related_keys": {
+        "Name:STEINSTECH": "命运科技实验室",
+        "Name:FTHQ": "命运科技塔",
+        "Name:CAVHNG": "命运科技机库",
+        "Name:CASTEID": "命运科技大学",
+        "Name:CASTOF": "命运科技办公楼"
+      },
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=allied_info",
+        "D:\\Mental Omega\\ra2md.csf#Name:STEINSTECH"
+      ]
+    },
+    {
+      "en": "Kanegawa Industries",
+      "en_abbr": "KI",
+      "zh": "金川工业",
+      "related_keys": {
+        "Name:CAKANE01": "金川实验室",
+        "Name:CAKANE05": "金川装配车间",
+        "Name:CAKANE06": "金川工业总部"
+      },
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=allied_info",
+        "D:\\Mental Omega\\ra2md.csf#Name:CAKANE06"
+      ]
+    },
+    {
+      "en": "The Revolt's Council",
+      "zh": "理事会",
+      "zh_full": "大反抗军的“理事会”",
+      "sources": [
+        "http://mentalomega.com/ch/story",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FCAPSULE]"
+      ]
+    },
+    {
+      "en": "Comintern",
+      "zh": "共产国际",
+      "sources": ["http://mentalomega.com/ch/index.php?page=soviet_info"]
+    },
+    {
+      "en": "Politburo",
+      "zh": "政治局",
+      "sources": ["http://mentalomega.com/ch/story"]
+    },
+    {
+      "en": "Soviet America",
+      "zh": "苏维埃美利坚",
+      "csf_key": "Name:CASSFLG",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SRAVEN]",
+        "D:\\Mental Omega\\ra2md.csf#Name:CASSFLG"
+      ]
+    },
+    {
+      "en": "Soviet Europa",
+      "zh": "苏维埃欧罗巴",
+      "csf_key": "Name:CAMOV05",
+      "sources": ["D:\\Mental Omega\\ra2md.csf#Name:CAMOV05"]
+    },
+    {
+      "en": "Mentalmeisters",
+      "zh": "Mentalmeisters",
+      "role": "Mental Omega development team led by Speeder",
+      "sources": [
+        "http://mentalomega.com/ch/credits",
+        "D:\\Mental Omega\\readmeMO.txt"
+      ]
+    },
+    {
+      "en": "Simplified & Traditional Chinese Localization Team",
+      "zh": "简体 & 繁体中文语言包制作团队",
+      "members": [
+        "Ollerus", "Tslza", "Mantis", "Dracula", "米格残骸", "Skyares", "Exa",
+        "核子反抗军", "Falreedom", "SadPencil", "Qymon", "Vergil Black", "Hydralisk", "Liondominic"
+      ],
+      "sources": ["http://mentalomega.com/ch/credits"]
+    }
+  ],
+  "superweapons_and_lore_devices": [
+    {
+      "en": "Weather Controller",
+      "power_en": "Lightning Storm",
+      "zh": "天气控制机",
+      "power_zh": "闪电风暴",
+      "category": "Offensive Superweapon (Allied Nations)",
+      "csf_keys": ["Name:GAWEAT", "Name:Storm"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=allied_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:GAWEAT"
+      ]
+    },
+    {
+      "en": "Chronosphere",
+      "power_en": "Chronoshift",
+      "zh": "超时空传送仪",
+      "power_zh": "超时空传送",
+      "category": "Support Superweapon (Allied Nations)",
+      "csf_keys": ["Name:GACSPH", "Name:Chrono"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=allied_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:GACSPH"
+      ]
+    },
+    {
+      "en": "Tactical Nuke Silo",
+      "power_en": "Tactical Nuke",
+      "zh": "战术核弹发射井",
+      "power_zh": "战术核弹攻击",
+      "category": "Offensive Superweapon (Soviet Union)",
+      "csf_keys": ["Name:NAMISL", "Name:Nuke"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=soviet_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:NAMISL"
+      ]
+    },
+    {
+      "en": "Iron Curtain Device",
+      "power_en": "Invulnerability",
+      "zh": "铁幕装置",
+      "power_zh": "无敌",
+      "category": "Support Superweapon (Soviet Union)",
+      "csf_keys": ["Name:NAIRON", "Name:Iron"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=soviet_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:NAIRON"
+      ]
+    },
+    {
+      "en": "Psychic Dominator",
+      "power_en": "Domination",
+      "zh": "心灵支配仪",
+      "power_zh": "心灵支配",
+      "fake_zh": "假心灵支配仪",
+      "category": "Offensive Superweapon (Epsilon Army)",
+      "csf_keys": ["Name:YAPPET", "Name:YAPPPT", "Name:YAPPXT"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=epsilon_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:YAPPET"
+      ]
+    },
+    {
+      "en": "Rage Inductor",
+      "power_en": "Rage",
+      "zh": "狂暴激发器",
+      "power_zh": "狂暴",
+      "category": "Support Superweapon (Epsilon Army)",
+      "csf_key": "Name:RageInductor",
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=epsilon_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:RageInductor"
+      ]
+    },
+    {
+      "en": "Tempest Architect",
+      "power_en": "Great Tempest",
+      "zh": "暴风起源",
+      "power_zh": "顶点暴风",
+      "category": "Offensive Superweapon (Foehn Revolt)",
+      "csf_key": "Name:FAELEV",
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=foehn_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:FAELEV"
+      ]
+    },
+    {
+      "en": "Blast Furnace",
+      "power_en": "Blasticade",
+      "zh": "爆裂熔炉",
+      "power_zh": "爆裂屏障",
+      "related_structure_zh": "爆裂战壕",
+      "category": "Support Superweapon (Foehn Revolt)",
+      "csf_keys": ["Name:FABLST", "Name:FABTRC"],
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=foehn_structures",
+        "D:\\Mental Omega\\ra2md.csf#Name:FABLST"
+      ]
+    },
+    {
+      "en": "Mental Omega Device",
+      "en_abbr": "MODEV",
+      "zh": "心灵终结仪",
+      "lore_aliases_zh": ["尤里的巨塔", "巨塔", "巴别塔", "通天之塔"],
+      "related_mission_en": "Babel",
+      "related_mission_zh": "通天之塔",
+      "csf_key": "Name:MODEV",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:MODEV",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EMIGDAL]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[AHAMARTIA]",
+        "http://mentalomega.com/ch/campaign"
+      ]
+    },
+    {
+      "en": "Time Freeze",
+      "zh": "时间静止",
+      "official_quote_en": "*WARNING - Time Freeze activated!*",
+      "official_quote_zh": "“警告 - 时间静止已经启动！”",
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=foehn_info",
+        "http://mentalomega.com/index.php?page=foehn_info"
+      ]
+    },
+    {
+      "en": "Mercury Network",
+      "uplink_en": "Mercury Network Uplink",
+      "power_en": "Mercury Strike",
+      "zh": "墨丘利卫星系统",
+      "uplink_zh": "墨丘利卫星系统终端",
+      "power_zh": "墨丘利激光打击",
+      "csf_key": "Name:MERCURY",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:MERCURY",
+        "http://mentalomega.com/ch/index.php?page=allied_structures",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SDEATH]"
+      ]
+    },
+    {
+      "en": "Peacekeeper ICBM",
+      "zh": "和平守护者洲际导弹",
+      "zh_alt_in_ini": "和平守卫者洲际导弹",
+      "sources": [
+        "http://mentalomega.com/ch/story",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[AREDDAWN]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EPEACE]"
+      ]
+    },
+    {
+      "en": "MIDAS Warhead",
+      "zh": "MIDAS弹头",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SROAD]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ETACI]"
+      ]
+    },
+    {
+      "en": "Dagger Defense System",
+      "zh": "短剑防御系统",
+      "csf_key": "Name:CADEFN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CADEFN",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ASUNLIGHT]"
+      ]
+    },
+    {
+      "en": "Excalibur Defense System",
+      "zh": "天剑防御系统",
+      "csf_key": "Name:YASPAT",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:YASPAT",
+        "http://mentalomega.com/ch/credits"
+      ]
+    },
+    {
+      "en": "Psychic Beacon",
+      "zh": "心灵信标",
+      "csf_keys": ["Name:NAPSYB", "Name:NAPSYBK", "Name:NAPSYBB", "Name:NAPSYB2"],
+      "sources": ["D:\\Mental Omega\\ra2md.csf#Name:NAPSYB"]
+    },
+    {
+      "en": "Psychic Amplifier",
+      "zh": "心灵控制增幅器",
+      "csf_key": "Name:NAPSYA",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:NAPSYA",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ABMIND]"
+      ]
+    }
+  ],
+  "epic_and_special_units": [
+    {
+      "en": "Paradox Engine",
+      "zh": "悖论引擎",
+      "faction_zh": "同盟国联军",
+      "role": "Campaign Aerial Mobile HQ / Super-unit",
+      "related_keys": {
+        "Name:STARDUST": "悖论引擎",
+        "Name:GAENGN": "悖论引擎残骸",
+        "Name:CABATT": "过载的悖论电池",
+        "Name:gacond": "悖论传导器"
+      },
+      "related_project_zh": "悖论计划",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:STARDUST",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ABOTTLE]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[AINSOMNIA]",
+        "http://mentalomega.com/ch/credits"
+      ]
+    },
+    {
+      "en": "Centurion Siege Crawler",
+      "zh": "百夫长攻城机甲",
+      "faction_zh": "苏维埃联盟（中国）",
+      "role": "Epic Unit (Build Limit: 1)",
+      "csf_key": "Name:CNTR",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CNTR",
+        "http://mentalomega.com/ch/index.php?page=soviet_units",
+        "http://mentalomega.com/ch/index.php?page=allied_structures"
+      ]
+    },
+    {
+      "en": "Stalin's Fist",
+      "zh": "斯大林之拳",
+      "faction_zh": "苏维埃联盟（苏维埃俄罗斯）",
+      "role": "Epic / Mobile War Factory (Build Limit: 1)",
+      "csf_key": "Name:MWF",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:MWF",
+        "http://mentalomega.com/ch/index.php?page=soviet_units"
+      ]
+    },
+    {
+      "en": "Aerial Fortress Irkalla",
+      "zh": "空中要塞伊利卡拉",
+      "zh_short": "空中要塞",
+      "faction_zh": "厄普西隆军（厄普西隆总部守卫）",
+      "role": "Epic Aerial Fortress (Build Limit: 1)",
+      "csf_key": "Name:GOTTER",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:GOTTER",
+        "http://mentalomega.com/ch/index.php?page=epsilon_units"
+      ]
+    },
+    {
+      "en": "M.A.D.M.A.N.",
+      "en_expanded": "Mutually Assured Destruction Mechanized Area Nullifier",
+      "zh": "M.A.D.M.A.N.",
+      "zh_expanded": "机械化区域相互保证破坏镇压器",
+      "faction_zh": "焚风反抗军（狂鲨先锋）",
+      "role": "Epic Unit (Build Limit: 1)",
+      "sources": [
+        "http://mentalomega.com/ch/index.php?page=foehn_units",
+        "http://mentalomega.com/ch/index.php?page=allied_structures"
+      ]
+    },
+    {
+      "en": "Boidmachine",
+      "zh": "机械造物",
+      "faction_zh": "焚风反抗军（最后堡垒）",
+      "role": "Epic Unit (Build Limit: 1)",
+      "csf_keys": ["Name:FABOID", "Name:BOID"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:FABOID",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Leviathan Helicarrier",
+      "zh": "利维坦无人机母舰",
+      "zh_csf": "利维坦母舰",
+      "faction_zh": "焚风反抗军",
+      "role": "Naval Flagship",
+      "csf_keys": ["Name:LEVI", "Name:LEVIA", "Name:MOSAC"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:LEVI",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Battle Tortoise",
+      "zh": "玄武战斗要塞",
+      "faction_zh": "同盟国联军（太平洋阵线）",
+      "csf_keys": ["Name:BFRT", "Name:Battlefortress"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:BFRT",
+        "http://mentalomega.com/ch/index.php?page=allied_units"
+      ]
+    },
+    {
+      "en": "Aegis Cruiser",
+      "zh": "神盾巡洋舰",
+      "faction_zh": "同盟国联军",
+      "csf_key": "Name:AEGIS",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:AEGIS",
+        "http://mentalomega.com/ch/index.php?page=allied_units"
+      ]
+    },
+    {
+      "en": "Thor Gunship",
+      "zh": "雷神炮艇",
+      "faction_zh": "同盟国联军（欧洲联盟）",
+      "csf_key": "Name:THOR",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:THOR",
+        "http://mentalomega.com/ch/index.php?page=allied_units"
+      ]
+    },
+    {
+      "en": "Enterprise Aircraft Carrier",
+      "zh": "企业航空母舰",
+      "faction_zh": "同盟国联军",
+      "csf_key": "Name:CARRIERE",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CARRIERE",
+        "http://mentalomega.com/ch/index.php?page=allied_units"
+      ]
+    },
+    {
+      "en": "Trident Battleship",
+      "zh": "三叉戟战列舰",
+      "faction_zh": "同盟国联军",
+      "csf_key": "Name:HCRUIS",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:HCRUIS",
+        "http://mentalomega.com/ch/index.php?page=allied_units"
+      ]
+    },
+    {
+      "en": "Future Tank X-0",
+      "zh": "未来坦克X-0",
+      "faction_zh": "同盟国联军",
+      "csf_key": "Name:AHVYBOT",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:AHVYBOT",
+        "http://mentalomega.com/ch/credits"
+      ]
+    },
+    {
+      "en": "Nuwa Cannon",
+      "zh": "女娲突击炮",
+      "zh_csf": "女娲加农炮",
+      "faction_zh": "苏维埃联盟（中国）",
+      "csf_key": "Name:EMPR",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:EMPR",
+        "http://mentalomega.com/ch/index.php?page=soviet_units"
+      ]
+    },
+    {
+      "en": "Catastrophe Tank",
+      "zh": "灾厄坦克",
+      "faction_zh": "苏维埃联盟（拉丁同盟）",
+      "csf_key": "Name:CATA",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CATA",
+        "http://mentalomega.com/ch/index.php?page=soviet_units"
+      ]
+    },
+    {
+      "en": "Kuznetsov Dreadnought",
+      "zh": "库兹涅佐夫无畏舰",
+      "faction_zh": "苏维埃联盟",
+      "csf_key": "Name:DREDK",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:DREDK",
+        "http://mentalomega.com/ch/index.php?page=soviet_units"
+      ]
+    },
+    {
+      "en": "Colossus",
+      "zh": "巨像",
+      "faction_zh": "厄普西隆军（天蝎组织）",
+      "csf_keys": ["Name:DEVO", "Name:devod"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:DEVO",
+        "http://mentalomega.com/ch/index.php?page=epsilon_units"
+      ]
+    },
+    {
+      "en": "Basilisk",
+      "zh": "毒蜥空中战舰",
+      "faction_zh": "厄普西隆军（心灵军团）",
+      "csf_key": "Name:BASIL",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:BASIL",
+        "http://mentalomega.com/ch/index.php?page=epsilon_units"
+      ]
+    },
+    {
+      "en": "Mastermind",
+      "zh": "心灵之主",
+      "faction_zh": "厄普西隆军",
+      "csf_keys": ["Name:MIND", "Name:MasterMind"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:MIND",
+        "http://mentalomega.com/ch/index.php?page=epsilon_units"
+      ]
+    },
+    {
+      "en": "Resheph Ballistic Sub",
+      "zh": "瘟神弹道潜艇",
+      "zh_csf": "瘟神攻城潜艇",
+      "faction_zh": "厄普西隆军",
+      "csf_key": "Name:RESP",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:RESP",
+        "http://mentalomega.com/ch/index.php?page=epsilon_units"
+      ]
+    },
+    {
+      "en": "Ereshkigal's Hand",
+      "zh": "埃列什基伽勒之手",
+      "faction_zh": "厄普西隆军",
+      "role": "Campaign super-unit",
+      "sources": ["http://mentalomega.com/ch/credits"]
+    },
+    {
+      "en": "Mastodon",
+      "zh": "乳齿象坦克",
+      "zh_alt": "乳齿象巨型坦克",
+      "faction_zh": "焚风反抗军（最后堡垒）",
+      "csf_key": "Name:PROME",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:PROME",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Megalodon",
+      "zh": "巨齿鲨机甲",
+      "faction_zh": "焚风反抗军（狂鲨先锋）",
+      "csf_key": "Name:MEGA",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:MEGA",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Harbinger",
+      "zh": "先锋炮艇机",
+      "faction_zh": "焚风反抗军（科洛尼亚侧翼）",
+      "csf_key": "Name:Harbinger",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:Harbinger",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Orcinus Waveshaper",
+      "zh": "虎鲸波动干扰器",
+      "faction_zh": "焚风反抗军（科洛尼亚侧翼）",
+      "csf_key": "Name:ORCIN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:ORCIN",
+        "http://mentalomega.com/ch/index.php?page=foehn_units"
+      ]
+    },
+    {
+      "en": "Ironwing",
+      "zh": "铁翼喷气机",
+      "faction_zh": "焚风反抗军",
+      "role": "Campaign experimental supersonic jet",
+      "csf_key": "Name:IRONWING",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:IRONWING",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FKILL]"
+      ]
+    }
+  ],
+  "technologies_and_structures": [
+    {
+      "en": "Chrono Prison",
+      "zh": "超时空监狱",
+      "category": "Stolen Tech (Allied from Epsilon)",
+      "csf_key": "Name:CHRP",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CHRP",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Quickshifter",
+      "zh": "跃迁载具",
+      "category": "Stolen Tech (Allied from Allies)",
+      "csf_key": "Name:QUICK",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:QUICK",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Lionheart Bomber",
+      "zh": "狮心王轰炸机",
+      "category": "Stolen Tech (Allied from Soviets)",
+      "csf_key": "Name:LIONH",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:LIONH",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Future Tank Alpha",
+      "zh": "未来坦克阿尔法",
+      "category": "Stolen Tech (Allied from Foehn)",
+      "csf_key": "Name:AHVYBOT2",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:AHVYBOT2",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Apocalypse Tank",
+      "zh": "天启坦克",
+      "category": "Stolen Tech (Soviet from Soviets)",
+      "csf_keys": ["Name:APOC", "Name:MAMM"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:APOC",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Iron Dragon",
+      "zh": "铁龙坦克",
+      "category": "Stolen Tech (Soviet from Foehn)",
+      "csf_key": "Name:IDRAG",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:IDRAG",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Experimental Warpshop",
+      "zh": "实验型传送平台",
+      "csf_key": "Name:GACLAB",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:GACLAB",
+        "http://mentalomega.com/ch/index.php?page=allied_structures"
+      ]
+    },
+    {
+      "en": "Mercury Network Uplink / Shield Command / Robot Ops Control Center",
+      "zh": "墨丘利卫星系统终端 / 防御指挥部 / 机器人控制中心",
+      "csf_keys": ["Name:MERCURY", "Name:GASCEA", "Name:GASCPF"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:GASCEA",
+        "http://mentalomega.com/ch/index.php?page=allied_structures"
+      ]
+    },
+    {
+      "en": "Palace / Battle Lab / Atomheart",
+      "zh": "宫殿 / 作战实验室 / 原子核心",
+      "csf_keys": ["Name:NATECHZ", "Name:NATECHC", "Name:NATEK"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:NATEK",
+        "http://mentalomega.com/ch/index.php?page=soviet_structures"
+      ]
+    },
+    {
+      "en": "EMP Control Station",
+      "zh": "电磁脉冲控制站",
+      "csf_key": "Name:NAEMPS",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:NAEMPS",
+        "http://mentalomega.com/ch/index.php?page=soviet_structures"
+      ]
+    },
+    {
+      "en": "Pandora Hub",
+      "zh": "潘多拉枢纽",
+      "upgrades_en": ["Psychplug", "Chemplug", "Geneplug"],
+      "upgrades_zh": ["心灵研究组件", "化学研究组件", "基因研究组件"],
+      "csf_keys": ["Name:Yblabz", "Name:YADMME", "Name:YADOME", "Name:YADOMM"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:Yblabz",
+        "http://mentalomega.com/ch/index.php?page=epsilon_structures"
+      ]
+    },
+    {
+      "en": "Cyberkernel / Cloud Piercer / Nanofiber Loom",
+      "zh": "网络核心 / 穿云尖塔 / 纳米纤维织机",
+      "csf_keys": ["Name:FACYBR", "Name:FACLDP", "Name:FANANO"],
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:FACYBR",
+        "http://mentalomega.com/ch/index.php?page=foehn_structures"
+      ]
+    },
+    {
+      "en": "Nanofiber Sync",
+      "zh": "纳米纤维同步",
+      "sources": ["http://mentalomega.com/ch/index.php?page=foehn_structures"]
+    },
+    {
+      "en": "Spinblade",
+      "zh": "加速旋塔",
+      "csf_key": "Name:FASPIN",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:FASPIN",
+        "http://mentalomega.com/ch/index.php?page=foehn_structures"
+      ]
+    },
+    {
+      "en": "Golden Wind",
+      "zh": "黄金之风",
+      "sources": ["http://mentalomega.com/ch/index.php?page=foehn_structures"]
+    },
+    {
+      "en": "Signal Inhibitor",
+      "zh": "信号抑制器",
+      "csf_key": "Name:FAINHI",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:FAINHI",
+        "http://mentalomega.com/ch/index.php?page=foehn_structures"
+      ]
+    },
+    {
+      "en": "Plasmerizer",
+      "zh": "离子要塞炮",
+      "csf_key": "Name:FAAVAL",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:FAAVAL",
+        "http://mentalomega.com/ch/index.php?page=foehn_structures"
+      ]
+    },
+    {
+      "en": "Terranova (mutation viral particles)",
+      "zh": "“大地新星”突变粒子",
+      "csf_key": "Name:CATCSK",
+      "sources": [
+        "D:\\Mental Omega\\ra2md.csf#Name:CATCSK",
+        "http://mentalomega.com/ch/index.php?page=epsilon_infantry"
+      ]
+    },
+    {
+      "en": "Terminus Drugs",
+      "zh": "终点气体",
+      "sources": ["http://mentalomega.com/ch/index.php?page=epsilon_structures"]
+    },
+    {
+      "en": "Chronoboost / Chronolift / Backwarp / Force Shield / Lightning Rod",
+      "zh": "超时空加速 / 超时空起重机 / 回溯 / 力场护盾 / 引雷针",
+      "csf_keys": ["Name:ForceShield", "Name:GAROD"],
+      "sources": ["http://mentalomega.com/ch/index.php?page=allied_structures"]
+    },
+    {
+      "en": "Overcharge / Wallbuster",
+      "zh": "磁能过载 / 壁垒杀手导弹",
+      "sources": ["http://mentalomega.com/ch/index.php?page=soviet_structures"]
+    }
+  ],
+  "locations": [
+    {
+      "en": "Point Hope, Alaska",
+      "zh": "阿拉斯加，希望角",
+      "zh_short": "希望角",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FPOINT]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FREMNANT]"
+      ]
+    },
+    {
+      "en": "Epsilon Headquarters / Antarctica / South Pole",
+      "zh": "厄普西隆总部 / 南极洲 / 南极点",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[AINSOMNIA]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[AHAMARTIA]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EMIGDAL]"
+      ]
+    },
+    {
+      "en": "Pensacola Mountains, Antarctica",
+      "zh": "南极洲，彭萨科拉山",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[ETOTAL]"]
+    },
+    {
+      "en": "Weddell Sea, Antarctica",
+      "zh": "南极洲，威德尔海",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[AINSOMNIA]"]
+    },
+    {
+      "en": "London Fortress, United Kingdom",
+      "zh": "英国，伦敦要塞",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[APUPPET]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EGODSEND]"
+      ]
+    },
+    {
+      "en": "Stalington, Soviet America",
+      "zh": "苏维埃美利坚，斯大林顿",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SRAVEN]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SAWAKE]"
+      ]
+    },
+    {
+      "en": "Fort Bradley",
+      "zh": "布雷利要塞",
+      "sources": ["D:\\Mental Omega\\ra2md.csf#VOX:ma1ev01"]
+    },
+    {
+      "en": "Alcatraz Island, San Francisco",
+      "zh": "旧金山，恶魔岛",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SGGATE]",
+        "http://mentalomega.com/ch/index.php?page=epsilon_infantry"
+      ]
+    },
+    {
+      "en": "Okawa Falls, Kagoshima, Japan",
+      "zh": "日本，鹿儿岛，大川瀑布",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SMACHINE]",
+        "http://mentalomega.com/ch/index.php?page=stolen_tech"
+      ]
+    },
+    {
+      "en": "Myoshinji, Kyoto, Japan",
+      "zh": "日本，京都，妙心寺",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[AGARDENER]"]
+    },
+    {
+      "en": "Black Forest, Germany",
+      "zh": "德国，黑森林",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[APANIC]"]
+    },
+    {
+      "en": "Vandenberg Air Force Base, California, USA",
+      "zh": "美国，加利福尼亚州，范登堡空军基地",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EPEACE]",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "Leninsk Cosmodrome, Kazakhstan",
+      "zh": "哈萨克斯坦，列宁斯克航天区",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EMOON]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SEARTH]"
+      ]
+    },
+    {
+      "en": "Fort Shevchenko, Kazakhstan",
+      "zh": "哈萨克斯坦，舍甫琴柯堡",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[FKILL]"]
+    },
+    {
+      "en": "Kashmir",
+      "zh": "克什米尔",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[STHREAD]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FNOBODY]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ERAGE]"
+      ]
+    },
+    {
+      "en": "Mangla Reservoir / Jhelum River, Pakistan",
+      "zh": "曼格拉水库 / 曼格拉湖 / 巴基斯坦，杰赫勒姆河",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[FNOBODY]",
+        "http://mentalomega.com/ch/story"
+      ]
+    },
+    {
+      "en": "Bering Sea",
+      "zh": "白令海",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[FBEYOND]"]
+    },
+    {
+      "en": "Bamiyan Valley, Afghanistan",
+      "zh": "阿富汗，巴米扬峡谷",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[FCAPSULE]"]
+    },
+    {
+      "en": "Guantanamo Bay, Cuba",
+      "zh": "古巴，关塔那摩港",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[EFIELDS]"]
+    },
+    {
+      "en": "Zaragoza, Spain",
+      "zh": "西班牙，萨拉戈萨",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[EHUEHUE]"]
+    },
+    {
+      "en": "Bran, Romania",
+      "zh": "罗马尼亚，布兰",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[EBREED]"]
+    },
+    {
+      "en": "Lake Constance, Germany",
+      "zh": "德国，博登湖",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[EDIVER]"]
+    },
+    {
+      "en": "Tenerife, Canary Islands",
+      "zh": "加那利群岛，特内里费岛",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[AHYST]"]
+    },
+    {
+      "en": "Isles of Scilly (Scilly Isles)",
+      "zh": "锡利群岛",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[ABOTTLE]"]
+    },
+    {
+      "en": "Cape Town, South Africa",
+      "zh": "南非，开普敦",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[ARELE]"]
+    },
+    {
+      "en": "Singapore",
+      "zh": "新加坡",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SJUGGER]",
+        "D:\\Mental Omega\\ra2md.csf#Name:CASING"
+      ]
+    },
+    {
+      "en": "Shanghai, China",
+      "zh": "中国，上海",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SRED]",
+        "D:\\Mental Omega\\ra2md.csf#Name:HINATECH"
+      ]
+    },
+    {
+      "en": "Tibet, China",
+      "zh": "中国，西藏",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SOPEN]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[ELORD]"
+      ]
+    },
+    {
+      "en": "Xinjiang, China",
+      "zh": "中国，新疆",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[SHEART]"]
+    },
+    {
+      "en": "Sakhalin, Russia",
+      "zh": "俄罗斯，库页岛",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[AHAMMERFALL]"]
+    },
+    {
+      "en": "Vladivostok, Primorsky Krai, Russia",
+      "zh": "俄罗斯，滨海边疆区，海参崴",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[SSIDE]"]
+    },
+    {
+      "en": "Kremlin, Moscow, Russia",
+      "zh": "俄罗斯，莫斯科，克里姆林宫",
+      "sources": [
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[SHAND]",
+        "D:\\Mental Omega\\INI\\BattleClient.ini#[EDILEMMA]"
+      ]
+    },
+    {
+      "en": "Bissau, Guinea-Bissau",
+      "zh": "几内亚比绍，比绍",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[ESANDS]"]
+    },
+    {
+      "en": "Sebha, Libya",
+      "zh": "利比亚，塞卜哈",
+      "sources": ["D:\\Mental Omega\\INI\\BattleClient.ini#[ESURV]"]
+    }
+  ],
+  "campaign_acts_and_difficulties": {
+    "acts": [
+      {"en": "Act One", "zh": "第一幕", "source": "D:\\Mental Omega\\INI\\BattleClient.ini#[XACTONEALL]"},
+      {"en": "Act Two", "zh": "第二幕", "source": "D:\\Mental Omega\\INI\\BattleClient.ini#[XACTTWOALL]"},
+      {"en": "Foehn Origins", "zh": "焚风反抗军 - 起源", "source": "D:\\Mental Omega\\INI\\BattleClient.ini#[XORIGINF]"},
+      {"en": "Special Operations", "zh": "特殊行动", "source": "D:\\Mental Omega\\INI\\BattleClient.ini#[XCOVERTOPS]"}
+    ],
+    "difficulties": [
+      {"en": "Casual", "zh": "休闲", "source": "D:\\Mental Omega\\Resources\\CampaignSelector.ini#[lblEasy]"},
+      {"en": "Normal", "zh": "普通", "source": "D:\\Mental Omega\\Resources\\CampaignSelector.ini"},
+      {"en": "Mental", "zh": "终结", "source": "D:\\Mental Omega\\Resources\\CampaignSelector.ini"}
+    ]
+  }
+}

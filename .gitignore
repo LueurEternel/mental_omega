@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Heavy intermediate visual extraction/build caches (reproducible from D:\Mental Omega\ & scripts/)
+visual_cache/maps/
+visual_cache/_ini/
+visual_cache/_palettes/
+visual_cache/_tmp/
+visual_cache/_tmp_html/
+visual_cache/build_cache/
+visual_cache/units/*/raw/
+sample_red_dawn_assets/raw/
+
+# Pre-InkOS legacy drafts isolated locally
+archive_pre_inkos/
+
+# Secrets, logs, temp artifacts
+.env
+.env.*
+!.env.example
+*.log
+nul
+tmp_*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4166 @@
+{
+  "missionId": "ELAND",
+  "faction": "epsilon",
+  "category": "act1",
+  "act": 1,
+  "order": 6,
+  "mapFile": "ELAND.MAP",
+  "sourceArchive": "expandmo97.mix",
+  "metadata": {
+    "battleKey": "54",
+    "sideName": "Epsilon",
+    "description": "厄普西隆任务06：闭锁空间",
+    "longDescription": "尤里·厄普西隆第一幕——任务06——军事行动：闭锁空间@地点：摩洛哥，托德噶峡谷——玩家：天蝎组织@@盟军突袭了天蝎组织的一个地下掩体，并缴获了他们为心灵部门开发的机@动建设车原型。现在，天蝎组织必须在盟军知晓他们缴获的是何物，谁才@是真正威胁他们的敌人之前，摧毁机动建设车原型。@@   任务目标一：重新占领或摧毁建造场原型",
+    "summaryKey": "MAP:DESCLAND",
+    "uiNameKey": "MAP:TITLAND",
+    "briefingKey": "Brief:ELAND",
+    "loadMessageKey": "LoadMsg:ELAND",
+    "loadBriefingKey": "LoadBrief:ELAND"
+  },
+  "basic": {
+    "Name": "Epsilon A1 Mission: Landlocked",
+    "Theme": "Aenigmata",
+    "Player": "ScorpionCell House",
+    "Percent": "0",
+    "GameMode": "standard",
+    "HomeCell": "649",
+    "InitTime": "10000",
+    "Official": "yes",
+    "EndOfGame": "no",
+    "FreeRadar": "yes",
+    "IsPrivate": "yes",
+    "MaxPlayer": "8",
+    "MinPlayer": "2",
+    "SkipScore": "no",
+    "TrainCrate": "no",
+    "TruckCrate": "no",
+    "AltHomeCell": "650",
+    "MentalOmega": "yes",
+    "OneTimeOnly": "no",
+    "CarryOverCap": "0",
+    "NewINIFormat": "4",
+    "NextScenario": "",
+    "SkipMapSelect": "no",
+    "CarryOverMoney": "0.000000",
+    "AltNextScenario": "",
+    "MultiplayerOnly": "0",
+    "IceGrowthEnabled": "yes",
+    "VeinGrowthEnabled": "yes",
+    "TiberiumGrowthEnabled": "yes",
+    "IgnoreGlobalAITriggers": "yes",
+    "TiberiumDeathToVisceroid": "no"
+  },
+  "stats": {
+    "triggerCount": 54,
+    "eventTriggerCount": 54,
+    "eventCount": 63,
+    "tagCount": 53,
+    "actionTriggerCount": 54,
+    "action11Count": 14,
+    "action103Count": 0,
+    "action53Count": 17,
+    "uniqueCsfKeyCount": 13
+  },
+  "csfKeys": [
+    "MISSION:LAND02",
+    "MISSION:LAND03",
+    "MISSION:LAND07",
+    "mission:deasy",
+    "mission:dmedium",
+    "mission:dhard",
+    "MISSION:OBJC",
+    "MISSION:LAND09",
+    "MISSION:LAND04",
+    "MISSION:LAND05",
+    "MISSION:LAND06",
+    "MISSION:LAND08",
+    "MISSION:LAND10"
+  ],
+  "textActions": [
+    {
+      "triggerId": "01000071",
+      "triggerName": "[Intro]2 Reveal ConYard",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND02",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND02",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000071",
+      "triggerName": "[Intro]2 Reveal ConYard",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 4,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND03",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND03",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000073",
+      "triggerName": "[Intro]3 Camera Back",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND07",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND07",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000083",
+      "triggerName": "[Diff]Easy",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:deasy",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:deasy",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000085",
+      "triggerName": "[Diff]Medium",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:dmedium",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:dmedium",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000087",
+      "triggerName": "[Diff]Hard",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:dhard",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:dhard",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000089",
+      "triggerName": "[Win]/1.ConYard Gone",
+      "house": "ScorpionCell",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:OBJC",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:OBJC",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000092",
+      "triggerName": "[Alert] Message",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 1,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND09",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND09",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000097",
+      "triggerName": "[Intro]5 Objective",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND04",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND04",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000099",
+      "triggerName": "[TAG]/Obj1",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND04",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND04",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000101",
+      "triggerName": "[OTHER]/Plague Splatter",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND05",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND05",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000101",
+      "triggerName": "[OTHER]/Plague Splatter",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 1,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND06",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND06",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000136",
+      "triggerName": "[Alert] Warning MH",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND08",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND08",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000181",
+      "triggerName": "[OTHER]/Soviet Patrol",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:LAND10",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:LAND10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    }
+  ],
+  "action53Links": [
+    {
+      "sourceTriggerId": "01000002",
+      "sourceTriggerName": "[Alert] Enable Hard",
+      "actionIndex": 1,
+      "targetTriggerId": "01000049",
+      "targetTriggerName": "[Alert] US AI trigger"
+    },
+    {
+      "sourceTriggerId": "01000002",
+      "sourceTriggerName": "[Alert] Enable Hard",
+      "actionIndex": 2,
+      "targetTriggerId": "01000092",
+      "targetTriggerName": "[Alert] Message"
+    },
+    {
+      "sourceTriggerId": "01000011",
+      "sourceTriggerName": "[Alert] Attack ConYard",
+      "actionIndex": 2,
+      "targetTriggerId": "01000049",
+      "targetTriggerName": "[Alert] US AI trigger"
+    },
+    {
+      "sourceTriggerId": "01000011",
+      "sourceTriggerName": "[Alert] Attack ConYard",
+      "actionIndex": 6,
+      "targetTriggerId": "01000092",
+      "targetTriggerName": "[Alert] Message"
+    },
+    {
+      "sourceTriggerId": "01000053",
+      "sourceTriggerName": "[Alert] Team 1 MH",
+      "actionIndex": 2,
+      "targetTriggerId": "01000055",
+      "targetTriggerName": "[Alert] Team 2 MH"
+    },
+    {
+      "sourceTriggerId": "01000055",
+      "sourceTriggerName": "[Alert] Team 2 MH",
+      "actionIndex": 2,
+      "targetTriggerId": "01000057",
+      "targetTriggerName": "[Alert] Team 3 H"
+    },
+    {
+      "sourceTriggerId": "01000055",
+      "sourceTriggerName": "[Alert] Team 2 MH",
+      "actionIndex": 3,
+      "targetTriggerId": "01000063",
+      "targetTriggerName": "[Alert] Team 3 M"
+    },
+    {
+      "sourceTriggerId": "01000057",
+      "sourceTriggerName": "[Alert] Team 3 H",
+      "actionIndex": 2,
+      "targetTriggerId": "01000059",
+      "targetTriggerName": "[Alert] Team 4 H"
+    },
+    {
+      "sourceTriggerId": "01000059",
+      "sourceTriggerName": "[Alert] Team 4 H",
+      "actionIndex": 2,
+      "targetTriggerId": "01000061",
+      "targetTriggerName": "[Alert] Team 5 H"
+    },
+    {
+      "sourceTriggerId": "01000061",
+      "sourceTriggerName": "[Alert] Team 5 H",
+      "actionIndex": 2,
+      "targetTriggerId": "01000053",
+      "targetTriggerName": "[Alert] Team 1 MH"
+    },
+    {
+      "sourceTriggerId": "01000063",
+      "sourceTriggerName": "[Alert] Team 3 M",
+      "actionIndex": 2,
+      "targetTriggerId": "01000053",
+      "targetTriggerName": "[Alert] Team 1 MH"
+    },
+    {
+      "sourceTriggerId": "01000075",
+      "sourceTriggerName": "[OTHER]/Sell ConYard",
+      "actionIndex": 0,
+      "targetTriggerId": "01000091",
+      "targetTriggerName": "[OTHER]/Sell ConYard 2"
+    },
+    {
+      "sourceTriggerId": "01000077",
+      "sourceTriggerName": "[Alert] Enable Normal",
+      "actionIndex": 1,
+      "targetTriggerId": "01000049",
+      "targetTriggerName": "[Alert] US AI trigger"
+    },
+    {
+      "sourceTriggerId": "01000077",
+      "sourceTriggerName": "[Alert] Enable Normal",
+      "actionIndex": 2,
+      "targetTriggerId": "01000092",
+      "targetTriggerName": "[Alert] Message"
+    },
+    {
+      "sourceTriggerId": "01000081",
+      "sourceTriggerName": "[Lose]Lose 1",
+      "actionIndex": 0,
+      "targetTriggerId": "01000000",
+      "targetTriggerName": "[Lose]Lose 2"
+    },
+    {
+      "sourceTriggerId": "01000089",
+      "sourceTriggerName": "[Win]/1.ConYard Gone",
+      "actionIndex": 5,
+      "targetTriggerId": "01000079",
+      "targetTriggerName": "[Win]2.Win"
+    },
+    {
+      "sourceTriggerId": "01000097",
+      "sourceTriggerName": "[Intro]5 Objective",
+      "actionIndex": 3,
+      "targetTriggerId": "01000099",
+      "targetTriggerName": "[TAG]/Obj1"
+    }
+  ],
+  "triggers": {
+    "01000000": {
+      "id": "01000000",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[Lose]Lose 2",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000002": {
+      "id": "01000002",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Enable Hard",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000009": {
+      "id": "01000009",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Garrisons MH",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000011": {
+      "id": "01000011",
+      "house": "UnitedStates",
+      "linkedTriggerId": "01000091",
+      "name": "[Alert] Attack ConYard",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000027": {
+      "id": "01000027",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/US Home Cell Set",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000047": {
+      "id": "01000047",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Patrols MH",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000049": {
+      "id": "01000049",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] US AI trigger",
+      "disabled": true,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000051": {
+      "id": "01000051",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Debug]Reveal all",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000053": {
+      "id": "01000053",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 1 MH",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000055": {
+      "id": "01000055",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 2 MH",
+      "disabled": true,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000057": {
+      "id": "01000057",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 3 H",
+      "disabled": true,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000059": {
+      "id": "01000059",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 4 H",
+      "disabled": true,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000061": {
+      "id": "01000061",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 5 H",
+      "disabled": true,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000063": {
+      "id": "01000063",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Team 3 M",
+      "disabled": true,
+      "easy": false,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000065": {
+      "id": "01000065",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Garrisons H",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000067": {
+      "id": "01000067",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[Intro]1 Lock input",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000069": {
+      "id": "01000069",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]4 Mission Start",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000071": {
+      "id": "01000071",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]2 Reveal ConYard",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000073": {
+      "id": "01000073",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]3 Camera Back",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000075": {
+      "id": "01000075",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/Sell ConYard",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000077": {
+      "id": "01000077",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Enable Normal",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000079": {
+      "id": "01000079",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[Win]2.Win",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000081": {
+      "id": "01000081",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[Lose]Lose 1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000083": {
+      "id": "01000083",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Diff]Easy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000085": {
+      "id": "01000085",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Diff]Medium",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000087": {
+      "id": "01000087",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Diff]Hard",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000089": {
+      "id": "01000089",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[Win]/1.ConYard Gone",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000091": {
+      "id": "01000091",
+      "house": "ScorpionCell",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/Sell ConYard 2",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000092": {
+      "id": "01000092",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Message",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000097": {
+      "id": "01000097",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]5 Objective",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000099": {
+      "id": "01000099",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[TAG]/Obj1",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000101": {
+      "id": "01000101",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/Plague Splatter",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000107": {
+      "id": "01000107",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Car 1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000109": {
+      "id": "01000109",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Car 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000111": {
+      "id": "01000111",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Crates]",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000118": {
+      "id": "01000118",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000120": {
+      "id": "01000120",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000122": {
+      "id": "01000122",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 3",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000124": {
+      "id": "01000124",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 4",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000126": {
+      "id": "01000126",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 5",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000128": {
+      "id": "01000128",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para 6",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000130": {
+      "id": "01000130",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[PARA]/Para X",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000132": {
+      "id": "01000132",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[EASY]/Sell",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000135": {
+      "id": "01000135",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[EM]/Sell",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000136": {
+      "id": "01000136",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Alert] Warning MH",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000143": {
+      "id": "01000143",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro.Additional] Gatling Tank E",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000147": {
+      "id": "01000147",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro.Additional] Engis EM",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000161": {
+      "id": "01000161",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro.Additional] Engis H",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000174": {
+      "id": "01000174",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]Team up",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000176": {
+      "id": "01000176",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Intro]1.5 Switch",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000181": {
+      "id": "01000181",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/Soviet Patrol",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000183": {
+      "id": "01000183",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[EASY]/Destroy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000185": {
+      "id": "01000185",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Basic.Teams] Patrols E",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000187": {
+      "id": "01000187",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[OTHER]/Flag Splatter",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    }
+  },
+  "events": {
+    "01000000": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000002": {
+      "count": 1,
+      "items": [
+        {
+          "type": 15,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000009": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000011": {
+      "count": 1,
+      "items": [
+        {
+          "type": 6,
+          "paramFlag": 0,
+          "params": [
+            "7"
+          ]
+        }
+      ]
+    },
+    "01000027": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000047": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000049": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "01000051": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000053": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "75"
+          ]
+        },
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000055": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "35"
+          ]
+        }
+      ]
+    },
+    "01000057": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "35"
+          ]
+        }
+      ]
+    },
+    "01000059": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "35"
+          ]
+        }
+      ]
+    },
+    "01000061": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "40"
+          ]
+        }
+      ]
+    },
+    "01000063": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "35"
+          ]
+        }
+      ]
+    },
+    "01000065": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000067": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000069": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "19"
+          ]
+        }
+      ]
+    },
+    "01000071": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "7"
+          ]
+        }
+      ]
+    },
+    "01000073": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "17"
+          ]
+        }
+      ]
+    },
+    "01000075": {
+      "count": 1,
+      "items": [
+        {
+          "type": 32,
+          "paramFlag": 0,
+          "params": [
+            "54"
+          ]
+        }
+      ]
+    },
+    "01000077": {
+      "count": 1,
+      "items": [
+        {
+          "type": 15,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000079": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000081": {
+      "count": 1,
+      "items": [
+        {
+          "type": 11,
+          "paramFlag": 0,
+          "params": [
+            "7"
+          ]
+        }
+      ]
+    },
+    "01000083": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000085": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000087": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000089": {
+      "count": 1,
+      "items": [
+        {
+          "type": 61,
+          "paramFlag": 2,
+          "params": [
+            "0",
+            "YACNST"
+          ]
+        }
+      ]
+    },
+    "01000091": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000092": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000097": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "29"
+          ]
+        }
+      ]
+    },
+    "01000099": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "400"
+          ]
+        }
+      ]
+    },
+    "01000101": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "48"
+          ]
+        }
+      ]
+    },
+    "01000107": {
+      "count": 1,
+      "items": [
+        {
+          "type": 51,
+          "paramFlag": 0,
+          "params": [
+            "300"
+          ]
+        }
+      ]
+    },
+    "01000109": {
+      "count": 1,
+      "items": [
+        {
+          "type": 51,
+          "paramFlag": 0,
+          "params": [
+            "300"
+          ]
+        }
+      ]
+    },
+    "01000111": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000118": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000120": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000122": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000124": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000126": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000128": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "20"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000130": {
+      "count": 2,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "7"
+          ]
+        },
+        {
+          "type": 7,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000132": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000135": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000136": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "120"
+          ]
+        }
+      ]
+    },
+    "01000143": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000147": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000161": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000174": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000176": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000181": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "160"
+          ]
+        }
+      ]
+    },
+    "01000183": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000185": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000187": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        },
+        {
+          "type": 61,
+          "paramFlag": 2,
+          "params": [
+            "0",
+            "CALUNR02"
+          ]
+        }
+      ]
+    }
+  },
+  "tags": {
+    "01000001": {
+      "id": "01000001",
+      "persistence": 0,
+      "name": "[Lose]Lose 2 1",
+      "triggerId": "01000000"
+    },
+    "01000003": {
+      "id": "01000003",
+      "persistence": 0,
+      "name": "[Alert] Enable Hard 1",
+      "triggerId": "01000002"
+    },
+    "01000010": {
+      "id": "01000010",
+      "persistence": 0,
+      "name": "[Basic.Teams] Garrisons MH 1",
+      "triggerId": "01000009"
+    },
+    "01000012": {
+      "id": "01000012",
+      "persistence": 2,
+      "name": "[Alert] Attack ConYard 1",
+      "triggerId": "01000011"
+    },
+    "01000028": {
+      "id": "01000028",
+      "persistence": 0,
+      "name": "[OTHER]/US Home Cell Set 1",
+      "triggerId": "01000027"
+    },
+    "01000048": {
+      "id": "01000048",
+      "persistence": 0,
+      "name": "[Basic.Teams] Patrols MH 1",
+      "triggerId": "01000047"
+    },
+    "01000050": {
+      "id": "01000050",
+      "persistence": 0,
+      "name": "[Alert] US AI trigger 1",
+      "triggerId": "01000049"
+    },
+    "01000052": {
+      "id": "01000052",
+      "persistence": 0,
+      "name": "[Debug]Reveal all 1",
+      "triggerId": "01000051"
+    },
+    "01000054": {
+      "id": "01000054",
+      "persistence": 2,
+      "name": "[Alert] Team 1 MH 1",
+      "triggerId": "01000053"
+    },
+    "01000056": {
+      "id": "01000056",
+      "persistence": 2,
+      "name": "[Alert] Team 2 MH 1",
+      "triggerId": "01000055"
+    },
+    "01000058": {
+      "id": "01000058",
+      "persistence": 2,
+      "name": "[Alert] Team 3 H 1",
+      "triggerId": "01000057"
+    },
+    "01000060": {
+      "id": "01000060",
+      "persistence": 2,
+      "name": "[Alert] Team 4 H 1",
+      "triggerId": "01000059"
+    },
+    "01000062": {
+      "id": "01000062",
+      "persistence": 2,
+      "name": "[Alert] Team 5 H 1",
+      "triggerId": "01000061"
+    },
+    "01000064": {
+      "id": "01000064",
+      "persistence": 0,
+      "name": "[Alert] Team 3 M 1",
+      "triggerId": "01000063"
+    },
+    "01000066": {
+      "id": "01000066",
+      "persistence": 0,
+      "name": "[Basic.Teams] Garrisons H 1",
+      "triggerId": "01000065"
+    },
+    "01000068": {
+      "id": "01000068",
+      "persistence": 0,
+      "name": "[Intro]1 Lock input 1",
+      "triggerId": "01000067"
+    },
+    "01000070": {
+      "id": "01000070",
+      "persistence": 0,
+      "name": "[Intro]4 Mission Start 1",
+      "triggerId": "01000069"
+    },
+    "01000072": {
+      "id": "01000072",
+      "persistence": 0,
+      "name": "[Intro]2 Reveal ConYard 1",
+      "triggerId": "01000071"
+    },
+    "01000074": {
+      "id": "01000074",
+      "persistence": 0,
+      "name": "[Intro]3 Camera Back 1",
+      "triggerId": "01000073"
+    },
+    "01000076": {
+      "id": "01000076",
+      "persistence": 0,
+      "name": "[OTHER]/Sell ConYard 1",
+      "triggerId": "01000075"
+    },
+    "01000078": {
+      "id": "01000078",
+      "persistence": 0,
+      "name": "[Alert] Enable Normal 1",
+      "triggerId": "01000077"
+    },
+    "01000080": {
+      "id": "01000080",
+      "persistence": 0,
+      "name": "[Win]2.Win 1",
+      "triggerId": "01000079"
+    },
+    "01000082": {
+      "id": "01000082",
+      "persistence": 0,
+      "name": "[Lose]Lose 1 1",
+      "triggerId": "01000081"
+    },
+    "01000084": {
+      "id": "01000084",
+      "persistence": 0,
+      "name": "[Diff]Easy 1",
+      "triggerId": "01000083"
+    },
+    "01000086": {
+      "id": "01000086",
+      "persistence": 0,
+      "name": "[Diff]Medium 1",
+      "triggerId": "01000085"
+    },
+    "01000088": {
+      "id": "01000088",
+      "persistence": 0,
+      "name": "[Diff]Hard 1",
+      "triggerId": "01000087"
+    },
+    "01000090": {
+      "id": "01000090",
+      "persistence": 0,
+      "name": "[Win]/1.ConYard Gone 1",
+      "triggerId": "01000089"
+    },
+    "01000098": {
+      "id": "01000098",
+      "persistence": 0,
+      "name": "[Intro]5 Objective 1",
+      "triggerId": "01000097"
+    },
+    "01000100": {
+      "id": "01000100",
+      "persistence": 2,
+      "name": "[TAG]/Obj1 1",
+      "triggerId": "01000099"
+    },
+    "01000102": {
+      "id": "01000102",
+      "persistence": 0,
+      "name": "[OTHER]/Plague Splatter 1",
+      "triggerId": "01000101"
+    },
+    "01000108": {
+      "id": "01000108",
+      "persistence": 2,
+      "name": "[Basic.Teams] Car 1 1",
+      "triggerId": "01000107"
+    },
+    "01000110": {
+      "id": "01000110",
+      "persistence": 2,
+      "name": "[Basic.Teams] Car 2 1",
+      "triggerId": "01000109"
+    },
+    "01000112": {
+      "id": "01000112",
+      "persistence": 0,
+      "name": "[Crates] 1",
+      "triggerId": "01000111"
+    },
+    "01000119": {
+      "id": "01000119",
+      "persistence": 0,
+      "name": "[PARA]/Para 1 1",
+      "triggerId": "01000118"
+    },
+    "01000121": {
+      "id": "01000121",
+      "persistence": 0,
+      "name": "[PARA]/Para 2 1",
+      "triggerId": "01000120"
+    },
+    "01000123": {
+      "id": "01000123",
+      "persistence": 0,
+      "name": "[PARA]/Para 3 1",
+      "triggerId": "01000122"
+    },
+    "01000125": {
+      "id": "01000125",
+      "persistence": 0,
+      "name": "[PARA]/Para 4 1",
+      "triggerId": "01000124"
+    },
+    "01000127": {
+      "id": "01000127",
+      "persistence": 0,
+      "name": "[PARA]/Para 5 1",
+      "triggerId": "01000126"
+    },
+    "01000129": {
+      "id": "01000129",
+      "persistence": 0,
+      "name": "[PARA]/Para 6 1",
+      "triggerId": "01000128"
+    },
+    "01000131": {
+      "id": "01000131",
+      "persistence": 0,
+      "name": "[PARA]/Para X 1",
+      "triggerId": "01000130"
+    },
+    "01000133": {
+      "id": "01000133",
+      "persistence": 0,
+      "name": "[EASY]/Sell 1",
+      "triggerId": "01000132"
+    },
+    "01000134": {
+      "id": "01000134",
+      "persistence": 0,
+      "name": "[Alert] Message 1",
+      "triggerId": "01000092"
+    },
+    "01000137": {
+      "id": "01000137",
+      "persistence": 0,
+      "name": "[Alert] Warning MH 1",
+      "triggerId": "01000136"
+    },
+    "01000138": {
+      "id": "01000138",
+      "persistence": 0,
+      "name": "[EM]/Sell 1",
+      "triggerId": "01000135"
+    },
+    "01000144": {
+      "id": "01000144",
+      "persistence": 0,
+      "name": "[Intro.Additional] Gatling Tank E 1",
+      "triggerId": "01000143"
+    },
+    "01000148": {
+      "id": "01000148",
+      "persistence": 0,
+      "name": "[Intro.Additional] Engis EM 1",
+      "triggerId": "01000147"
+    },
+    "01000162": {
+      "id": "01000162",
+      "persistence": 0,
+      "name": "[Intro.Additional] Engis H 1",
+      "triggerId": "01000161"
+    },
+    "01000175": {
+      "id": "01000175",
+      "persistence": 0,
+      "name": "[Intro]Team up 1",
+      "triggerId": "01000174"
+    },
+    "01000177": {
+      "id": "01000177",
+      "persistence": 0,
+      "name": "[Intro]1.5 Switch 1",
+      "triggerId": "01000176"
+    },
+    "01000182": {
+      "id": "01000182",
+      "persistence": 0,
+      "name": "[OTHER]/Soviet Patrol 1",
+      "triggerId": "01000181"
+    },
+    "01000184": {
+      "id": "01000184",
+      "persistence": 0,
+      "name": "[EASY]/Destroy 1",
+      "triggerId": "01000183"
+    },
+    "01000186": {
+      "id": "01000186",
+      "persistence": 0,
+      "name": "[Basic.Teams] Patrols E 1",
+      "triggerId": "01000185"
+    },
+    "01000188": {
+      "id": "01000188",
+      "persistence": 0,
+      "name": "[OTHER]/Flag Splatter 1",
+      "triggerId": "01000187"
+    }
+  },
+  "actions": {
+    "01000000": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 2,
+          "param1": "0",
+          "param2": "7",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000002": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 6,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000049",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000092",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000009": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000005",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000007",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000008",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000011": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 6,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 6,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000049",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000011",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000002",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000077",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000092",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000027": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 137,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "D"
+        }
+      ]
+    },
+    "01000047": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000037",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000038",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000039",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000040",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000114",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000049": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 74,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 13,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 3,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 56,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000051": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 16,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000053": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000025",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000053",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000055",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000055": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000021",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000055",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000057",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000063",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000057": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000022",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000057",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000059",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000059": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000024",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000059",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000061",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000061": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000026",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000061",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000053",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000023",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000063": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000022",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000057",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000053",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000024",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000065": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000005",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "O"
+        },
+        {
+          "index": 1,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000005",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "P"
+        }
+      ]
+    },
+    "01000067": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 46,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_EstablishBattlefieldControl",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 34,
+          "param1": "0",
+          "param2": "18",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000069": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 47,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_BattleControlOnline",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000071": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 131,
+          "param1": "9",
+          "param2": "YACNST",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "120"
+        },
+        {
+          "index": 1,
+          "type": 112,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "Q"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND02",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 17,
+          "param1": "0",
+          "param2": "16",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND03",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 19,
+          "param1": "7",
+          "param2": "CameraSwitch",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "R"
+        }
+      ]
+    },
+    "01000073": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 112,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AZ"
+        },
+        {
+          "index": 1,
+          "type": 19,
+          "param1": "7",
+          "param2": "CameraSwitch",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND07",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000075": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000091",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000081",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000000",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000077": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 6,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000049",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000092",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000079": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 1,
+          "param1": "0",
+          "param2": "7",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000081": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000000",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000083": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:deasy",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000085": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:dmedium",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000087": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:dhard",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000089": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:OBJC",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000099",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000081",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000079",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000181",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000091": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 32,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 54,
+          "param1": "2",
+          "param2": "01000091",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000092": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND09",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000097": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND04",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_NewMissionObjective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 19,
+          "param1": "7",
+          "param2": "Objective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000099",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "R"
+        }
+      ]
+    },
+    "01000099": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND04",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "R"
+        }
+      ]
+    },
+    "01000101": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND05",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND06",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 104,
+          "param1": "5",
+          "param2": "01000104",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "0"
+        },
+        {
+          "index": 3,
+          "type": 19,
+          "param1": "7",
+          "param2": "PlagueSplatterSelect",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000107": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000105",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000109": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000106",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000111": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 108,
+          "param1": "0",
+          "param2": "9",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "W"
+        },
+        {
+          "index": 1,
+          "type": 108,
+          "param1": "0",
+          "param2": "2",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "X"
+        }
+      ]
+    },
+    "01000118": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000120": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AC"
+        }
+      ]
+    },
+    "01000122": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AD"
+        }
+      ]
+    },
+    "01000124": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "Y"
+        }
+      ]
+    },
+    "01000126": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "Z"
+        }
+      ]
+    },
+    "01000128": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AE"
+        }
+      ]
+    },
+    "01000130": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000117",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AF"
+        }
+      ]
+    },
+    "01000132": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 60,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000135": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 60,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000136": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND08",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000143": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000142",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000164",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000147": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000163",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000161": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000146",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000174": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000165",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000166",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000167",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000168",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000169",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000170",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000171",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000173",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000176": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 112,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AZ"
+        }
+      ]
+    },
+    "01000181": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000180",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "57",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:LAND10",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BD"
+        },
+        {
+          "index": 4,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000183": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 32,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000185": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000037",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000038",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000039",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000114",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000187": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000104",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AJ"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_ReinforcementsHaveArrived",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 19,
+          "param1": "7",
+          "param2": "CoreDestroyed",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    }
+  }
+}

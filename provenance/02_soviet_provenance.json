@@ -1,0 +1,5155 @@
+{
+  "faction": "soviet",
+  "compiled_from_shards": [
+    "provenance/shards/W_S01.json",
+    "provenance/shards/W_S02.json",
+    "provenance/shards/W_S03.json",
+    "provenance/shards/W_S04.json",
+    "provenance/shards/W_S05.json",
+    "provenance/shards/W_S06.json",
+    "provenance/shards/W_S07.json",
+    "provenance/shards/W_S08.json",
+    "provenance/shards/W_S09.json",
+    "provenance/shards/W_S10.json"
+  ],
+  "total_chapters": 43,
+  "chapters": [
+    {
+      "chapter_file": "chapters/02_soviet/01_SARCHE.md",
+      "chapter_title": "第1章 原型",
+      "mission_ids": [
+        "SARCHE"
+      ],
+      "chronological_index": 1,
+      "csf_keys_used": [
+        "brief:sarche",
+        "post:sarche",
+        "loadbrief:sarche",
+        "loadmsg:sarche",
+        "mission:arch01",
+        "mission:arche04",
+        "mission:arche06",
+        "mission:arche07",
+        "mission:arche08",
+        "mission:arche09",
+        "mission:arche10",
+        "mission:arche11",
+        "mission:arche12",
+        "mission:arche13",
+        "mission:arche14",
+        "mission:arche15",
+        "mission:arche16",
+        "mission:arche18",
+        "mission:arche19",
+        "mission:arche20",
+        "mission:arche21",
+        "mission:arche22",
+        "mission:arche23",
+        "mission:arche24",
+        "mission:arche25",
+        "mission:arche26",
+        "mission:arche27",
+        "mission:arche28",
+        "mission:arche29",
+        "mission:arche30",
+        "mission:arche31",
+        "mission:arche32",
+        "Name:Boris",
+        "Name:Morales",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:YURIHIMSELF",
+        "NAME:KAMAZ",
+        "NAME:DRONP",
+        "NAME:KSNK",
+        "NAME:RANGER",
+        "NAME:SNIPE2",
+        "NAME:E1",
+        "NAME:GuardianGI",
+        "NAME:ADOG",
+        "NAME:EnemySoldier",
+        "NAME:RANATEK",
+        "NAME:RANATCOIL",
+        "NAME:RANAFLMT",
+        "NAME:RAGAAAGUN"
+      ],
+      "map_sources": [
+        "sources/missions/SARCHE.json",
+        "sources/maps_raw/soviet/SARCHE.json",
+        "sources/mission_arsenals/soviet/SARCHE.json",
+        "SARCHE.MAP"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Archetype",
+        "https://moapyr.fandom.com/wiki/Timeline",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "鲍里斯 (Boris)",
+        "莫拉莱斯 (Morales)",
+        "沃尔科夫 (Volkov)",
+        "契特卡伊 (Chitzkoi)",
+        "尤里 (Yuri)",
+        "亚历山大·罗曼诺夫 (Alexander Romanov)",
+        "迈尔斯·哈里森下士 (原创美军警戒大兵视角)"
+      ],
+      "canon_outcome_summary": "1972年5月12日深夜，在美军即将撤离东乌克兰之际，鲍里斯与莫拉莱斯潜入盟军接管的前苏联科技中心，意外发现并装车带走了被封存在低温静滞舱中的沃尔科夫与契特卡伊躯体。尤里麾下心灵部门渗透者暗中通过心灵控制切断老式磁暴线圈电源并触发基地警报企图借美军之手销毁苏维埃王牌，莫拉莱斯驾卡玛兹卡车携躯体成功突围，鲍里斯独自殿后挡住重型坦克、巡逻车与四名空降狙击手的追杀后全身而退，为十年后1982年3月8日苏军全面进攻美国埋下伏笔。",
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000064",
+          "trigger_name": "[OTHER]/Drone Warning",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]; sounds: BeaconPlaced"
+        },
+        {
+          "trigger_id": "01000070",
+          "trigger_name": "[OTHER]/Drone Dead Sniper Penalty 2EM",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000072",
+          "trigger_name": "[OTHER]/Drone Dead Sniper Penalty 3",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000078",
+          "trigger_name": "[OTHER]/Drone Dead Sniper Penalty 4",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000084",
+          "trigger_name": "[OTHER]/Snipers R Dead",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000087",
+          "trigger_name": "[OTHER]/Drone Dead Sniper Penalty 2H",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000137",
+          "trigger_name": "[OTHER]/Random Yuri 1",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000141",
+          "trigger_name": "[OTHER]/Random Yuri 2",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000145",
+          "trigger_name": "[OTHER]/Random Yuri 3",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000163",
+          "trigger_name": "[OTHER]/Yuris Escape",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000093",
+          "trigger_name": "[CRATES]",
+          "summary": "Crate trigger (3 crate(s))"
+        },
+        {
+          "trigger_id": "YURI",
+          "trigger_name": "心灵专家 (YURI)",
+          "summary": "infantry placed for PsiCorps House (count=13)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "1972年乌克兰密林回收沃尔科夫与契特卡伊遗体时，鲍里斯与莫拉莱斯在实验室外围林区撞破了两名企图秘密撤离的陌生心灵特工（早期心灵军团雏形），短暂交火后留下几箱高能穿甲弹药。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/02_SBLEED.md",
+      "chapter_title": "第2章 血色蔓延",
+      "mission_ids": [
+        "SBLEED"
+      ],
+      "chronological_index": 2,
+      "csf_keys_used": [
+        "brief:sbleed",
+        "post:sbleed",
+        "loadbrief:sbleed",
+        "loadmsg:sbleed",
+        "mission:bleed01",
+        "mission:bleed02",
+        "mission:bleed03",
+        "mission:bleed04",
+        "mission:bleed05",
+        "mission:bleed06",
+        "mission:bleed07",
+        "mission:bleed08",
+        "mission:bleed09",
+        "mission:bleed10",
+        "mission:bleed11",
+        "mission:bleed12",
+        "mission:bleed14",
+        "mission:bleed15",
+        "mission:bleed16",
+        "mission:bleed17",
+        "mission:bleed18",
+        "mission:bleed20",
+        "mission:bleed21",
+        "mission:bleed22",
+        "mission:bleed23",
+        "mission:bleed24",
+        "Name:Boris",
+        "Name:DREDK",
+        "NAME:SUBX",
+        "NAME:SWLF",
+        "NAME:SAPCB",
+        "NAME:HTNK",
+        "NAME:SCAR",
+        "NAME:ZEP",
+        "NAME:E2",
+        "NAME:FLAKT",
+        "NAME:SHK",
+        "NAME:SENGINEER",
+        "NAME:SMCV",
+        "NAME:E1",
+        "NAME:GuardianGI",
+        "NAME:SEAL",
+        "NAME:JUMPJET",
+        "NAME:ETNK",
+        "NAME:ABRM",
+        "NAME:SFV",
+        "NAME:AERO",
+        "NAME:DESTH",
+        "NAME:DLPH",
+        "NAME:COMA",
+        "NAME:STRM",
+        "NAME:PILL",
+        "NAME:GAGUN",
+        "NAME:NASAMM",
+        "NAME:GAAIRB"
+      ],
+      "map_sources": [
+        "sources/missions/SBLEED.json",
+        "sources/maps_raw/soviet/SBLEED.json",
+        "sources/mission_arsenals/soviet/SBLEED.json",
+        "SBLEED.MAP"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Bleed_Red",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏俄指挥官 (Soviet General)",
+        "佐菲娅中尉 (Lt. Zofia)",
+        "鲍里斯 (Boris)",
+        "伊万·科瓦廖夫列兵 (原创犀牛重型坦克炮手视角)"
+      ],
+      "canon_outcome_summary": "1982年3月8日清晨（与盟军首关赤色黎明同时爆发），年轻苏俄指挥官率台风攻击潜艇、海狼炮艇与库兹涅佐夫无畏舰突袭纽约港，炸毁自由女神像后掩护野牛运输艇与鲍里斯抢滩曼哈顿；在苏联工程师修复被盟军炸毁的跨河桥梁维修小屋后，红军依托犀牛重型坦克、防空步兵、磁暴步兵与基洛夫飞艇摧毁纽约守军并建立前沿据点。战斗尾声，鲍里斯在曼哈顿秘密街巷遭尤里心灵部门特工以心灵控制力场压制并注射神经毒剂暗杀身亡，尤里势力随即悄然进驻曼哈顿中心筹建心灵信标。",
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000361",
+          "trigger_name": "[OTHER] Island Egg 1",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000469",
+          "trigger_name": "[BORIS]/Boris Here",
+          "summary": "signals: name_match; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000471",
+          "trigger_name": "[BORIS]/Boris Dead",
+          "summary": "signals: name_match; texts: [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000473",
+          "trigger_name": "[BORIS]/Boris Here Text",
+          "summary": "signals: name_match; sounds: BorisCreated"
+        },
+        {
+          "trigger_id": "01000510",
+          "trigger_name": "[BORIS]/Kill Boris If Still Not Dead",
+          "summary": "signals: name_match"
+        },
+        {
+          "trigger_id": "01000624",
+          "trigger_name": "Secret Goodie",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000646",
+          "trigger_name": "[BORIS]/Fix Boris House to Russia",
+          "summary": "signals: name_match"
+        },
+        {
+          "trigger_id": "01000648",
+          "trigger_name": "[OTHER] Island Egg 2",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000644",
+          "trigger_name": "[EASY]/Heal Crates After Statue",
+          "summary": "Crate trigger (2 crate(s), difficulty compensation)"
+        },
+        {
+          "trigger_id": "GHOST",
+          "trigger_name": "海豹突击队 (GHOST)",
+          "summary": "infantry placed for UnitedStates House (count=10)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Neutral House (count=4)"
+        },
+        {
+          "trigger_id": "LIMO",
+          "trigger_name": "豪华轿车 (LIMO)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "PICK",
+          "trigger_name": "皮卡货车 (PICK)",
+          "summary": "unit placed for Neutral House (count=6)"
+        },
+        {
+          "trigger_id": "RDROLLER",
+          "trigger_name": "压路机 (RDROLLER)",
+          "summary": "unit placed for Neutral House (count=3)"
+        },
+        {
+          "trigger_id": "ROLLER",
+          "trigger_name": "蒸汽压路机 (ROLLER)",
+          "summary": "unit placed for Neutral House (count=2)"
+        },
+        {
+          "trigger_id": "FBOAT",
+          "trigger_name": "渔船 (FBOAT)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "MTRUCKB",
+          "trigger_name": "怪物卡车 (MTRUCKB)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral House (count=7)"
+        },
+        {
+          "trigger_id": "01000450",
+          "trigger_name": "[OTHER] Change House Airport",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000612",
+          "trigger_name": "[Attack]/11.Tanya MH Disable",
+          "summary": "structure placed for UnitedStates House (count=1)"
+        },
+        {
+          "trigger_id": "CASANF16",
+          "trigger_name": "灯塔 (CASANF16)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAHBNK",
+          "trigger_name": "直升机碉堡 (CAHBNK)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "纽约登陆战的冷冽点缀：苏军炮火摧毁了自由岛周边政要逃生用的白色加长豪华轿车；随着全城陷入火海，工兵在曼哈顿地堡里截获了一枚美军未及发射的战术导弹装药箱。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/03_SGGATE.md",
+      "chapter_title": "第3章 金门之战",
+      "mission_ids": [
+        "SGGATE"
+      ],
+      "chronological_index": 3,
+      "csf_keys_used": [
+        "brief:sggate",
+        "post:sggate",
+        "loadbrief:sggate",
+        "loadmsg:sggate",
+        "mission:gate01",
+        "mission:gate02",
+        "mission:gate03",
+        "mission:gate04",
+        "mission:gate05",
+        "mission:gate06",
+        "mission:gate08",
+        "mission:gate09",
+        "mission:gate10",
+        "mission:gate11",
+        "mission:gate12",
+        "mission:gate13",
+        "mission:gate14",
+        "mission:gate15",
+        "mission:gate16",
+        "mission:gate17",
+        "mission:gate18",
+        "mission:gate19",
+        "mission:gate20",
+        "mission:gate21",
+        "mission:gate22",
+        "mission:gate23",
+        "mission:gate24",
+        "mission:gate25",
+        "Name:YURIHIMSELF",
+        "Name:DREDK",
+        "Name:AERO",
+        "NAME:SUBX",
+        "NAME:SWLF",
+        "NAME:SAPCB",
+        "NAME:HTNK",
+        "NAME:SCAR",
+        "NAME:SHK",
+        "NAME:DESO2",
+        "NAME:FLAMER",
+        "NAME:BOREK",
+        "NAME:PTROOP",
+        "NAME:CAARTY",
+        "NAME:NASAMM",
+        "NAME:DESTH",
+        "NAME:AEGIS",
+        "NAME:CARRIERE",
+        "NAME:DLPH",
+        "NAME:LCRFB",
+        "NAME:ETNK",
+        "NAME:ABRM",
+        "NAME:SFV",
+        "NAME:E1",
+        "NAME:GuardianGI",
+        "NAME:SEAL"
+      ],
+      "map_sources": [
+        "sources/missions/SGGATE.json",
+        "sources/maps_raw/soviet/SGGATE.json",
+        "sources/mission_arsenals/soviet/SGGATE.json",
+        "SGGATE.MAP"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Golden_Gate",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏俄指挥官 (Soviet General)",
+        "佐菲娅中尉 (Lt. Zofia)",
+        "尤里 (Yuri)",
+        "帕维尔·莫罗佐夫上士 (原创台风攻击潜艇声呐员视角)",
+        "阿列克谢·别洛夫下士 (原创磁暴步兵副班长视角)",
+        "托马斯·布雷迪准尉 (原创恶魔岛守卫大兵被心控视角)"
+      ],
+      "canon_outcome_summary": "1982年春，苏俄远东舰队凭借台风攻击潜艇、海狼炮艇与仅存的两艘库兹涅佐夫无畏舰歼灭加州舰队及海岸巨炮；由于登陆部队没有机动建设车，苏联工程师在海岸夺取盟军战争工厂生产旅行者运输艇，随后磁暴步兵切断恶魔岛供电使爱国者防空导弹瘫痪并摧毁天火防空坦克，掩护尤里心灵部门超能力部队空降接管恶魔岛监狱并心控岛上俘虏展开秘密实验。拉丁同盟喷火工兵、破坏神载具与苏俄辐射工兵随后扫清旧金山残敌，并从美军废墟截获总统迈克尔·杜根身处德克萨斯州的绝密情报。",
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000029",
+          "trigger_name": "[OTHER]/Amphibious Forces Soon",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000034",
+          "trigger_name": "[OTHER]/Civilian Beach Panic",
+          "summary": "signals: other_tag; sounds: CivAllFear"
+        },
+        {
+          "trigger_id": "01000036",
+          "trigger_name": "[OTHER]/Civilian Beach Panic Timed",
+          "summary": "signals: other_tag; sounds: CivAllFear"
+        },
+        {
+          "trigger_id": "01000161",
+          "trigger_name": "[OTHER]/Rocketeer Introduction",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000187",
+          "trigger_name": "[OTHER]/DESO Introduction",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000189",
+          "trigger_name": "[OTHER]BOROLOLO H",
+          "summary": "signals: name_match; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000208",
+          "trigger_name": "[OTHER]/Tank Reinforcements",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000223",
+          "trigger_name": "[OTHER]/Infantry Reinforcements",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000233",
+          "trigger_name": "[OTHER]/Ships 1",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000235",
+          "trigger_name": "[OTHER]/Ships 2",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000241",
+          "trigger_name": "[OTHER]/ParaNorth",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000244",
+          "trigger_name": "[OTHER]/ParaSouth",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000249",
+          "trigger_name": "[OTHER]/KillMiners",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000253",
+          "trigger_name": "[OTHER]/Ships 3",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000255",
+          "trigger_name": "[OTHER]/Hint about Power",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000260",
+          "trigger_name": "[OTHER]/RepDrone All",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000274",
+          "trigger_name": "[OTHER]Voyagers 2",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000277",
+          "trigger_name": "[OTHER]/Warhawk 1 MH",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000369",
+          "trigger_name": "[OTHER]BOROLOLO",
+          "summary": "signals: name_match; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000385",
+          "trigger_name": "[OTHER]/RepDrone Easy",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000387",
+          "trigger_name": "[OTHER]/RepDrone Normal",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000389",
+          "trigger_name": "[OTHER]/Warhawk 2 H",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000393",
+          "trigger_name": "[OTHER]/Lifeguard",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000395",
+          "trigger_name": "[OTHER]/Mansion Crate 1",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "01000397",
+          "trigger_name": "[OTHER]/Mansion Crate 2",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 1"
+        },
+        {
+          "trigger_id": "GHOST",
+          "trigger_name": "海豹突击队 (GHOST)",
+          "summary": "infantry placed for UnitedStates House (count=3)"
+        },
+        {
+          "trigger_id": "PROPA",
+          "trigger_name": "宣传车 (PROPA)",
+          "summary": "unit placed for Neutral House (count=2)"
+        },
+        {
+          "trigger_id": "CREAM",
+          "trigger_name": "冰淇淋车 (CREAM)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "FBOAT",
+          "trigger_name": "渔船 (FBOAT)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000316",
+          "trigger_name": "[LCRF]/A.Trans 0 to Bottom Start",
+          "summary": "structure placed for UnitedStates House (count=1)"
+        },
+        {
+          "trigger_id": "01000352",
+          "trigger_name": "[OTHER]Change Airport",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASANF16",
+          "trigger_name": "灯塔 (CASANF16)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT05",
+          "trigger_name": "雕塑 (CASTAT05)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000330",
+          "trigger_name": "[LCRF]/A.Trans 0 to Top Start",
+          "summary": "structure placed for UnitedStates House (count=1)"
+        },
+        {
+          "trigger_id": "01000206",
+          "trigger_name": "[ATTACK]/PP2 Attacked",
+          "summary": "structure placed for UnitedStates House (count=1)"
+        },
+        {
+          "trigger_id": "01000199",
+          "trigger_name": "[ATTACK]/PP1 Attacked",
+          "summary": "structure placed for UnitedStates House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT03",
+          "trigger_name": "雕塑 (CASTAT03)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT04",
+          "trigger_name": "雕塑 (CASTAT04)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT06",
+          "trigger_name": "雕塑 (CASTAT06)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "旧金山金门登陆战中，一名动员兵抢占海滩木制救生员瞭望塔充当临时炮兵观察哨；城市富人区的两座临海豪宅在巷战中被夷平，露出地下私藏的美元金库。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/04_COOP-S01.md",
+      "chapter_title": "第4章 针尖麦芒",
+      "mission_ids": [
+        "COOP-S01"
+      ],
+      "chronological_index": 4,
+      "csf_keys_used": [
+        "mission:scoop01",
+        "mission:scoop02",
+        "mission:scoop03",
+        "mission:scoop06",
+        "mission:scoop07",
+        "mission:scoop08",
+        "mission:scoop09",
+        "mission:scoop10",
+        "mission:scoop11",
+        "mission:scoop12",
+        "mission:scoop13",
+        "mission:scoop14",
+        "mission:c21grand",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:DREDK",
+        "NAME:JTNK",
+        "NAME:HFTK",
+        "NAME:BGGY",
+        "NAME:BURA",
+        "NAME:BOREK",
+        "NAME:SUBX",
+        "NAME:SWLF",
+        "NAME:SMCV",
+        "NAME:E2",
+        "NAME:FLAKT",
+        "NAME:FLAMER",
+        "NAME:SHK",
+        "NAME:DESO2",
+        "NAME:IVAN",
+        "NAME:STRM",
+        "NAME:COMA",
+        "NAME:CARRIERE",
+        "NAME:DESTH",
+        "NAME:DLPH",
+        "NAME:ABRM",
+        "NAME:ETNK",
+        "NAME:SFV",
+        "NAME:SEAL",
+        "NAME:RIOTT",
+        "NAME:E1",
+        "NAME:GuardianGI",
+        "NAME:CAARTY",
+        "NAME:NASAMM",
+        "NAME:PILL"
+      ],
+      "map_sources": [
+        "sources/missions/COOP-S01.json",
+        "sources/maps_raw/soviet/COOP-S01.json",
+        "sources/mission_arsenals/soviet/COOP-S01.json",
+        "coop_sneedle.map"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Needlehead",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "雷泽诺夫中校 (Lt. Col. Reznov)",
+        "库可夫中校 (Lt. Col. Krukov)",
+        "马特奥·席尔瓦中尉 (原创拉丁同盟捷豹战斗坦克车长视角)",
+        "汉娜·贝克中士 (原创西雅图太空针塔守卫大兵观测员视角)"
+      ],
+      "canon_outcome_summary": "紧接金门之战后，拉丁同盟双路突击集群在雷泽诺夫与库可夫两位苏俄中校协助下北上攻打西雅图，顶住美军风暴之子战机空袭与海岸巨炮轰击，借助普吉特海湾库兹涅佐夫无畏舰与陆上增援的布拉提诺火箭车拔除巨炮阵地，抢占西雅图太空针塔控制全域视野并消灭城内全部美国守军，彻底将美国太平洋西海岸纳入苏维埃阵营掌控。",
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000117",
+          "trigger_name": "Garrison Macrosoft P1",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000119",
+          "trigger_name": "Garrison Macrosoft P2",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000082",
+          "trigger_name": "WaterCrates",
+          "summary": "Crate trigger (5 crate(s))"
+        },
+        {
+          "trigger_id": "01000086",
+          "trigger_name": "Crates Easy",
+          "summary": "Crate trigger (2 crate(s))"
+        },
+        {
+          "trigger_id": "01000088",
+          "trigger_name": "Crates Easy Medium",
+          "summary": "Crate trigger (2 crate(s))"
+        },
+        {
+          "trigger_id": "01000002",
+          "trigger_name": "GiveUnits_D_New",
+          "summary": "infantry placed for Neutral (count=10)"
+        },
+        {
+          "trigger_id": "0C2AB14C",
+          "trigger_name": "GiveUnits_A",
+          "summary": "infantry placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "0C2ADD5C",
+          "trigger_name": "GiveUnits_B",
+          "summary": "infantry placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Neutral (count=4)"
+        },
+        {
+          "trigger_id": "0C2B5F3C",
+          "trigger_name": "GiveUnits_D",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "0C2ADA3C",
+          "trigger_name": "GiveUnits_C",
+          "summary": "structure placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral (count=4)"
+        },
+        {
+          "trigger_id": "CAHBNK",
+          "trigger_name": "直升机碉堡 (CAHBNK)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "极佳的时代背景细节：雷泽诺夫与库可夫率部横扫西雅图市区时，动员兵排进驻了一座玻璃幕墙写着“Macrosoft”的科技巨头总部大楼充当狙击据点，从董事长办公室搜出大笔流动资金。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/05_SHBD.md",
+      "chapter_title": "第5章 生日快乐",
+      "mission_ids": [
+        "SHBD"
+      ],
+      "chronological_index": 5,
+      "map_sources": [
+        "sources/missions/SHBD.json",
+        "sources/mission_arsenals/soviet/SHBD.json",
+        "sources/maps_raw/soviet/SHBD.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Happy_Birthday",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "何塞·阿尔卡迪奥·莫拉莱斯上校",
+        "迈克尔·杜根总统",
+        "尤里",
+        "鲍里斯（回忆提及）",
+        "马特奥·鲁伊斯中尉",
+        "丹尼尔·默瑟中尉"
+      ],
+      "canon_outcome_summary": "拉丁同盟先遣部队与莫拉莱斯上校在圣安东尼奥清除盟军备用空军基地并摧毁阿拉莫要塞，迫使杜根总统逃往北部空军基地，随后被莫拉莱斯用热线狙击步枪击毙。",
+      "csf_keys_used": [
+        "brief:shbd",
+        "post:shbd",
+        "loadbrief:shbd",
+        "loadmsg:shbd",
+        "mission:hbd01",
+        "mission:hbd02",
+        "mission:hbd03",
+        "mission:hbd04",
+        "mission:hbd06",
+        "mission:hbd07",
+        "mission:hbd08",
+        "mission:hbd09",
+        "mission:hbd10",
+        "mission:hbd11",
+        "mission:hbd12",
+        "mission:hbd13",
+        "mission:hbd14",
+        "mission:hbd15",
+        "mission:hbd16",
+        "mission:hbd19",
+        "mission:hbd20",
+        "mission:hbd21",
+        "mission:hbd22",
+        "mission:hbd23",
+        "mission:hbd24",
+        "mission:hbd25",
+        "mission:hbd26",
+        "mission:hbd27",
+        "mission:hbd30",
+        "mission:hbd31",
+        "mission:hbd32",
+        "mission:hbd33",
+        "mission:hbd34",
+        "mission:hbd35",
+        "mission:hbd36",
+        "mission:hbd37",
+        "Name:Morales",
+        "Name:PRESD",
+        "Name:BURA",
+        "Name:BGGY",
+        "Name:BOREK",
+        "Name:JTNK",
+        "Name:HFTK",
+        "Name:IVAN",
+        "Name:SMCV",
+        "Name:ABRM",
+        "Name:ETNK",
+        "Name:SFV",
+        "Name:AHMV",
+        "Name:COMA",
+        "Name:CAARTY",
+        "Name:GAAIRB",
+        "Name:CADOME",
+        "Name:CATEXS02",
+        "Name:STALL",
+        "Name:SEAL",
+        "Name:RIOTT",
+        "Name:JUMPJET",
+        "Name:SecretService",
+        "Name:FLAMER",
+        "Name:FLAKT",
+        "Name:SHK"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000122",
+          "trigger_name": "[OTHER]/Morales at position",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: ObjectiveComplete"
+        },
+        {
+          "trigger_id": "01000124",
+          "trigger_name": "[OTHER]/2 Stormchild",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000130",
+          "trigger_name": "[OTHER]/Second Base Warning",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000134",
+          "trigger_name": "[OTHER]/Refinery Exists",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000136",
+          "trigger_name": "[OTHER]/Airbase 2 Destroyed",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: ObjectiveComplete"
+        },
+        {
+          "trigger_id": "01000199",
+          "trigger_name": "[OTHER]/Destroy Radar Dome",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000203",
+          "trigger_name": "[OTHER]/Radar Dome Not Destroyed",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000216",
+          "trigger_name": "[OTHER]Borilloz E",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000220",
+          "trigger_name": "[OTHER]/Morales Dies No Lose",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000347",
+          "trigger_name": "[OTHER]/Air Transport",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000359",
+          "trigger_name": "[OTHER]Borilloz",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000379",
+          "trigger_name": "[OTHER]Revealer",
+          "summary": "signals: name_match; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000386",
+          "trigger_name": "[OTHER]BURA",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000406",
+          "trigger_name": "[OTHER]/Crazy Ivan Introduction",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000432",
+          "trigger_name": "[OTHER]/Sneaky Car",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000434",
+          "trigger_name": "[OTHER]/Sneaky Die",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000184",
+          "trigger_name": "[CRATE]",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000257",
+          "trigger_name": "[D]EASY",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000424",
+          "trigger_name": "[EASY]/Morales Crates",
+          "summary": "Crate trigger (2 crate(s), difficulty compensation)"
+        },
+        {
+          "trigger_id": "01000428",
+          "trigger_name": "[ATTACK]/Heal Crates",
+          "summary": "Crate trigger (3 crate(s))"
+        },
+        {
+          "trigger_id": "GHOST",
+          "trigger_name": "海豹突击队 (GHOST)",
+          "summary": "infantry placed for UnitedStates House (count=7)"
+        },
+        {
+          "trigger_id": "01000361",
+          "trigger_name": "[EM]/Destroy",
+          "summary": "infantry placed for Europeans House (count=3)"
+        },
+        {
+          "trigger_id": "LIMO",
+          "trigger_name": "豪华轿车 (LIMO)",
+          "summary": "unit placed for Neutral House (count=3)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "ROLLER",
+          "trigger_name": "蒸汽压路机 (ROLLER)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000395",
+          "trigger_name": "[PRESIDENT]/1.Base Entered Fuse",
+          "summary": "structure placed for UnitedStates House (count=2)"
+        },
+        {
+          "trigger_id": "CAHBNK",
+          "trigger_name": "直升机碉堡 (CAHBNK)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAWASH11",
+          "trigger_name": "建筑物 (CAWASH11)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAWASH09",
+          "trigger_name": "建筑物 (CAWASH09)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT06",
+          "trigger_name": "雕塑 (CASTAT06)",
+          "summary": "structure placed for Neutral House (count=3)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral House (count=4)"
+        },
+        {
+          "trigger_id": "CASTAT05",
+          "trigger_name": "雕塑 (CASTAT05)",
+          "summary": "structure placed for Neutral House (count=3)"
+        },
+        {
+          "trigger_id": "CASTAT04",
+          "trigger_name": "雕塑 (CASTAT04)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAPOWR",
+          "trigger_name": "科技发电厂 (CAPOWR)",
+          "summary": "structure placed for Neutral House (count=2)"
+        },
+        {
+          "trigger_id": "CASTAT07",
+          "trigger_name": "雕塑 (CASTAT07)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "莫拉莱斯奇袭行动的顺手战果：在立交桥下鬼祟穿梭试图转移机密物资的美军厢式货车被热能狙击手一枪打爆，车厢散落的补给箱正好强化了突击小队。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/06_SSIDE.md",
+      "chapter_title": "第6章 副作用",
+      "mission_ids": [
+        "SSIDE"
+      ],
+      "chronological_index": 6,
+      "map_sources": [
+        "sources/missions/SSIDE.json",
+        "sources/mission_arsenals/soviet/SSIDE.json",
+        "sources/maps_raw/soviet/SSIDE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Side_Effect",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏俄指挥官",
+        "伊万·格罗莫夫",
+        "卡捷琳娜·沃罗诺娃上尉",
+        "阿列克谢·科尔尼洛夫"
+      ],
+      "canon_outcome_summary": "太平洋阵线突袭海参崴港，苏俄守军在内部出现白军残部倒戈、斯大林之拳原型失踪及中国久未回应的重重危机下以恐怖机器人与自爆卡车苦撑，最终迎来两艘中国库兹涅佐夫无畏舰驰援并成功击退敌舰队。",
+      "csf_keys_used": [
+        "brief:sside",
+        "post:sside",
+        "loadbrief:sside",
+        "loadmsg:sside",
+        "mission:sov04:barrels",
+        "mission:sov04:dred",
+        "mission:sov04:drone",
+        "mission:sov04:shack",
+        "mission:sov04:sovdef",
+        "mission:sov04:cash",
+        "mission:sov04:demot",
+        "mission:sov04:intro3",
+        "mission:sov04:timer",
+        "mission:sov04:prob",
+        "Name:MWF",
+        "Name:DREDK",
+        "Name:SUBX",
+        "Name:SWLF",
+        "Name:HTNK",
+        "Name:SCAR",
+        "Name:BOREK",
+        "Name:HARV",
+        "Name:DRON",
+        "Name:DTRUCK2",
+        "Name:CARRIERE",
+        "Name:DESTH",
+        "Name:LCRFB",
+        "Name:HOVERTANK",
+        "Name:ZEPH",
+        "Name:ENFO",
+        "Name:SEAL",
+        "Name:JUMPJET",
+        "Name:GuardianGI",
+        "Name:E1",
+        "Name:E2",
+        "Name:FLAKT",
+        "Name:SHK",
+        "Name:FLAMER",
+        "Name:NACNST",
+        "Name:NAPOWR",
+        "Name:NALASR",
+        "Name:NAFLAK",
+        "Name:NABNKR"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000066",
+          "trigger_name": "[Other]Terror Drone Introduction",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000073",
+          "trigger_name": "[Other]False Alarm Before Real Alarm",
+          "summary": "signals: audio:CoreDestroyed, other_tag; texts: [object Object]; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "01000122",
+          "trigger_name": "[Other]Mainland Bridge Fixers 2",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000246",
+          "trigger_name": "[Other]Dreadnoughts 02",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000256",
+          "trigger_name": "[Other]Barrels",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000181",
+          "trigger_name": "[Ob1]Give Player Money Crates",
+          "summary": "Crate trigger (3 crate(s))"
+        },
+        {
+          "trigger_id": "01000259",
+          "trigger_name": "[Easy]/Crates",
+          "summary": "Crate trigger (3 crate(s), difficulty compensation)"
+        },
+        {
+          "trigger_id": "PROPA",
+          "trigger_name": "宣传车 (PROPA)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT05",
+          "trigger_name": "雕塑 (CASTAT05)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT04",
+          "trigger_name": "雕塑 (CASTAT04)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "夏威夷/太平洋前哨战中，巡逻警戒哨误触了敌前预警信号，导致后方两支待命的波里洛重炮与磁暴突击队提前冲出掩体投入迎战，反而打乱了敌军试探。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/07_COOP-S02.md",
+      "chapter_title": "第7章 烧尽",
+      "mission_ids": [
+        "COOP-S02"
+      ],
+      "chronological_index": 7,
+      "map_sources": [
+        "sources/missions/COOP-S02.json",
+        "sources/mission_arsenals/soviet/COOP-S02.json",
+        "sources/maps_raw/soviet/COOP-S02.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Burned_Alive",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "尼古拉·奥西波夫",
+        "谢尔盖·塔拉索夫",
+        "佐藤健二中尉"
+      ],
+      "canon_outcome_summary": "与海参崴防卫战同步，两支以喷火工兵为核心的苏俄突击小队潜入被白军叛徒出卖而失守的达利涅戈尔斯克，焚毁发电厂与核子反应炉切断被占磁暴线圈电力，全歼当地太平洋阵线守军、西风火炮及叛徒。",
+      "csf_keys_used": [
+        "mission:burn01",
+        "mission:burn02",
+        "mission:burn03",
+        "mission:burn04",
+        "mission:burn05",
+        "mission:burn06",
+        "mission:burn07",
+        "mission:burn08",
+        "Name:TESLA",
+        "Name:FLAMER",
+        "Name:E2",
+        "Name:FLAKT",
+        "Name:SHK",
+        "Name:NANRCT",
+        "Name:ZEPH",
+        "Name:HOVERTANK",
+        "Name:TENGU",
+        "Name:CMIN",
+        "Name:SNIPE2",
+        "Name:SEAL",
+        "Name:ADOG",
+        "Name:PILL",
+        "Name:GAGUN",
+        "Name:NASAMM",
+        "Name:CASAM"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000040",
+          "trigger_name": "[OTHER]/Crates",
+          "summary": "signals: other_tag, bonus_crate; crates: 6"
+        },
+        {
+          "trigger_id": "01000049",
+          "trigger_name": "[OTHER]/Reveal Bridge 2",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000054",
+          "trigger_name": "[OTHER]/Bottom Tesla Coils",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000059",
+          "trigger_name": "[OTHER]/Reveal 109",
+          "summary": "signals: other_tag; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000095",
+          "trigger_name": "[OTHER]/Zephyr Beacon",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000113",
+          "trigger_name": "[OTHER]/Low Power Pacific",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000130",
+          "trigger_name": "[OTHER]Kill P3 MCV",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000132",
+          "trigger_name": "[OTHER]HealCrate",
+          "summary": "signals: other_tag, bonus_crate; crates: 2"
+        },
+        {
+          "trigger_id": "01000148",
+          "trigger_name": "[OTHER]Kill P4 MCV",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000151",
+          "trigger_name": "[EGG]/Bear",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000134",
+          "trigger_name": "[NON-HARD]/Crates",
+          "summary": "Crate trigger (6 crate(s))"
+        },
+        {
+          "trigger_id": "COW",
+          "trigger_name": "奶牛 (COW)",
+          "summary": "infantry placed for Neutral (count=8)"
+        },
+        {
+          "trigger_id": "01000019",
+          "trigger_name": "[CHANGE]/P3",
+          "summary": "infantry placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "ALL",
+          "trigger_name": "鳄鱼 (ALL)",
+          "summary": "infantry placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "JOSH",
+          "trigger_name": "猴子 (JOSH)",
+          "summary": "infantry placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "01000021",
+          "trigger_name": "[CHANGE]/P3 Unit",
+          "summary": "infantry placed for Neutral (count=3)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "NACNST",
+          "trigger_name": "苏联建造场 (NACNST)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "NAHAND",
+          "trigger_name": "苏联兵营 (NAHAND)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "NAWEAP",
+          "trigger_name": "苏联战争工厂 (NAWEAP)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT05",
+          "trigger_name": "雕塑 (CASTAT05)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "01000144",
+          "trigger_name": "[CHANGE]/P4",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "焦土寒带作战的生存侧写：冻原林区里一头误闯交火线的北极熊被流弹惊扰后扑向部队，击毙后在熊穴旁的猎人木屋里翻出了军医急救包与防寒药箱。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/08_SPEACE.md",
+      "chapter_title": "第8章 和平条约",
+      "mission_ids": [
+        "SPEACE"
+      ],
+      "chronological_index": 8,
+      "map_sources": [
+        "sources/missions/SPEACE.json",
+        "sources/mission_arsenals/soviet/SPEACE.json",
+        "sources/maps_raw/soviet/SPEACE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Peace_Treaty",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏俄指挥官",
+        "瓦西里·库兹涅佐夫上尉",
+        "卡洛斯·门德斯中士",
+        "卡西米尔·诺瓦克",
+        "凯莱布·哈珀中士",
+        "克拉拉·本森",
+        "尤里"
+      ],
+      "canon_outcome_summary": "苏俄指挥官在圣路易斯肃清布希体育场并建起心灵信标，护送破坏者摧毁敌方科技导弹发射井并借助基洛夫飞艇与超能力部队守住电力与防线，成功激活信标心控全城美军与平民；然而北方芝加哥的心灵控制增幅器被盟军摧毁，最高指挥部随即向芝加哥发射MIDAS弹头。",
+      "csf_keys_used": [
+        "brief:speace",
+        "post:speace",
+        "loadbrief:speace",
+        "loadmsg:speace",
+        "mission:sov05:intro",
+        "mission:sov05:intro2",
+        "mission:sov05:intro3",
+        "mission:sov05:ob1",
+        "mission:sov05:ob2",
+        "mission:sov05:ob3",
+        "mission:sov05:obx",
+        "mission:sov05:bunker",
+        "mission:sov05:saboteur",
+        "mission:sov05:misc1",
+        "mission:sov05:misc3",
+        "mission:sov05:misc4",
+        "mission:sov05:power1",
+        "mission:sov05:power2",
+        "mission:sov05:teslacoil",
+        "mission:sov05:alterend",
+        "mission:baseundercontrol",
+        "Name:NAPSYB",
+        "Name:NAPSYA",
+        "Name:ZEP",
+        "Name:PTROOP",
+        "Name:SBTR",
+        "Name:DESO2",
+        "Name:CAMISL",
+        "Name:STRM",
+        "Name:COMA",
+        "Name:ABRM",
+        "Name:ETNK",
+        "Name:SFV",
+        "Name:ENFO",
+        "Name:LCRFB",
+        "Name:CAARTY",
+        "Name:HTNK",
+        "Name:SCAR",
+        "Name:SHK",
+        "Name:FLAMER",
+        "Name:FLAKT",
+        "Name:E2",
+        "Name:TESLA",
+        "Name:NATECHZ",
+        "Name:GABUNK"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000167",
+          "trigger_name": "No Cars",
+          "summary": "signals: audio:CoreDestroyed, name_match; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "GHOST",
+          "trigger_name": "海豹突击队 (GHOST)",
+          "summary": "infantry placed for USA House (count=1)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Guild1 House (count=1)"
+        },
+        {
+          "trigger_id": "PICK",
+          "trigger_name": "皮卡货车 (PICK)",
+          "summary": "unit placed for Guild1 House (count=1)"
+        },
+        {
+          "trigger_id": "CAPOWR",
+          "trigger_name": "科技发电厂 (CAPOWR)",
+          "summary": "structure placed for Neutral House (count=4)"
+        },
+        {
+          "trigger_id": "01000087",
+          "trigger_name": "Change to US",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000089",
+          "trigger_name": "Change to USA",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAAIRP",
+          "trigger_name": "科技机场 (CAAIRP)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral House (count=4)"
+        },
+        {
+          "trigger_id": "CASTAT01",
+          "trigger_name": "雕塑 (CASTAT01)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT03",
+          "trigger_name": "雕塑 (CASTAT03)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CASTAT02",
+          "trigger_name": "雕塑 (CASTAT02)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "美苏停火陷阱的暗棋：苏军工程部队提前清空了交界公路上的全部民用车辆残骸，腾出空地秘密架设起两座磁暴线圈与核电站，为撕毁和约做足防备。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/09_COOP-S03.md",
+      "chapter_title": "第9章 反客为主",
+      "mission_ids": [
+        "COOP-S03"
+      ],
+      "chronological_index": 9,
+      "dossier_file": "sources/missions/COOP-S03.json",
+      "map_sources": [
+        "sources/missions/COOP-S03.json",
+        "sources/mission_arsenals/soviet/COOP-S03.json",
+        "sources/maps_raw/soviet/COOP-S03.json",
+        "coop_srole.map"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Role_Reversal",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "马特奥·巴尔加斯中尉（“红浪一号”，拉丁同盟海狼炮艇指挥官）",
+        "卡米拉·门多萨下士（“火蚁”，拉丁同盟火炮机车分队长）",
+        "费尔南多·纳瓦罗上尉（“盾牌四号”，欧洲联盟穆罗斯守备官）"
+      ],
+      "canon_outcome_summary": "1982年年中，拉丁同盟远征船队在库兹涅佐夫无畏舰、台风攻击潜艇与海狼炮艇护航下强袭西班牙穆罗斯海岸，摧毁欧洲联盟悬崖巨炮并夺取科技机场，利用伊文实习兵夺取无人骑士中型坦克与执政官装甲步兵车，以火炮机车与空投辐射工兵伏击歼灭盟军光棱攻城兵及海豹突击队增援，彻底肃清穆罗斯守军并开辟苏维埃欧洲西翼登陆场。",
+      "csf_keys_used": [
+        "mission:role01",
+        "mission:role02",
+        "mission:role03",
+        "mission:role04",
+        "mission:role05",
+        "mission:role06",
+        "mission:role07",
+        "mission:role08",
+        "mission:role09",
+        "mission:role10",
+        "mission:role11",
+        "mission:role12",
+        "mission:role13",
+        "mission:role14",
+        "mission:role15",
+        "Name:DREDK",
+        "Name:SEAL",
+        "Name:SWLF",
+        "Name:SUBX",
+        "Name:LCRFB",
+        "Name:MOTOR",
+        "Name:TERRORIST",
+        "Name:DESO2",
+        "Name:ENFO",
+        "Name:CAVAL",
+        "Name:AMC",
+        "Name:CAARTY",
+        "Name:CAAIRP",
+        "Name:DESTH",
+        "Name:HCRUIS",
+        "Name:AEGIS",
+        "Name:DLPH"
+      ],
+      "easter_eggs_referenced": [
+        "[01000187] [EGG]/01 (CAHBNK @80,99 -> Heal Base crate)",
+        "[01000189] [EGG]/02 (CAHBNK @118,115 -> Heal Base crate)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/10_SRECH.md",
+      "chapter_title": "第10章 充电器",
+      "mission_ids": [
+        "SRECH"
+      ],
+      "chronological_index": 10,
+      "dossier_file": "sources/missions/SRECH.json",
+      "map_sources": [
+        "sources/missions/SRECH.json",
+        "sources/mission_arsenals/soviet/SRECH.json",
+        "sources/maps_raw/soviet/SRECH.json",
+        "SRECH.MAP"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Recharger",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "沃尔科夫 (Volkov)",
+        "契特卡伊 (Chitzkoi)",
+        "亚历山大·罗曼诺夫总理 (Premier Alexander Romanov)",
+        "苏俄指挥官 (Soviet General)",
+        "德米特里·索科洛夫下士（“绿炉三号”，辐射工兵）",
+        "吕克·莫罗中尉（“香榭守望”，欧洲联盟巴黎守军军官）"
+      ],
+      "canon_outcome_summary": "芝加哥遭未获罗曼诺夫授权的MIDAS弹头毁灭、且因斯大林之拳失窃案引发内部审查后，苏俄指挥官被剥夺常规建造权限，仅获准派遣沃尔科夫与契特卡伊潜入巴黎。沃尔科夫成功以磁能连锁炮将埃菲尔铁塔过载为巨型磁暴线圈摧毁盟军前哨，虽遭盟军天基激光打击击毁铁塔，苏军仍凭借偷来的执政官装甲步兵车搭载辐射工兵与苏联工程师配合沃尔科夫双雄击溃巴黎美欧联合守军，令整个欧洲为之战栗。",
+      "csf_keys_used": [
+        "Brief:SRECH",
+        "Post:SRECH",
+        "LoadBrief:SRECH",
+        "LoadMsg:SRECH",
+        "mission:rech01",
+        "mission:rech02",
+        "mission:rech03",
+        "mission:rech04",
+        "mission:rech05",
+        "mission:rech06",
+        "mission:rech07",
+        "mission:rech08",
+        "mission:rech11",
+        "mission:rech12",
+        "mission:rech13",
+        "mission:rech14",
+        "mission:rech15",
+        "mission:rech16",
+        "mission:rech17",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:RMNV",
+        "Name:MWF",
+        "Name:SEAL",
+        "Name:AMC",
+        "Name:DESO2",
+        "Name:SENGINEER",
+        "Name:CAARTY",
+        "Name:CAVAL",
+        "Name:ENFO",
+        "Name:GuardianGI"
+      ],
+      "easter_eggs_referenced": [
+        "[01000053]/[01000055] [EGG]1 Detect & [EGG]3 Acquire (CAPARS08 beside Seine riverbank church -> bewildered SENGINEER)",
+        "[01000060] [EGG]4 Cream (5x CREAM abandoned ice cream trucks along Paris avenues)",
+        "[01000173] [EGGX]1 Arc de Money (CAPARS11 Arc de Triomphe -> Money 3000 cache)",
+        "[01000180] [EGGX]2 Luv de Money (CAPRS03 Louvre -> Money 3000 cache)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/11_COOP-S04.md",
+      "chapter_title": "第11章 焦土",
+      "mission_ids": [
+        "COOP-S04"
+      ],
+      "chronological_index": 11,
+      "dossier_file": "sources/missions/COOP-S04.json",
+      "map_sources": [
+        "sources/missions/COOP-S04.json",
+        "sources/mission_arsenals/soviet/COOP-S04.json",
+        "sources/maps_raw/soviet/COOP-S04.json",
+        "coop_sravage.map"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Ravages_of_War",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "阿列克谢·沃罗诺夫上尉（“铁砧二号”，苏俄北线装甲连长）",
+        "叶莲娜·科兹洛娃少校（“红狐领队”，狐步舞者战机飞行员）",
+        "伊戈尔·谢苗诺夫少校（“波罗的海矛”，苏俄两栖登陆指挥官）",
+        "索伦·汉森（欧洲联盟丹麦岸防联络官）"
+      ],
+      "canon_outcome_summary": "巴黎陷落后，两路苏俄部队于1982年年中协同强攻丹麦哥本哈根。北线守军依托战斗碉堡、高射炮、犀牛重型坦克、猛虎装甲运输车与狐步舞者战机抗住太平洋阵线援赠的河童悬浮坦克与欧洲联盟雷神炮艇反扑；东岸部队乘野牛运输艇成功登陆展开苏联机动建设车并获准启用铁幕装置，配合尤里超能力部队倒戈敌坦与航道驶入的库兹涅佐夫无畏舰、飞毛腿导弹发射车、天启坦克与磁能巡航坦克彻底摧毁哥本哈根盟军港口与海军主力，打通苏俄波罗的海舰队直出北海的通道。",
+      "csf_keys_used": [
+        "mission:leaderone04",
+        "mission:leaderone05",
+        "mission:leaderone06",
+        "mission:leaderone07",
+        "mission:leaderone08",
+        "mission:leaderone10",
+        "mission:leaderone11",
+        "mission:leaderone14",
+        "mission:leaderone15",
+        "mission:leaderone16",
+        "mission:leaderone17",
+        "mission:leaderone20",
+        "mission:leaderone21",
+        "mission:leaderone22",
+        "mission:leaderone23",
+        "mission:leaderone24",
+        "mission:leaderone25",
+        "mission:leaderone26",
+        "Name:DREDK",
+        "Name:NAIRON",
+        "Name:THOR",
+        "Name:FOX",
+        "Name:TTNK2",
+        "Name:MAMM",
+        "Name:HTNK",
+        "Name:SAPCB",
+        "Name:SCUD",
+        "Name:BOREK",
+        "Name:HOVERTANK",
+        "Name:MGTK",
+        "Name:HCRUIS",
+        "Name:ATESLA",
+        "Name:WOLF",
+        "Name:PTROOP"
+      ],
+      "easter_eggs_referenced": [
+        "[01000521] [EGG]01 (CAWASH13 @164,206 -> Money 3000 + Veterancy Upgrade crates)",
+        "[01000523] [EGG]02 (CAWASH11 @162,57 -> Money 3000 + Veterancy Upgrade crates)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/12_SIDLE.md",
+      "chapter_title": "第12章 流言蜚语",
+      "mission_ids": [
+        "SIDLE"
+      ],
+      "chronological_index": 12,
+      "dossier_file": "sources/missions/SIDLE.json",
+      "map_sources": [
+        "sources/missions/SIDLE.json",
+        "sources/mission_arsenals/soviet/SIDLE.json",
+        "sources/maps_raw/soviet/SIDLE.json",
+        "SIDLE.MAP"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Idle_Gossip",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏俄指挥官 (Soviet General)",
+        "雷泽诺夫 (Colonel Reznov)",
+        "库可夫 (Colonel Krukov)",
+        "谢尔盖·莫罗佐夫（“霜狐”，苏联破坏者）",
+        "杰克·卡特中士（“自由矛”，反水投诚的美军艾布拉姆斯坦克车长）",
+        "高桥健太中尉（“白霜终端”，太平洋阵线极地基地军官）"
+      ],
+      "canon_outcome_summary": "面对莫斯科政治局的猜忌与古拉格清洗密谋，苏俄指挥官于1982年年中率部突袭加拿大努瓦武特德文岛。破坏者乘被洗脑飞行员驾驶的千里马运输直升机潜入渗透欧洲联盟通讯塔，揭露欧洲联盟与太平洋阵线背弃美国、在北极窃取美军科技并劫持墨丘利卫星系统（正是巴黎铁塔打击的幕后黑手，且威力在巴黎一击后大幅衰减）的真相。苏军借助核子反应炉、飞毛腿导弹发射车、猎狼犬直升机、拉丁同盟增援、自愿倒戈的美军艾布拉姆斯坦克以及雷泽诺夫与库可夫的驰援，赶在墨丘利卫星充能打击大西洋舰队前摧毁两座通讯塔，令第一批不受心灵控制的美国士兵自愿加入红军。",
+      "csf_keys_used": [
+        "Brief:SIDLE",
+        "Post:SIDLE",
+        "LoadBrief:SIDLE",
+        "LoadMsg:SIDLE",
+        "Name:MERCURY",
+        "Name:MERCURYSTRIKE",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "MISSION:IDLE01",
+        "MISSION:IDLE02",
+        "MISSION:IDLE34",
+        "MISSION:IDLE35",
+        "MISSION:IDLE29",
+        "MISSION:IDLE04",
+        "MISSION:IDLE10",
+        "MISSION:IDLE07",
+        "MISSION:IDLE11",
+        "MISSION:IDLE12",
+        "MISSION:IDLE13",
+        "MISSION:IDLE14",
+        "MISSION:IDLE18",
+        "MISSION:IDLE31",
+        "MISSION:IDLE32",
+        "MISSION:IDLE19",
+        "MISSION:IDLE20",
+        "MISSION:IDLE21",
+        "MISSION:IDLE22",
+        "MISSION:IDLE26",
+        "MISSION:IDLE27",
+        "MISSION:HEARTWORK49",
+        "MISSION:HEARTWORK50",
+        "MISSION:IDLE30",
+        "MISSION:IDLE17",
+        "MISSION:IDLE28",
+        "MISSION:IDLE08",
+        "MISSION:IDLE09",
+        "MISSION:OBJC",
+        "MISSION:IDLE03",
+        "MISSION:IDLE23",
+        "MISSION:IDLE24",
+        "MISSION:IDLE25",
+        "MISSION:IDLE15",
+        "MISSION:IDLE16",
+        "MISSION:IDLE33",
+        "Name:SBTR",
+        "Name:ABRM",
+        "Name:AERO",
+        "Name:SCUD",
+        "Name:WOLF",
+        "Name:GACRYO",
+        "Name:ZEPH",
+        "Name:BOREK",
+        "Name:STALL",
+        "Name:LCRFB",
+        "MISSION:IDLE33"
+      ],
+      "easter_eggs_referenced": [
+        "[01000341] [OTHER]/Camo (GACPIL camouflaged pillbox in NE woods -> Money 3000, MISSION:IDLE33)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/13_COOP-S05.md",
+      "chapter_title": "第13章 夜幕降临",
+      "mission_ids": [
+        "COOP-S05"
+      ],
+      "chronological_index": 13,
+      "dossier_file": "sources/missions/COOP-S05.json",
+      "map_sources": [
+        "sources/missions/COOP-S05.json",
+        "sources/mission_arsenals/soviet/COOP-S05.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Lights_Out",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "帕维尔·戈尔什科夫",
+        "卡洛斯·门德斯",
+        "伊万·科罗廖夫",
+        "西格弗里德"
+      ],
+      "canon_outcome_summary": "拉丁同盟联合突击编队根据德文岛情报并在苏俄配属的斯大林之拳、基洛夫飞艇、铁幕装置与共享心灵科技支援下奇袭挪威鲁森达尔峡湾，依托犀牛重型坦克、灾厄坦克与两栖破坏神载具，于敌方黑幕系统完全激活前摧毁三座先进黑幕产生器与命运科技塔，抢占中段矿井补给并清剿欧洲联盟部队后撤回西班牙待命。",
+      "csf_keys_used": [
+        "name:coopdesc23",
+        "Name:NAIRON",
+        "Name:FTHQ",
+        "Name:MWF",
+        "Name:CATA",
+        "MISSION:SLIGHTS13",
+        "MISSION:SLIGHTS15",
+        "MISSION:SLIGHTS02",
+        "MISSION:SLIGHTS03",
+        "MISSION:SLIGHTS05",
+        "MISSION:SLIGHTS06",
+        "MISSION:SLIGHTS07",
+        "MISSION:SLIGHTS01",
+        "MISSION:SLIGHTS08",
+        "MISSION:SLIGHTS09",
+        "mission:objc",
+        "MISSION:SLIGHTS16",
+        "MISSION:SLIGHTS14",
+        "MISSION:SLIGHTS11",
+        "MISSION:SLIGHTS12",
+        "mission:p1f",
+        "mission:p2f",
+        "MISSION:OBJC"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000060",
+          "trigger_name": "[OTHER]Kirov",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000070",
+          "trigger_name": "[OTHER]/Iron Curtain Hint",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000098",
+          "trigger_name": "[OTHER]Kirov 2",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000100",
+          "trigger_name": "[OTHER]Kirov 3",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000120",
+          "trigger_name": "[OTHER]/Russian Tech",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000145",
+          "trigger_name": "[OTHER] Borillo Reinforcements ",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]"
+        },
+        {
+          "trigger_id": "01000151",
+          "trigger_name": "[EGG]/Capture",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000048",
+          "trigger_name": "[CRATES]",
+          "summary": "Crate trigger (5 crate(s))"
+        },
+        {
+          "trigger_id": "01000074",
+          "trigger_name": "[P3]Change Units",
+          "summary": "infantry placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral (count=4)"
+        },
+        {
+          "trigger_id": "CAAIRP",
+          "trigger_name": "科技机场 (CAAIRP)",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "01000002",
+          "trigger_name": "[P2]Change",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "01000004",
+          "trigger_name": "[P3]Change",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "夜幕掩护下的伏击战中，先遣分队控制了战区中段一座废弃矿井井口，防止敌军借地道穿插之余还搜出一批矿业炸药与补给箱。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/14_COOP-S06.md",
+      "chapter_title": "第14章 雷霆之神",
+      "mission_ids": [
+        "COOP-S06"
+      ],
+      "chronological_index": 14,
+      "dossier_file": "sources/missions/COOP-S06.json",
+      "map_sources": [
+        "sources/missions/COOP-S06.json",
+        "sources/mission_arsenals/soviet/COOP-S06.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Thunder_God",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "沃尔科夫",
+        "契特卡伊",
+        "阿列克谢·索科洛夫",
+        "尼古拉·别利亚耶夫"
+      ],
+      "canon_outcome_summary": "苏俄突击兵团东进瑞典昂格曼兰省，在沃尔科夫与契特卡伊、天启坦克及核能转换器科技支援下，驾驭战区异常雷暴引发的磁能过载瘫痪敌方防空与电力网，赶在量产前彻底摧毁实验型超级雷神炮艇与全部盟军战争工厂。",
+      "csf_keys_used": [
+        "Name:THOR",
+        "Name:APOC",
+        "Name:volkov",
+        "Name:CHITZ",
+        "mission:p1f",
+        "mission:p2f",
+        "mission:sthor:thor",
+        "mission:sthor:thor2",
+        "mission:sthor:thor3",
+        "mission:sthor:obj",
+        "mission:sthor:chitzlost",
+        "mission:sthor:volkovlost",
+        "mission:sthor:thorkilled",
+        "mission:sthor:wfkilled",
+        "mission:objc",
+        "mission:sthor:apoc",
+        "mission:sthor:egg1",
+        "mission:sthor:egg2",
+        "mission:sthor:converter"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000001",
+          "trigger_name": "[OTHER]/MCV kill Player 3",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000003",
+          "trigger_name": "[OTHER]/MCV kill Player 4",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000249",
+          "trigger_name": "[EGG] Anim",
+          "summary": "signals: name_match"
+        },
+        {
+          "trigger_id": "01000251",
+          "trigger_name": "[EGG] P1",
+          "summary": "signals: audio:CoreDestroyed, name_match; texts: [object Object], [object Object]; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "01000253",
+          "trigger_name": "[EGG] P2",
+          "summary": "signals: audio:CoreDestroyed, name_match; texts: [object Object], [object Object]; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "01000220",
+          "trigger_name": "[Crates]/Some",
+          "summary": "Crate trigger (4 crate(s))"
+        },
+        {
+          "trigger_id": "DEER",
+          "trigger_name": "鹿 (DEER)",
+          "summary": "infantry placed for Neutral (count=8)"
+        },
+        {
+          "trigger_id": "LIMOW",
+          "trigger_name": "豪华轿车 (LIMOW)",
+          "summary": "unit placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral (count=9)"
+        },
+        {
+          "trigger_id": "RPCOOP004",
+          "trigger_name": "[CHANGE]/To Player 3",
+          "summary": "structure placed for Neutral (count=3)"
+        },
+        {
+          "trigger_id": "01000218",
+          "trigger_name": "[Hard] Change Tech Buildings",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "RPCOOP006",
+          "trigger_name": "[CHANGE]/To Player 4",
+          "summary": "structure placed for Neutral (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "与章节标题《雷霆之神》完美呼应：盟军在此地的气候与电磁实验引发了西南孤岛上的异常高频雷暴，苏联磁能工程师冒险在岛上树起引雷针，竟将这股自然天雷导入了己方磁能武器网络，实现一次超负荷过载！"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/15_SDEATH.md",
+      "chapter_title": "第15章 死从天降",
+      "mission_ids": [
+        "SDEATH"
+      ],
+      "chronological_index": 15,
+      "dossier_file": "sources/missions/SDEATH.json",
+      "map_sources": [
+        "sources/missions/SDEATH.json",
+        "sources/mission_arsenals/soviet/SDEATH.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Death_From_Above",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "将军",
+        "何塞·阿尔卡迪奥·莫拉莱斯",
+        "马特奥·席尔瓦",
+        "艾伦·卡特",
+        "德米特里·沃罗宁"
+      ],
+      "canon_outcome_summary": "就任北美战区总司令的将军率领拉丁同盟部队与莫拉莱斯上校登陆夏威夷尼豪岛，抵御太平洋阵线西风火炮、墨丘利激光打击与舰队反扑，借助尤里心灵部门派来的巨型乌贼与超能力部队以及烈蚊自爆快艇守至战术核弹发射井完工，核爆摧毁珍珠港被护盾保护的墨丘利卫星系统终端，使轨道上的墨丘利卫星彻底沦为失联太空废铁。",
+      "csf_keys_used": [
+        "Brief:SDEATH",
+        "Post:SDEATH",
+        "LoadBrief:SDEATH",
+        "LoadMsg:SDEATH",
+        "Name:Morales",
+        "Name:NAMISL",
+        "Name:MERCURY",
+        "mission:sdeath:nofactory",
+        "MISSION:OBJC",
+        "mission:sdeath:mactive",
+        "mission:sdeath:dmercury",
+        "mission:sdeath:nonuke",
+        "mission:sdeath:squids",
+        "mission:sdeath:squids2",
+        "mission:sdeath:buildsquid",
+        "mission:sdeath:psicorps",
+        "mission:sdeath:buildyuri",
+        "mission:sdeath:nomorezephyr",
+        "mission:sdeath:zephyrwarn",
+        "mission:sdeath:resource",
+        "mission:sdeath:expand",
+        "mission:sdeath:defendnihau",
+        "mission:sdeath:invadenihau",
+        "mission:sdeath:vulture",
+        "MISSION:DHARD",
+        "MISSION:DMEDIUM",
+        "MISSION:DEASY",
+        "mission:sdeath:aboutnihau",
+        "mission:sdeath:sovforces",
+        "mission:sdeath:demoboat",
+        "mission:sdeath:timerrefn",
+        "mission:sdeath:timerradr",
+        "mission:sdeath:timerweap",
+        "mission:sdeath:timertech",
+        "mission:sdeath:timernuke"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000950",
+          "trigger_name": "[Other]/Nihau Crate",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; sounds: CoreDestroyed; crates: 2"
+        },
+        {
+          "trigger_id": "01000963",
+          "trigger_name": "[Other]/Secret Drones",
+          "summary": "signals: audio:CoreDestroyed, name_match; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "01000106",
+          "trigger_name": "[Ob2] Transfer to player + stop failure",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "GHOST",
+          "trigger_name": "海豹突击队 (GHOST)",
+          "summary": "infantry placed for Pacific House (count=11)"
+        },
+        {
+          "trigger_id": "PICK",
+          "trigger_name": "皮卡货车 (PICK)",
+          "summary": "unit placed for Neutral House (count=3)"
+        },
+        {
+          "trigger_id": "PTRUCK",
+          "trigger_name": "皮卡货车 (PTRUCK)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "FBOAT",
+          "trigger_name": "渔船 (FBOAT)",
+          "summary": "unit placed for Neutral House (count=2)"
+        },
+        {
+          "trigger_id": "01000586",
+          "trigger_name": "[Ob1] Navy Seals - MH Kill",
+          "summary": "structure placed for Europeans House (count=1)"
+        },
+        {
+          "trigger_id": "01000393",
+          "trigger_name": "[Ob3]Mercury Activate",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAWASH09",
+          "trigger_name": "建筑物 (CAWASH09)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAWASH13",
+          "trigger_name": "建筑物 (CAWASH13)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAUSFGL",
+          "trigger_name": "美国旗帜 (CAUSFGL)",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000266",
+          "trigger_name": "[Ob3]Map Resize",
+          "summary": "structure placed for Special House (count=1)"
+        },
+        {
+          "trigger_id": "01000704",
+          "trigger_name": "[Ob3]Map Resize Another ConYard Give",
+          "summary": "structure placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "CAOILD",
+          "trigger_name": "科技钻油井 (CAOILD)",
+          "summary": "structure placed for Neutral House (count=6)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "在攻占夏威夷尼豪岛并修筑战术核弹发射井的空降战里，突击工兵从岛屿北角秘密哨所的仓库里起获了两台未拆封的遥控机械无人机与两箱精锐勋章/配件。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/16_SECLIPSE.md",
+      "chapter_title": "第16章 星蚀",
+      "mission_ids": [
+        "SECLIPSE"
+      ],
+      "chronological_index": 16,
+      "dossier_file": "sources/missions/SECLIPSE.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SECLIPSE.json",
+      "map_sources": [
+        "sources/missions/SECLIPSE.json",
+        "sources/mission_arsenals/soviet/SECLIPSE.json",
+        "sources/maps_raw/soviet/SECLIPSE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Eclipse",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "沈砚（中国宫崎前线指挥官）",
+        "云茹",
+        "林致远（中国特种技师）",
+        "黑田隆一（太平洋阵线强硬派工程师）"
+      ],
+      "canon_outcome_summary": "北京正式批准将“大迭代”计划交予克什米尔科学家云茹。紧接大川瀑布战事，中国指挥官沈砚率女娲加农炮、麒麟强袭坦克与缴获西风火炮进攻日本宫崎的太平洋阵线金川工业基地，摧毁逆向研发中国EMP技术的断电武器研究站，借助破坏者与技师破解并夺取三座机器人控制中心与未来坦克X-0生产线；虽因敌方启动终极自毁而失去控制权限，中国仍成功掠取机器人蓝图并巩固对日本的控制。",
+      "csf_keys_used": [
+        "Brief:SECLIPSE",
+        "Post:SECLIPSE",
+        "LoadBrief:SECLIPSE",
+        "LoadMsg:SECLIPSE",
+        "Name:YUNRU",
+        "Name:AHVYBOT",
+        "Name:GASCPF",
+        "Name:GABSTA",
+        "Name:HOWI",
+        "Name:BLZZ",
+        "Name:BFRT",
+        "Name:TENGU",
+        "Name:MECHA",
+        "Name:CTNK",
+        "Name:EMPR",
+        "mission:secli:timer",
+        "mission:secli21",
+        "mission:secli23",
+        "mission:secli24",
+        "mission:secli25",
+        "mission:secli26",
+        "mission:secli43",
+        "mission:deasy",
+        "mission:dmedium",
+        "mission:dhard",
+        "mission:secli01",
+        "mission:secli02",
+        "mission:secli03",
+        "mission:secli:obj1",
+        "mission:secli05",
+        "mission:objc",
+        "mission:secli08",
+        "mission:secli09",
+        "mission:secli10",
+        "mission:secli11",
+        "mission:secli12",
+        "mission:secli06",
+        "mission:secli07",
+        "mission:secli13",
+        "mission:secli14",
+        "mission:secli15",
+        "mission:secli16",
+        "mission:secli17",
+        "mission:secli18",
+        "mission:secli19",
+        "mission:secli22",
+        "mission:secli:obj2",
+        "mission:secli29",
+        "mission:secli30",
+        "mission:secli31",
+        "mission:secli32",
+        "mission:secli33",
+        "mission:secli34",
+        "mission:hnh04",
+        "mission:secli20",
+        "mission:secli27",
+        "mission:secli28",
+        "mission:secli:obj3",
+        "mission:secli37",
+        "mission:secli38",
+        "mission:secli39",
+        "mission:secli40",
+        "mission:secli41",
+        "mission:secli35",
+        "mission:secli36",
+        "mission:secli42"
+      ],
+      "easter_eggs_referenced": [
+        "[01000461] [Monkey] All Die (22x JOSH scattering across Miyazaki forest + Armor/Money/Firepower crates, mission:secli42)",
+        "[01000315]/[01000317]/[01000319] [Easter Egg] Sell Technician (12h egg reimagined as lone Kanegawa technician emerging from emergency bunker annex)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/17_COOP-S07.md",
+      "chapter_title": "第17章 尔虞我诈",
+      "mission_ids": [
+        "COOP-S07"
+      ],
+      "chronological_index": 17,
+      "dossier_file": "sources/missions/COOP-S07.json",
+      "map_sources": [
+        "sources/missions/COOP-S07.json",
+        "sources/mission_arsenals/soviet/COOP-S07.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Ego_Ergo_Hax",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "云茹",
+        "林小舟",
+        "陈志远",
+        "周铭",
+        "西格弗里德"
+      ],
+      "canon_outcome_summary": "中国首席科学家云茹及其电子战小组在两支中国护卫部队与苏俄西侧强攻杜克姆要塞的协同掩护下潜入德国黑森林命运科技实验室，利用便携式EMP发射器瘫痪光棱坦克与骑士中型坦克等敌军装甲并在核心广场成功黑入新一代超时空传送仪、破坏其坐标稳定性后乘破坏神载具安全撤离，彻底打乱盟军自日本转移金川工业科学家的计划。",
+      "csf_keys_used": [
+        "Name:YUNRU",
+        "Name:GACSPH",
+        "Name:STEINSTECH",
+        "mission:sego:intro1",
+        "mission:sego:intro2",
+        "mission:sego:intro2b",
+        "mission:sego:intro3",
+        "mission:sego:intro4",
+        "mission:sego:intro4b",
+        "mission:sego:intro5",
+        "mission:sego:intro6",
+        "mission:sego:intro7",
+        "mission:sego:intro8",
+        "mission:sego:obj",
+        "mission:sego:yunru1",
+        "mission:sego:yhurry2",
+        "mission:sego:yhurry1",
+        "mission:p1f",
+        "mission:p2f",
+        "mission:sego:snipe",
+        "mission:sego:russians",
+        "mission:sego:thor",
+        "mission:sego:charon",
+        "mission:sego:loval",
+        "mission:sego:yattacked",
+        "mission:sego:lose",
+        "mission:sego:yunru8",
+        "mission:objc",
+        "mission:sego:yunru9",
+        "mission:sego:obj2",
+        "mission:sego:russians2",
+        "mission:sego:yattacked2",
+        "mission:sego:yunru2",
+        "mission:sego:yunru3",
+        "mission:sego:yunru6",
+        "mission:sego:yunru7",
+        "mission:sego:yunru4"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000088",
+          "trigger_name": "[Egg] LOVAL",
+          "summary": "signals: audio:CoreDestroyed, name_match, bonus_crate; texts: [object Object]; sounds: CoreDestroyed; crates: 3"
+        },
+        {
+          "trigger_id": "RPCOOP012",
+          "trigger_name": "[OTHER]/MCV kill Player 1",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "RPCOOP014",
+          "trigger_name": "[OTHER]/MCV kill Player 2",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "RPCOOP016",
+          "trigger_name": "[OTHER]/MCV kill Player 3",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "RPCOOP018",
+          "trigger_name": "[OTHER]/MCV kill Player 4",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000506",
+          "trigger_name": "[Crates]",
+          "summary": "Crate trigger (5 crate(s))"
+        },
+        {
+          "trigger_id": "01000748",
+          "trigger_name": "[Easy]Crates",
+          "summary": "Crate trigger (4 crate(s), difficulty compensation)"
+        },
+        {
+          "trigger_id": "01000750",
+          "trigger_name": "[Medium]Crates",
+          "summary": "Crate trigger (2 crate(s), difficulty compensation)"
+        },
+        {
+          "trigger_id": "01000752",
+          "trigger_name": "[CRATES]/Heal EM",
+          "summary": "Crate trigger (6 crate(s))"
+        },
+        {
+          "trigger_id": "01000756",
+          "trigger_name": "[CRATES]/Bonus",
+          "summary": "Crate trigger (5 crate(s))"
+        },
+        {
+          "trigger_id": "RPCOOP004",
+          "trigger_name": "[CHANGE]/To Player 3",
+          "summary": "infantry placed for Neutral (count=4)"
+        },
+        {
+          "trigger_id": "RPCOOP006",
+          "trigger_name": "[CHANGE]/To Player 4",
+          "summary": "infantry placed for Neutral (count=2)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "中国战场双线渗透时的趣味侦察插曲：林间巡逻的侦察兵在茂密树冠下发现草皮呈现出奇特的人工修剪纹路（仿佛某种秘密记号），顺藤摸瓜在林中木屋后找到了三箱特供装备。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/18_SROAD.md",
+      "chapter_title": "第18章 无果之路",
+      "mission_ids": [
+        "SROAD"
+      ],
+      "chronological_index": 18,
+      "dossier_file": "sources/missions/SROAD.json",
+      "map_sources": [
+        "sources/missions/SROAD.json",
+        "sources/mission_arsenals/soviet/SROAD.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Road_to_Nowhere",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "将军",
+        "副官",
+        "谢尔盖·科瓦廖夫",
+        "伊琳娜·莫罗佐娃",
+        "维克托·列别捷夫",
+        "尤里",
+        "西格弗里德"
+      ],
+      "canon_outcome_summary": "将军被从北美临时调回西伯利亚克麦罗沃州，依托斯大林之拳、磁能巡航坦克、哨兵防空车与放射性装甲贝塔成功守住尤里暗中自格连吉克救下的最后两枚MIDAS弹头及白杨M发射台，击退盟军经不稳定超时空传送仪投送的冥卫坦克等绝望突击后向黑森林发射一枚MIDAS洲际导弹，彻底抹平命运科技实验室与欧洲联盟最后防线，但将军对尤里的真实意图及剩余一枚MIDAS弹头生出深深戒备。",
+      "csf_keys_used": [
+        "Brief:SROAD",
+        "Post:SROAD",
+        "LoadBrief:SROAD",
+        "LoadMsg:SROAD",
+        "Name:SIEGFRIED",
+        "Name:MWF",
+        "Name:GACSPH",
+        "Name:YURI",
+        "MISSION:DHARD",
+        "MISSION:DMEDIUM",
+        "MISSION:DEASY",
+        "MISSION:ROAD07",
+        "MISSION:ROAD01",
+        "MISSION:ROAD02",
+        "MISSION:ROAD03",
+        "MISSION:ROAD04",
+        "MISSION:ROAD06",
+        "MISSION:ROAD05",
+        "MISSION:ROAD08",
+        "MISSION:ROAD09",
+        "MISSION:ROAD16",
+        "MISSION:ROAD14",
+        "MISSION:ROAD21",
+        "mission:sov05:misc3",
+        "MISSION:ROAD17",
+        "MISSION:ROAD15",
+        "MISSION:ROAD11",
+        "MISSION:ROAD13",
+        "mission:road20",
+        "MISSION:ROAD18",
+        "MISSION:ROAD12",
+        "MISSION:ROAD10",
+        "MISSION:ROAD19"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000084",
+          "trigger_name": "[OTHER]/Protect Helibunker",
+          "summary": "signals: other_tag; texts: [object Object], [object Object]; sounds: WarningAlarm"
+        },
+        {
+          "trigger_id": "01000227",
+          "trigger_name": "[OTHER]/First Chrono Text",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000254",
+          "trigger_name": "[OTHER] Tesla Trooper For E",
+          "summary": "signals: other_tag"
+        },
+        {
+          "trigger_id": "01000289",
+          "trigger_name": "[OTHER]/Give Instant Shelter 7.5 mins",
+          "summary": "signals: other_tag; texts: [object Object]"
+        },
+        {
+          "trigger_id": "01000364",
+          "trigger_name": "[PEOPLE]/Propaganda Truck As Easter Egg",
+          "summary": "signals: name_match"
+        },
+        {
+          "trigger_id": "01000370",
+          "trigger_name": "[PEOPLE]/Propaganda Truck Destroyed",
+          "summary": "signals: bonus_crate; sounds: BeaconPlaced; crates: 1"
+        },
+        {
+          "trigger_id": "01000495",
+          "trigger_name": "[OTHER]/Irradiation",
+          "summary": "signals: other_tag; texts: [object Object]; sounds: BeaconPlaced"
+        },
+        {
+          "trigger_id": "01000498",
+          "trigger_name": "[OTHER]/Old Mamu 1",
+          "summary": "signals: audio:CoreDestroyed, name_match; sounds: CoreDestroyed"
+        },
+        {
+          "trigger_id": "01000500",
+          "trigger_name": "[OTHER]/Old Mamu 2",
+          "summary": "signals: name_match; sounds: SovietVehicleSelect"
+        },
+        {
+          "trigger_id": "01000080",
+          "trigger_name": "[MONEY]1",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000086",
+          "trigger_name": "[MONEY]2",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000088",
+          "trigger_name": "[MONEY]3 EM",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000090",
+          "trigger_name": "[MONEY]4 E",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000285",
+          "trigger_name": "[MONEY]5 E",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000382",
+          "trigger_name": "[MONEY]3 H",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "01000422",
+          "trigger_name": "[MONEY]4 M",
+          "summary": "Crate trigger (1 crate(s))"
+        },
+        {
+          "trigger_id": "YURI",
+          "trigger_name": "心灵专家 (YURI)",
+          "summary": "infantry placed for USSR House (count=5)"
+        },
+        {
+          "trigger_id": "GBEAR",
+          "trigger_name": "灰熊 (GBEAR)",
+          "summary": "infantry placed for Neutral House (count=6)"
+        },
+        {
+          "trigger_id": "FBOAT",
+          "trigger_name": "渔船 (FBOAT)",
+          "summary": "unit placed for Neutral House (count=2)"
+        },
+        {
+          "trigger_id": "RDROLLER",
+          "trigger_name": "压路机 (RDROLLER)",
+          "summary": "unit placed for Neutral House (count=1)"
+        },
+        {
+          "trigger_id": "01000472",
+          "trigger_name": "[ATTACK]/y1.5. Capture Dark Red Base Sell 79",
+          "summary": "structure placed for Latin House (count=1)"
+        },
+        {
+          "trigger_id": "01000476",
+          "trigger_name": "[ATTACK]/y1.5. Capture Dark Red Base Sell 81",
+          "summary": "structure placed for Latin House (count=1)"
+        },
+        {
+          "trigger_id": "01000474",
+          "trigger_name": "[ATTACK]/y1.5. Capture Dark Red Base Sell 80",
+          "summary": "structure placed for Latin House (count=1)"
+        },
+        {
+          "trigger_id": "LITERARY_HOOK",
+          "trigger_name": "canon_safe_literary_hook",
+          "summary": "绝境孤军转进途中，苏军部队在一座被太平洋阵线废弃的旧年代车库里翻出了一辆仍能轰鸣启动的第二次大战遗物——老式双炮管猛犸坦克(MAMU)，同时还征用了一辆民间宣传广播车沿途鼓舞濒临崩溃的士气。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/19_COOP-S08.md",
+      "chapter_title": "第19章 悔改之时",
+      "mission_ids": [
+        "COOP-S08"
+      ],
+      "chronological_index": 19,
+      "dossier_file": "sources/missions/COOP-S08.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/COOP-S08.json",
+      "map_sources": [
+        "sources/missions/COOP-S08.json",
+        "sources/mission_arsenals/soviet/COOP-S08.json",
+        "sources/maps_raw/soviet/COOP-S08.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Repentance",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "陈志远（中国远征军前锋指挥官）",
+        "周明（中国机械化纵队指挥官）",
+        "米哈伊尔·科瓦连科（苏俄台风攻击潜艇艇长）",
+        "范德海登（欧洲联盟海岸炮兵中尉）"
+      ],
+      "canon_outcome_summary": "黑森林陷落后，中国陆军在苏俄库兹涅佐夫无畏舰与台风攻击潜艇的海上封锁支援下，于荷兰阿姆斯特丹发起突袭，依托原子核心、电磁脉冲控制站及拉丁同盟支援的烈蚊自爆快艇摧毁了配备太平洋阵线河童悬浮坦克与西风火炮的欧洲联盟最后海军基地与盟军海军船坞，为共产国际集结法国北岸扫清障碍。",
+      "csf_keys_used": [
+        "Name:NAEMPS",
+        "Name:NATEK",
+        "Name:AEGIS",
+        "Name:DREDK",
+        "Name:SUB",
+        "Name:DBOAT",
+        "Name:CTNK",
+        "Name:EMPR",
+        "Name:HOWI",
+        "Name:SREF",
+        "Name:MTNK",
+        "Name:AMC",
+        "Name:DEST",
+        "Name:HCRUIS",
+        "Name:DLPH",
+        "MISSION:REPEN06",
+        "MISSION:REPEN07",
+        "MISSION:REPEN01",
+        "MISSION:REPEN02",
+        "MISSION:REPEN03",
+        "mission:objc",
+        "MISSION:REPEN04",
+        "mission:repen08",
+        "mission:repen09",
+        "MISSION:REPEN05"
+      ],
+      "easter_eggs_referenced": [
+        "[01000162] [EGG]/Destroy (DTRK @45,87 -> 2x Money 3000 crates)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/20_SOPEN.md",
+      "chapter_title": "第20章 战争狂人",
+      "mission_ids": [
+        "SOPEN"
+      ],
+      "chronological_index": 20,
+      "dossier_file": "sources/missions/SOPEN.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SOPEN.json",
+      "map_sources": [
+        "sources/missions/SOPEN.json",
+        "sources/mission_arsenals/soviet/SOPEN.json",
+        "sources/maps_raw/soviet/SOPEN.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/The_Lunatic",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "沃尔科夫",
+        "契特卡伊",
+        "云茹",
+        "苏联将军",
+        "尤里",
+        "林振华（被心控中国女娲加农炮炮手）",
+        "陈工程师（屏蔽室幸存中国工程师）"
+      ],
+      "canon_outcome_summary": "英吉利海峡登陆因英国短剑防御系统挫败之际，苏军派出半机械战士沃尔科夫与契特卡伊护送无人装药基洛夫飞艇潜入西藏黑灶镇，拔除西部磁能反应炉切断防空火力并引爆心灵信标，在云茹率女娲加农炮与辐射根除者增援抵达时乘运输机成功撤离；北京事后否认信标存在并严厉谴责苏军越界干涉，中苏裂痕公开化。",
+      "csf_keys_used": [
+        "Brief:SOPEN",
+        "Post:SOPEN",
+        "LoadBrief:SOPEN",
+        "LoadMsg:SOPEN",
+        "Name:NAPSYB",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:YUNRU",
+        "Name:EMPR",
+        "Name:CTNK",
+        "Name:ZEP",
+        "Name:TESLA",
+        "Name:CADEFN",
+        "MISSION:DEASY",
+        "MISSION:DMEDIUM",
+        "MISSION:DHARD",
+        "MISSION:LUNA01",
+        "MISSION:LUNA02",
+        "MISSION:OBJC",
+        "MISSION:LUNA08",
+        "MISSION:LUNA10",
+        "MISSION:LUNA11",
+        "MISSION:LUNA17",
+        "MISSION:LUNA19",
+        "MISSION:LUNA09",
+        "MISSION:LUNA03",
+        "MISSION:LUNA04",
+        "MISSION:LUNA06",
+        "MISSION:LUNA07",
+        "MISSION:LUNA18",
+        "MISSION:LUNA05",
+        "MISSION:LUNA13",
+        "MISSION:LUNA22",
+        "MISSION:LUNA14",
+        "MISSION:LUNA12",
+        "MISSION:LUNA15",
+        "MISSION:LUNA16",
+        "MISSION:LUNA20",
+        "MISSION:LUNA21"
+      ],
+      "easter_eggs_referenced": [
+        "[01000168] [OTHER]/GotLost 1 (stranded engineer joining squad, MISSION:LUNA19)",
+        "[01000170] [OTHER]/GotLost 3 (CAMINE underground mine tunnel + Reveal Map@CQ, MISSION:LUNA20, MISSION:LUNA21)",
+        "[01000050] [OTHER]/Crates (hidden valley supply caches)",
+        "[01000188] [OTHER]/Chitzkoi Enter Plane (MISSION:LUNA09)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/21_SMACHINE.md",
+      "chapter_title": "第21章 不可撼动",
+      "mission_ids": [
+        "SMACHINE"
+      ],
+      "chronological_index": 21,
+      "dossier_file": "sources/missions/SMACHINE.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SMACHINE.json",
+      "map_sources": [
+        "sources/missions/SMACHINE.json",
+        "sources/mission_arsenals/soviet/SMACHINE.json",
+        "sources/maps_raw/soviet/SMACHINE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Unshakeable",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "亚历山大·罗曼诺夫",
+        "莫拉莱斯",
+        "友川纪夫",
+        "尤里",
+        "伊万·彼得罗夫（苏俄破坏者）"
+      ],
+      "canon_outcome_summary": "英吉利海峡失利且尤里潜逃后，罗曼诺夫秘密批准苏军侦查日本鹿儿岛大川瀑布的金川工业复合基地。苏俄破坏者渗透科技中心破除黑幕产生器后，莫拉莱斯与苏军以两栖收割巡逻艇、火炮机车及旅行者运输艇运送的装甲纵队夺下金川装配车间；中国部队破坏地震平衡杆企图活埋谷中军民，太平洋阵线王牌友川纪夫驾“金翅鸟”装甲临时协助苏军并启用未来坦克X-0守住平衡杆。战后铁证暴露北京与太平洋阵线亲华叛徒的秘密协定。",
+      "csf_keys_used": [
+        "Brief:SMACHINE",
+        "Post:SMACHINE",
+        "LoadBrief:SMACHINE",
+        "LoadMsg:SMACHINE",
+        "Name:ARMR",
+        "Name:RMNV",
+        "Name:CAKANE05",
+        "Name:CAFUSI",
+        "Name:AHVYBOT",
+        "Name:Morales",
+        "Name:YURI",
+        "Name:REAP",
+        "Name:HTNK",
+        "Name:BOREK",
+        "Name:SBTR",
+        "MISSION:DEASY",
+        "MISSION:DMEDIUM",
+        "MISSION:DHARD",
+        "MISSION:MACHINE01",
+        "MISSION:MACHINE02",
+        "MISSION:MACHINE03",
+        "MISSION:MACHINE04",
+        "MISSION:OBJC",
+        "MISSION:MACHINE09",
+        "MISSION:MACHINE07",
+        "MISSION:MACHINE16",
+        "MISSION:MACHINE08",
+        "MISSION:MACHINE23",
+        "MISSION:MACHINE10",
+        "MISSION:MACHINE31",
+        "MISSION:MACHINE11",
+        "MISSION:MACHINE45",
+        "MISSION:MACHINE12",
+        "MISSION:MACHINE18",
+        "MISSION:MACHINE21",
+        "MISSION:MACHINE25",
+        "MISSION:MACHINE26",
+        "MISSION:MACHINE27",
+        "MISSION:MACHINE28",
+        "MISSION:MACHINE32",
+        "MISSION:MACHINE29",
+        "MISSION:MACHINE42",
+        "MISSION:MACHINE33",
+        "MISSION:MACHINE34",
+        "MISSION:MACHINE35",
+        "MISSION:MACHINE36",
+        "MISSION:MACHINE44",
+        "MISSION:MACHINE37",
+        "MISSION:MACHINE38",
+        "MISSION:MACHINE48",
+        "MISSION:MACHINE05",
+        "MISSION:MACHINE39",
+        "MISSION:MACHINE43",
+        "MISSION:MACHINE24",
+        "MISSION:MACHINE19",
+        "MISSION:MACHINE20",
+        "MISSION:MACHINE46",
+        "MISSION:MACHINE47",
+        "MISSION:MACHINE06",
+        "MISSION:MACHINE15",
+        "MISSION:MACHINE41"
+      ],
+      "easter_eggs_referenced": [
+        "[01000172] [OTHER]Tiny Tunnel (CACRSSX @50,141 -> Borek Secret: 1xBOREK + 6xDESO)",
+        "[01000257] P1_[OTHER]/Crates (Firepower Upgrade + Armor Upgrade)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/22_SDRAGON.md",
+      "chapter_title": "第22章 巨龙风暴",
+      "mission_ids": [
+        "SDRAGON"
+      ],
+      "chronological_index": 22,
+      "dossier_file": "sources/missions/SDRAGON.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SDRAGON.json",
+      "map_sources": [
+        "sources/missions/SDRAGON.json",
+        "sources/mission_arsenals/soviet/SDRAGON.json",
+        "sources/maps_raw/soviet/SDRAGON.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Dragonstorm",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "武秀荣",
+        "云茹",
+        "沃尔科夫",
+        "契特卡伊",
+        "莫拉莱斯",
+        "友川纪夫",
+        "阿列克谢·沃龙佐夫（苏俄天启坦克车长）",
+        "赵志刚（中国女娲加农炮车长）"
+      ],
+      "canon_outcome_summary": "中苏全面爆发战争，友川纪夫揭露中日长达数十年的秘密协定。中国武秀荣将军率军突袭滨海边疆区北部，开战首日摧毁苏俄最后一枚MIDAS导弹并用EMP俘获沃尔科夫与契特卡伊交由云茹剖析；苏军在失去心灵部门科技权限的绝境下，依靠铁幕装置、斯大林之拳、工业工厂与赶来支援的莫拉莱斯及西伯利亚援军反扑，解救沃尔科夫与契特卡伊（云茹携带半机械核心数据撤离），并以基洛夫飞艇和战术核弹发射井击溃部署地锤防御装置的中方双基地。苏俄勉强守住全球霸权幻象，第一幕落幕。",
+      "csf_keys_used": [
+        "Brief:SDRAGON",
+        "Post:SDRAGON",
+        "LoadBrief:SDRAGON",
+        "LoadMsg:SDRAGON",
+        "Name:ARMR",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:YUNRU",
+        "Name:Morales",
+        "Name:NAIRON",
+        "Name:NAMISL",
+        "Name:APOC",
+        "Name:MWF",
+        "Name:NAHAMM",
+        "Name:YAPSIS",
+        "Name:EMPR",
+        "Name:CTNK",
+        "Name:DBOAT",
+        "Name:ZEP",
+        "Name:SCAR",
+        "Name:DESOR",
+        "MISSION:DRAGON22",
+        "MISSION:DEASY",
+        "MISSION:DMEDIUM",
+        "MISSION:DHARD",
+        "MISSION:DRAGON03",
+        "MISSION:DRAGON04",
+        "MISSION:DRAGON05",
+        "MISSION:DRAGON06",
+        "MISSION:DRAGON07",
+        "MISSION:DRAGON08",
+        "MISSION:DRAGON35",
+        "MISSION:DRAGON33",
+        "MISSION:DRAGON34",
+        "MISSION:DRAGON09",
+        "MISSION:DRAGON31",
+        "MISSION:DRAGON17",
+        "MISSION:DRAGON18",
+        "MISSION:DRAGON19",
+        "MISSION:DRAGON20",
+        "MISSION:DRAGON30",
+        "MISSION:DRAGON11",
+        "MISSION:OBJC",
+        "MISSION:DRAGON25",
+        "MISSION:DRAGON12",
+        "MISSION:DRAGON13",
+        "MISSION:DRAGON10",
+        "MISSION:DRAGON16",
+        "MISSION:DRAGON01",
+        "MISSION:DRAGON26",
+        "MISSION:DRAGON02",
+        "MISSION:DRAGON27",
+        "MISSION:DRAGON14",
+        "MISSION:DRAGON15",
+        "MISSION:DRAGON21",
+        "MISSION:DRAGON23",
+        "MISSION:DRAGON24",
+        "MISSION:DRAGON28",
+        "MISSION:DRAGON29",
+        "MISSION:DRAGON32"
+      ],
+      "easter_eggs_referenced": [
+        "[01000543] [OTHER]/Dragon Head (CADRAG04 @154,93 -> Money 3000 cache)",
+        "[01000216] [OTHER]/Reinfo Pad Capture (CATPAD @143,161, MISSION:DRAGON15)",
+        "[01000247] [OTHER]/Reinforcements Sabouteur (1xSCAR, 3xSBTR, MISSION:DRAGON19)"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/23_STROPH.md",
+      "chapter_title": "第23章 猎头者",
+      "mission_ids": [
+        "STROPH"
+      ],
+      "chronological_index": 23,
+      "dossier_file": "sources/missions/STROPH.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/STROPH.json",
+      "map_sources": [
+        "sources/missions/STROPH.json",
+        "sources/mission_arsenals/soviet/STROPH.json",
+        "sources/maps_raw/soviet/STROPH.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Trophy_Hunter",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "陈志远（中国欧洲远征军前锋指挥官）",
+        "周明（中国机械化撤离纵队指挥官）",
+        "卡洛斯·门德斯（拉丁同盟“赤星二号”追击中尉）"
+      ],
+      "canon_outcome_summary": "中苏同盟因西藏黑灶镇事件与日本九州冲突彻底破裂后，苏伊士运河被苏俄封锁，滞留欧洲的中国远征军受命经西班牙桑坦德港沿非洲西海岸绕道回国。陈志远与周明依托维修起重机、医疗碉堡、EMP地雷、乌托邦载具的放射性装甲贝塔及铁幕装置击退拉丁同盟自爆卡车与疯狂伊文先遣袭扰，并顶住苏俄犀牛重型坦克、飞毛腿导弹发射车、猎狼犬直升机与基洛夫飞艇的强攻，掩护麒麟强袭坦克、女娲加农炮与卡玛兹卡车主力成功乘船撤离；部分掉队官兵被苏俄俘虏，最后一队野牛运输艇在海上遭拉丁同盟伏击后被迫困守加那利群岛。",
+      "csf_keys_used": [
+        "Brief:STROPH",
+        "Post:STROPH",
+        "LoadBrief:STROPH",
+        "LoadMsg:STROPH",
+        "Name:CTNK",
+        "Name:EMPR",
+        "Name:UTOPIA",
+        "Name:DESOR",
+        "Name:SENT",
+        "Name:KAMAZ",
+        "Name:HTNK",
+        "Name:ZEP",
+        "Name:V3",
+        "Name:WOLF",
+        "Name:SAPC",
+        "Name:DTRUCK",
+        "Name:IVAN",
+        "Name:SCAR",
+        "Name:JTNK",
+        "Name:BOREK",
+        "Name:NAIRON",
+        "Name:NADRON",
+        "Name:NATRAP",
+        "Name:NAHAMM",
+        "MISSION:strophy01",
+        "MISSION:strophy02",
+        "MISSION:strophy03",
+        "MISSION:strophy06",
+        "MISSION:strophy09",
+        "MISSION:strophy14",
+        "MISSION:strophy15",
+        "MISSION:strophy21",
+        "MISSION:strophy25",
+        "MISSION:strophy26",
+        "MISSION:strophy29",
+        "MISSION:strophy30",
+        "MISSION:strophy31",
+        "MISSION:strophy32",
+        "MISSION:strophy36",
+        "mission:strophy46",
+        "mission:strophy47"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01001107..01001115",
+          "trigger_name": "[EGG]1..4 -> [EGG]Done",
+          "csf_keys": [
+            "mission:strophy46"
+          ],
+          "summary": "四处暗哨接力暗号开启五道封锁拒马，取得加厚复合装甲板与特制穿甲弹药箱，强化留守分队战力。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/24_COOP-S09.md",
+      "chapter_title": "第24章 薪火相传",
+      "mission_ids": [
+        "COOP-S09"
+      ],
+      "chronological_index": 24,
+      "dossier_file": "sources/missions/COOP-S09.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/COOP-S09.json",
+      "map_sources": [
+        "sources/missions/COOP-S09.json",
+        "sources/mission_arsenals/soviet/COOP-S09.json",
+        "sources/maps_raw/soviet/COOP-S09.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Combustion",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "何塞·阿尔卡迪奥·莫拉莱斯",
+        "马特奥·席尔瓦（拉丁同盟突击队军官）",
+        "卡洛斯·门德斯（拉丁同盟东岸分队中尉）",
+        "德米特里·索科洛夫（“绿炉三号”流落辐射工兵下士）"
+      ],
+      "canon_outcome_summary": "一九八三年第二次战间期，拉丁同盟因在墨西哥失去白磷设施而急需保住法国南部补给线。莫拉莱斯与马特奥·席尔瓦率一队穿越蒙彼利埃城镇废墟收拢隐蔽喷火工兵、夺取科技医院与科技机械维修车间、护送破坏者渗透防御指挥部解除力场护盾；卡洛斯·门德斯率二队避开海岸冷冻地雷、挟持旅行者运输艇渡河、识破峡谷幻影坦克并夺回被俘的布拉提诺火箭车，同时意外接应流落当地的苏俄辐射工兵德米特里·索科洛夫。苏联工程师抢修北侧断桥令两队会合后，联合纵队击溃光棱塔、巨炮、战鹰直升机、雷神炮艇与鹞式战机反扑，在西班牙增援与铁幕装置掩护下通过扩展跑道及运输机抢运全部二十批燃烧弹与白磷补给升空撤离。",
+      "csf_keys_used": [
+        "Name:Morales",
+        "Name:BURA",
+        "Name:MGTK",
+        "Name:COMA",
+        "Name:THOR",
+        "Name:ORCA",
+        "Name:ATESLA",
+        "Name:GTGCAN",
+        "Name:GASCEA",
+        "Name:GACRYO",
+        "Name:LCRF",
+        "Name:MTNK",
+        "Name:AMC",
+        "Name:ABRM",
+        "Name:SREF",
+        "Name:SBTR",
+        "Name:DESO",
+        "Name:TERROR",
+        "Name:MOTOR",
+        "Name:GHOST",
+        "Name:ENFO",
+        "mission:combustion02",
+        "mission:combustion03",
+        "mission:combustion04",
+        "mission:combustion05",
+        "mission:combustion06",
+        "mission:combustion07",
+        "mission:combustion08",
+        "mission:combustion09",
+        "mission:combustion11",
+        "mission:combustion13",
+        "mission:combustion18",
+        "mission:combustion19",
+        "mission:combustion22",
+        "mission:combustion25",
+        "mission:combustion27",
+        "mission:combustion39",
+        "mission:combustion44",
+        "mission:combustion49",
+        "mission:combustion50",
+        "mission:combustion:egg"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000723",
+          "trigger_name": "[Egg] Desos found",
+          "csf_keys": [
+            "mission:combustion:egg"
+          ],
+          "summary": "在悬崖顶端孤立的石砌小教堂废墟旁发现失散潜伏的索科洛夫与苏俄辐射工兵小队及夺取的千里马运输直升机残骸。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/25_COOP-S10.md",
+      "chapter_title": "第25章 财源",
+      "mission_ids": [
+        "COOP-S10"
+      ],
+      "chronological_index": 25,
+      "dossier_file": "sources/missions/COOP-S10.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/COOP-S10.json",
+      "map_sources": [
+        "sources/missions/COOP-S10.json",
+        "sources/mission_arsenals/soviet/COOP-S10.json",
+        "sources/maps_raw/soviet/COOP-S10.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Money_Source",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "卡洛斯·门德斯（拉丁同盟远征突击中尉）",
+        "马特奥·席尔瓦（拉丁同盟西翼分队军官）",
+        "拉什迪（天蝎组织首领，背景势力）"
+      ],
+      "canon_outcome_summary": "蒙彼利埃得手后，拉丁同盟从西班牙基地秘密渡海突袭摩洛哥拉巴特，抢在拉什迪的天蝎组织察觉前拔除美军残部经营的大型采矿基地。卡洛斯·门德斯与马特奥·席尔瓦指挥捷豹战斗坦克、半履带车、破坏神载具与伊文分队在五分钟时限内同步摧毁两座盟军科技中心，随即部署苏联机动建设车并发现一座曾属尤里与天蝎组织盟友的废弃前哨站（内含停用的墨丘利卫星系统终端以及与关塔那摩港同款的废弃螳螂拼装坦克与加特林坦克）。随后借助西班牙增援的布拉提诺火箭车、劫掠者武装直升机、收割巡逻艇与破坏者渗透断电，击溃美军艾布拉姆斯坦克、天火防空坦克、地平线驱逐舰与巨炮防线并摧毁全部矿石提纯器，将北非矿产纳入西班牙萨拉戈萨新总部补给网。",
+      "csf_keys_used": [
+        "Name:GATECH",
+        "Name:GAOREP",
+        "Name:CMIN",
+        "Name:MERCURY",
+        "Name:QTNK",
+        "Name:YTNK",
+        "Name:PLAG",
+        "Name:TRIKE",
+        "Name:AERO",
+        "Name:ETNK",
+        "Name:FV",
+        "Name:REAP",
+        "Name:SCHP",
+        "Name:ADOG",
+        "Name:DEST",
+        "Name:AEGIS",
+        "Name:RHAD",
+        "mission:source01",
+        "mission:source01b",
+        "mission:source04",
+        "mission:source06",
+        "mission:source07",
+        "mission:source08",
+        "mission:source09",
+        "mission:source13",
+        "mission:source14",
+        "mission:source15",
+        "mission:source16",
+        "mission:source17",
+        "mission:source19",
+        "mission:source20",
+        "mission:source21",
+        "mission:source22"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000512",
+          "trigger_name": "[EGG]Destroy",
+          "csf_keys": [],
+          "summary": "东翼交火中炮火震塌路边“里克酒馆”荒漠酒吧，从地下酒窖搜出军阀囤积的两箱应急金条与军费储备，街角亦见废弃蒸汽压路机。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/26_SRAVEN.md",
+      "chapter_title": "第26章 暗鸦",
+      "mission_ids": [
+        "SRAVEN"
+      ],
+      "chronological_index": 26,
+      "dossier_file": "sources/missions/SRAVEN.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SRAVEN.json",
+      "map_sources": [
+        "sources/missions/SRAVEN.json",
+        "sources/mission_arsenals/soviet/SRAVEN.json",
+        "sources/maps_raw/soviet/SRAVEN.json",
+        "sources/missions/EDILEMMA.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/The_Raven",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://moapyr.fandom.com/wiki/The_Conqueror",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "库可夫上校",
+        "雷泽诺夫上校",
+        "亚历山大·罗曼诺夫总理",
+        "尤里",
+        "马尔翁",
+        "伊万·科瓦廖夫（苏俄犀牛重型坦克车长）",
+        "德米特里·索科洛夫（苏俄辐射工兵下士）",
+        "阿列克谢·莫罗佐夫（克里姆林宫近卫军官）",
+        "娜塔莎·科瓦廖娃（莫斯科市民技术员）",
+        "米哈伊尔·彼得罗夫（莫斯科闪流步兵）"
+      ],
+      "canon_outcome_summary": "一九八四年九月一日，心灵终结战争全面爆发。莫斯科胜利二周年阅兵现场，尤里与天蝎组织趁机揭穿苏联已无新MIDAS弹头的虚张声势：魔影坦克同时炸毁五座核子反应炉切断首都电网与“钢铁守卫”护盾，钻地运输车与心灵专家接管全部八辆无武装白杨M发射台，马尔翁身披单兵式幻象核心潜入克里姆林宫以动能刀刃与大脑心灵压制击溃守军，阿列克谢·莫罗佐夫、娜塔莎·科瓦廖娃等大批近卫官兵与红场市民在心灵信标下被心控，罗曼诺夫总理在逃向停机坪前遭马尔翁刺杀。同一天大洋彼岸的斯大林顿，处于尤里侦察乌鸦监视下的苏联将军、库可夫与雷泽诺夫率领伊万·科瓦廖夫、德米特里·索科洛夫等部以闪流步兵、裂解防空塔、磁暴鱼雷台风攻击潜艇、磁能过载磁暴线圈与铁幕装置苦战击退卡维利将军的美国反抗军反扑；然里士满援军抵达市中心瞬间全面断电反水，苏军守军接连遭背刺与心控，斯大林顿陷落，苏联将军被俘。",
+      "csf_keys_used": [
+        "Brief:SRAVEN",
+        "LoadBrief:SRAVEN",
+        "LoadMsg:SRAVEN",
+        "Brief:EDILEMMA",
+        "Post:EDILEMMA",
+        "Name:KRUKOV",
+        "Name:REZNOV",
+        "Name:CARV",
+        "Name:RMNV",
+        "Name:YURIHIMSELF",
+        "Name:UNDER",
+        "Name:SHOCK",
+        "name:nadist",
+        "Name:SUB",
+        "Name:SWLF",
+        "Name:DRED",
+        "Name:TTNK",
+        "Name:MAMM",
+        "Name:MOTHRA",
+        "Name:SHADOW",
+        "Name:ADEPT",
+        "Name:NAPSYB",
+        "Name:NAIRDM",
+        "Name:NANRCT",
+        "Name:ICBM",
+        "Name:SHAD",
+        "Name:STORM",
+        "Name:CARRIER",
+        "Name:RAVA",
+        "Name:HARP",
+        "Name:Virus",
+        "mission:sraven:intro0",
+        "mission:sraven:intro1",
+        "mission:sraven:intro4",
+        "mission:sraven:date",
+        "mission:sraven:allycom",
+        "mission:sraven:allycom1",
+        "mission:sraven:enemy1",
+        "mission:sraven:enemy2",
+        "mission:sraven:bridge",
+        "mission:sraven:wall",
+        "mission:sraven:naval1",
+        "mission:sraven:torpedo",
+        "mission:sraven:disruptor",
+        "mission:sraven:overcharge",
+        "mission:sraven:eliter",
+        "mission:sraven:shock",
+        "mission:sraven:comms",
+        "mission:sraven:commsr",
+        "mission:sraven:end1",
+        "mission:sraven:end2",
+        "mission:sraven:end3",
+        "mission:sraven:flag",
+        "MISSION:DILEMMA01",
+        "MISSION:DILEMMA03",
+        "MISSION:DILEMMA06",
+        "mission:dilemma08",
+        "mission:dilemma:obj1",
+        "mission:dilemma:obj2",
+        "mission:dilemma:obj3",
+        "mission:dilemma:under",
+        "mission:dilemma:ironguard",
+        "mission:dilemma:end1"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000982",
+          "trigger_name": "[Crates] Egg - Wrong Flag",
+          "csf_keys": [
+            "mission:sraven:flag"
+          ],
+          "summary": "莫斯科背叛引爆前夕，侦察兵在“斯大林顿”屋檐角落扯下一面遗漏两年的美国星条旗并搜出战备黄金补贴，雷泽诺夫苦笑感叹。"
+        },
+        {
+          "trigger_id": "01000964..01000974",
+          "trigger_name": "[Crates] CAWASH14..CAWASH17 / CAWSH12 / CACPTL",
+          "csf_keys": [],
+          "summary": "清点林肯纪念馆、杰弗逊纪念馆、自然历史博物馆与美国国会大厦地下暗格中封存的应急武器维修套件与压缩军费储备。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/27_SAWAKE.md",
+      "chapter_title": "第27章 复苏",
+      "mission_ids": [
+        "SAWAKE"
+      ],
+      "chronological_index": 27,
+      "dossier_file": "sources/missions/SAWAKE.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SAWAKE.json",
+      "map_sources": [
+        "sources/missions/SAWAKE.json",
+        "sources/mission_arsenals/soviet/SAWAKE.json",
+        "sources/maps_raw/soviet/SAWAKE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Awake_and_Alive",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "雷泽诺夫",
+        "库可夫",
+        "尤里",
+        "皮奥特·科兹洛夫（苏俄疯狂伊文）",
+        "奥列格·沃罗诺夫（被心控苏俄磁能巡航坦克车长）",
+        "拉米雷斯中尉（美国反抗军幸存老兵）",
+        "凯勒中士（被心控美国反抗军守卫大兵）"
+      ],
+      "canon_outcome_summary": "九月一日尤里政变并占领斯大林顿后，抵抗心灵控制的雷泽诺夫与库可夫救出遭囚禁的苏联将军。在疯狂伊文爆破桥梁封锁线、并联合痛恨尤里背叛的美国反抗军幸存老兵击毙追击的病毒狙击手后，三人协同潜伏医疗兵夺回前苏俄空军基地；借助拉丁同盟喷火工兵与破坏神载具清除雷达旋塔及八个防区的防空火网（含被控神盾巡洋舰、天火防空坦克与五角大楼外围巨炮），将军乘基洛夫指挥舰在猎狼犬直升机护航下越过波托马克河口成功逃往海外，两位上校留下继续在北美抵抗尤里。",
+      "csf_keys_used": [
+        "Brief:SAWAKE",
+        "Post:SAWAKE",
+        "LoadBrief:SAWAKE",
+        "LoadMsg:SAWAKE",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:ZEP",
+        "Name:WOLF",
+        "Name:BOREK",
+        "Name:FLAMER",
+        "Name:YURI",
+        "Name:VIRUS",
+        "Name:YAPSIS",
+        "Name:NAPSYB",
+        "Name:IVAN",
+        "Name:GTGCAN",
+        "Name:DREDK",
+        "Name:SWLF",
+        "Name:AEGIS",
+        "Name:ABRM",
+        "Name:ETNK",
+        "Name:FV",
+        "Name:AERO",
+        "Name:TTNK",
+        "mission:salive:intro1",
+        "mission:salive:intro2",
+        "mission:salive:obj1",
+        "mission:salive:virus6",
+        "MISSION:SALIVE:BEACONDEAD",
+        "mission:salive:bridgeboom",
+        "mission:salive:airfield",
+        "mission:salive:text1",
+        "mission:salive:cols",
+        "mission:salive:text2",
+        "mission:salive:obj2",
+        "mission:salive:kalarm",
+        "mission:salive:rerouting",
+        "mission:salive:wolfies",
+        "mission:salive:heavyaa",
+        "mission:salive:selreveal",
+        "mission:salive:sobj2",
+        "mission:salive:rezc4",
+        "mission:salive:ifvsniper",
+        "mission:salive:hospital",
+        "mission:salive:yuri",
+        "mission:salive:rpyro",
+        "mission:salive:pyroresistf",
+        "mission:salive:bridgetext",
+        "mission:salive:ivan",
+        "mission:salive:ramb1",
+        "mission:salive:ramb2",
+        "mission:salive:ramb3",
+        "mission:salive:ramb4",
+        "mission:salive:ramb5",
+        "mission:salive:sobj1c",
+        "mission:salive:hintwater",
+        "mission:salive:liberate2",
+        "mission:salive:sc1_c",
+        "mission:salive:pf_c",
+        "mission:salive:sobj2c",
+        "mission:salive:final1",
+        "mission:salive:final2",
+        "mission:salive:final3",
+        "mission:salive:elefa",
+        "mission:objc"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000948",
+          "trigger_name": "[SCENERY] Magic Elephant",
+          "csf_keys": [
+            "mission:salive:elefa"
+          ],
+          "summary": "波托马克河沼泽遇从华盛顿国家动物园惊逃的大象，库可夫与雷泽诺夫击毙心控巡逻兵护其生路却仍遭流弹擦伤，频道内响起沉痛的“You monster.”。"
+        },
+        {
+          "trigger_id": "01000952..01000963",
+          "trigger_name": "[SCENERY] Pretty Houses & Washington Landmarks",
+          "csf_keys": [],
+          "summary": "夜间推进掠过林肯纪念馆、杰弗逊纪念馆、史密索尼安城堡及东南侧伦敦风格红砖民宅，回收应急装甲补丁与药箱。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/28_SEXIST.md",
+      "chapter_title": "第28章 逃出生天",
+      "mission_ids": [
+        "SEXIST"
+      ],
+      "chronological_index": 28,
+      "dossier_file": "sources/missions/SEXIST.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SEXIST.json",
+      "map_sources": [
+        "sources/missions/SEXIST.json",
+        "sources/mission_arsenals/soviet/SEXIST.json",
+        "sources/maps_raw/soviet/SEXIST.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Exist_to_Exit",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "莫拉莱斯",
+        "鲍里斯（回忆追查线索）",
+        "罗德里戈·门多萨（拉丁同盟捷豹战斗坦克车长）",
+        "瓦列里·伊万诺夫（米格X喷气机飞行员）",
+        "拉法埃尔·科斯塔（被心控的里约游击队电台兵）",
+        "天秤原型实验体（未具名女性实验体）"
+      ],
+      "canon_outcome_summary": "莫斯科沦陷与亚历山大·罗曼诺夫遇刺后，追查鲍里斯遇害线索潜入巴西里约热内卢的莫拉莱斯陷入厄普西隆重围并求救。拉丁同盟接应部队依托侦测塔、烟雾炮台、沙暴支援机、怒焰地雷无人机、捷豹战斗坦克及劫掠者武装直升机死守矿脉盆地，抵挡病毒狙击手空降、魔影坦克隐袭与天蝎/心灵军团围攻，成功掩护试验型米格X喷气机以富尔顿回收系统将莫拉莱斯撤离。随后部队接获核弹权限摧毁里约庞大的克隆缸群落——行动前夕，位于克隆群边缘封存一名神秘年轻女性实验体的生化胶囊设施竟在厄普西隆自持核弹爆炸中毁灭，莫拉莱斯也在撤离后写下“错过了她的期限”之惊悚证词。",
+      "csf_keys_used": [
+        "Brief:SEXIST",
+        "Post:SEXIST",
+        "LoadBrief:SEXIST",
+        "LoadMsg:SEXIST",
+        "Name:Morales",
+        "Name:bplnx",
+        "Name:namort",
+        "Name:tu16",
+        "Name:fdron",
+        "Name:nascom",
+        "Name:schp",
+        "Name:jtnk",
+        "Name:bura",
+        "Name:NACLON",
+        "Name:YAVULT",
+        "Name:YAMPSI",
+        "Name:YAPSIS",
+        "Name:YAGGUN",
+        "Name:VIRUS",
+        "Name:SHADOW",
+        "Name:DUNE",
+        "Name:HARP",
+        "Name:SQD",
+        "Name:DISK",
+        "Name:NAMISL",
+        "MISSION:EXIST01",
+        "MISSION:EXIST02",
+        "MISSION:EXIST03",
+        "MISSION:EXIST04",
+        "MISSION:EXIST05",
+        "MISSION:EXIST06",
+        "MISSION:EXIST07",
+        "MISSION:EXIST08",
+        "MISSION:EXIST10",
+        "MISSION:EXIST11",
+        "MISSION:EXIST12",
+        "MISSION:EXIST13",
+        "MISSION:EXIST14",
+        "MISSION:EXIST15",
+        "MISSION:EXIST16",
+        "MISSION:EXIST17",
+        "MISSION:EXIST18",
+        "MISSION:EXIST19",
+        "MISSION:EXIST20",
+        "MISSION:EXIST21",
+        "MISSION:EXIST22",
+        "MISSION:EXIST23",
+        "MISSION:EXIST24",
+        "MISSION:EXIST25",
+        "MISSION:EXIST26",
+        "MISSION:EXIST27",
+        "MISSION:EXIST28",
+        "MISSION:EXIST29",
+        "MISSION:EXIST30",
+        "MISSION:EXIST31",
+        "MISSION:EXIST32",
+        "MISSION:EXIST33",
+        "MISSION:EXIST34",
+        "MISSION:EXIST35",
+        "MISSION:EXIST36"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000400..01000408",
+          "trigger_name": "[EGG]/Radio 1..4 -> [EGG]/AllStart",
+          "csf_keys": [
+            "MISSION:EXIST36"
+          ],
+          "summary": "四支侦察小组依次抢占里约四座无线电广播中继站并合闸播送战歌，大幅提振拉丁同盟守军士气。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/29_SFIRE.md",
+      "chapter_title": "第29章 赴汤蹈火",
+      "mission_ids": [
+        "SFIRE"
+      ],
+      "chronological_index": 29,
+      "dossier_file": "sources/missions/SFIRE.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SFIRE.json",
+      "map_sources": [
+        "sources/missions/SFIRE.json",
+        "sources/mission_arsenals/soviet/SFIRE.json",
+        "sources/maps_raw/soviet/SFIRE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Firewalking",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "马特奥·席尔瓦（拉丁同盟灾厄坦克车长）",
+        "拉斐尔·克鲁兹（灾厄坦克协同辐射工兵）",
+        "谢尔盖·莫罗佐夫（被心控苏俄桥头前哨站闪流步兵中士）",
+        "霍华德·布莱克（被心控美国反抗军斗牛犬轻型坦克下士）",
+        "格雷戈里（美国反抗军艾布拉姆斯坦克连长）"
+      ],
+      "canon_outcome_summary": "拉丁同盟全面撤出南美后，苏联察觉尤里伪造了一九八二年MIDAS弹头摧毁芝加哥后的危险区报告，并在废墟北部建起庞大基地重启心灵控制增幅器。先遣突击队趁美国反抗军与心灵军团相互消耗后肃清旧拉丁同盟基地遗址，迎来机动建设车，部署装填步兵增幅火力的灾厄坦克、尘旋风支援机、战地情报局与捕捉敌兵的德拉库夫机动监狱。面对心灵控制增幅器校准倒计时与辐射半径内大量俄美守军被心控倒戈（含桥头被控苏俄旧前哨站及美军安置在敌垒旁的诡异平民营地），苏军动用战术核弹攻击瓦解北部防线，护送破坏者与工程师赶在美军艾布拉姆斯坦克与战鹰直升机之前夺下增幅器，延迟尤里征服北美并为部队撤往西海岸及日后向“意想不到的盟友”求助赢得喘息时间。",
+      "csf_keys_used": [
+        "Brief:SFIRE",
+        "Post:SFIRE",
+        "LoadBrief:SFIRE",
+        "LoadMsg:SFIRE",
+        "Name:NAPSYA",
+        "Name:CATA",
+        "Name:dust",
+        "Name:rava",
+        "Name:NAFBUR",
+        "Name:NARADR",
+        "Name:NAMISL",
+        "Name:DESO",
+        "Name:SBTR",
+        "Name:ABRM",
+        "Name:ETNK",
+        "Name:COMA",
+        "Name:STORM",
+        "Name:SHAD",
+        "Name:FV",
+        "Name:YAGGUN",
+        "Name:Yblabz",
+        "Name:GRINDER",
+        "Name:DRIL",
+        "Name:YHVR",
+        "MISSION:fire04",
+        "MISSION:fire05",
+        "MISSION:fire06",
+        "MISSION:fire07",
+        "MISSION:fire08",
+        "MISSION:fire09",
+        "MISSION:fire10",
+        "MISSION:FIRE11",
+        "MISSION:fire12",
+        "MISSION:fire13",
+        "MISSION:fire14",
+        "MISSION:fire15",
+        "MISSION:fire16",
+        "MISSION:fire17",
+        "MISSION:fire18",
+        "MISSION:fire19",
+        "MISSION:fire20",
+        "MISSION:fire21",
+        "MISSION:fire22",
+        "MISSION:fire23",
+        "MISSION:fire24",
+        "MISSION:fire27",
+        "MISSION:fire28",
+        "MISSION:fire29",
+        "MISSION:fire30",
+        "MISSION:fire31",
+        "MISSION:fire32",
+        "MISSION:fire33",
+        "MISSION:fire34",
+        "MISSION:FIRE35",
+        "MISSION:FIRE36",
+        "mission:fire37",
+        "MISSION:OBJC"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000442",
+          "trigger_name": "[OTHER]/Dolly Done",
+          "csf_keys": [],
+          "summary": "芝加哥断桥排障工程师修好战前影视摄影轨道车并推回南岸集结高地，借其加密中继天线召来四批苏俄重装空降伞兵与补给。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/30_SNOISE.md",
+      "chapter_title": "第30章 杂音",
+      "mission_ids": [
+        "SNOISE"
+      ],
+      "chronological_index": 30,
+      "dossier_file": "sources/missions/SNOISE.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SNOISE.json",
+      "map_sources": [
+        "sources/missions/SNOISE.json",
+        "sources/mission_arsenals/soviet/SNOISE.json",
+        "sources/maps_raw/soviet/SNOISE.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Noise_Severe",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "沃尔科夫",
+        "契特卡伊",
+        "伊戈尔·帕夫洛夫（被心控苏俄边防连长）",
+        "沈默然（德拉库夫车厢内中国战俘老兵）",
+        "陈卫东（中国边境前哨站守备少校）"
+      ],
+      "canon_outcome_summary": "为促成新加坡停火与抗尤里谈判，苏俄忍痛同意中方先决条件，派三辆德拉库夫机动监狱押送两年前“巨龙风暴”期间俘获的中国战俘前往波格拉尼奇内边境前哨站。途中心灵信标引发无线电剧烈杂音，大量孤立苏军与坦克倒戈伏击车队并损失一辆机动监狱，一名被控疯狂伊文更炸断界河桥梁；护送队在免疫心控的沃尔科夫与契特卡伊、磁能过载及放射性装甲贝塔支援下踏过冰封河道，途经太平洋阵线遗弃的玄武战斗要塞残骸并击退自爆卡车、毒爆虱、魔影坦克、入侵飞碟与被控猎狼犬直升机，最终将幸存战俘送达中方前哨站。中方依约移交营地与电磁脉冲防线并传回心灵信标坐标，沃尔科夫率领苏军装甲纵队在暴风雪中摧毁山地心灵信标，守住远东并开启新加坡谈判之门。",
+      "csf_keys_used": [
+        "Brief:SNOISE",
+        "Post:SNOISE",
+        "LoadBrief:SNOISE",
+        "LoadMsg:SNOISE",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:rava",
+        "Name:NAPSYB",
+        "Name:BFRT",
+        "Name:BLZZ",
+        "Name:HOWI",
+        "Name:TENGU",
+        "Name:EMPR",
+        "Name:CTNK",
+        "Name:HTNK",
+        "Name:SCAR",
+        "Name:HCAN",
+        "Name:TNKKIL",
+        "Name:DTRUCK",
+        "Name:KAOS",
+        "Name:SHADOW",
+        "Name:DISK",
+        "Name:WOLF",
+        "Name:ZEP",
+        "Name:Overcharge",
+        "Name:IrradiateBeta",
+        "Name:NATRAP",
+        "MISSION:sfr01",
+        "MISSION:sfr02",
+        "MISSION:sfr03",
+        "MISSION:sfr04",
+        "MISSION:sfr05",
+        "MISSION:sfr06",
+        "MISSION:sfr07",
+        "MISSION:sfr08",
+        "MISSION:sfr09",
+        "MISSION:sfr10",
+        "MISSION:sfr11",
+        "MISSION:sfr12",
+        "MISSION:sfr13",
+        "MISSION:sfr14",
+        "MISSION:sfr15",
+        "MISSION:sfr16",
+        "MISSION:sfr17",
+        "MISSION:sfr18",
+        "MISSION:sfr19",
+        "MISSION:sfr20",
+        "MISSION:sfr21",
+        "MISSION:sfr22",
+        "MISSION:sfr23",
+        "MISSION:sfr24",
+        "MISSION:sfr25",
+        "MISSION:sfr26",
+        "MISSION:sfr27",
+        "MISSION:sfr28",
+        "MISSION:sfr29",
+        "MISSION:sfr17",
+        "MISSION:sfrbeacon",
+        "mission:sfr33",
+        "mission:sfr34",
+        "mission:objc"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000150",
+          "trigger_name": "[OTHER]Easter Egg Tortoise",
+          "csf_keys": [
+            "MISSION:sfr17"
+          ],
+          "summary": "在针叶林中发现太平洋阵线前年溃逃遗弃的玄武战斗要塞并成功接通备用电源重启入列，震慑林间棕熊与东北虎。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/31_SJUGGER.md",
+      "chapter_title": "第31章 主宰",
+      "mission_ids": [
+        "SJUGGER"
+      ],
+      "chronological_index": 31,
+      "dossier_file": "sources/missions/SJUGGER.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SJUGGER.json",
+      "map_sources": [
+        "sources/missions/SJUGGER.json",
+        "sources/mission_arsenals/soviet/SJUGGER.json",
+        "sources/maps_raw/soviet/SJUGGER.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Juggernaut",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "莫拉莱斯",
+        "沃尔科夫",
+        "契特卡伊",
+        "拉恩",
+        "雷泽诺夫",
+        "库可夫",
+        "陆振宇少校（中国驻军前线指挥官）",
+        "帕维尔·列别杰夫中尉（苏俄钢铁守卫阵地军官）"
+      ],
+      "canon_outcome_summary": "芝加哥心灵控制增幅器被夺取数周后，苏俄残部与北京在中立的新加坡国会召开重建共产国际的停火会谈。中国军方封锁城市西部并向苏军共享卫星图、哨兵防空车、强化破坏神载具及地锤防御装置蓝图；苏军在国会东侧展开基地并首次投入钢铁守卫防御系统，依托猎狼犬直升机、劫掠者武装直升机、空降九头蛇炮与坦克歼击车、莫拉莱斯率领的拉丁同盟灾厄坦克（进驻辐射工兵）及沃尔科夫和契特卡伊击退了尤里驱动钻地运输车、入侵飞碟、磁控坦克、心灵之主、基洛夫飞艇与被心控的苏俄和太平洋阵线混合兵团的立体猛攻。尽管国会与代理领导人得以保全，中苏谈判却因中方条件苛刻彻底破裂，而雷泽诺夫与库可夫从新疆发回的急电更将双方的猜忌推向冰点。",
+      "csf_keys_used": [
+        "brief:SJUGGER",
+        "post:SJUGGER",
+        "loadbrief:SJUGGER",
+        "loadmsg:SJUGGER",
+        "Name:NAIRDM",
+        "Name:sent",
+        "Name:BOREK",
+        "Name:NAHAMM",
+        "Name:CATA",
+        "Name:DESO2",
+        "Name:DISK",
+        "Name:MasterMind",
+        "Name:Magnetron",
+        "Name:DRIL",
+        "Name:ZEP",
+        "Name:SCHP",
+        "Name:WOLF",
+        "Name:HCAN",
+        "Name:TNKKIL",
+        "Name:EMPR",
+        "Name:CTNK",
+        "Name:ASSN",
+        "Name:Morales",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:CYCOM",
+        "MISSION:jugger01",
+        "MISSION:jugger02",
+        "MISSION:jugger03",
+        "MISSION:jugger04",
+        "MISSION:jugger05",
+        "MISSION:jugger06",
+        "MISSION:jugger07",
+        "MISSION:jugger08",
+        "MISSION:jugger09",
+        "MISSION:jugger10",
+        "MISSION:jugger11",
+        "MISSION:jugger12",
+        "MISSION:jugger13",
+        "MISSION:jugger15",
+        "MISSION:jugger16",
+        "MISSION:jugger18",
+        "MISSION:jugger19",
+        "MISSION:jugger21",
+        "MISSION:jugger22",
+        "MISSION:jugger23",
+        "MISSION:jugger24",
+        "MISSION:jugger25",
+        "MISSION:jugger27",
+        "MISSION:jugger28",
+        "MISSION:jugger29",
+        "MISSION:jugger30",
+        "MISSION:jugger31",
+        "MISSION:jugger33",
+        "MISSION:jugger34",
+        "MISSION:jugger36",
+        "MISSION:jugger37",
+        "MISSION:jugger38",
+        "MISSION:jugger39",
+        "MISSION:jugger40",
+        "MISSION:jugger41",
+        "MISSION:jugger42",
+        "MISSION:jugger43",
+        "MISSION:jugger44",
+        "MISSION:jugger45",
+        "MISSION:jugger46",
+        "MISSION:jugger47",
+        "MISSION:jugger48",
+        "MISSION:jugger49",
+        "MISSION:jugger51",
+        "MISSION:jugger52",
+        "MISSION:jugger53",
+        "MISSION:jugger54",
+        "mission:jugger70",
+        "mission:jugger71",
+        "mission:jugger73",
+        "mission:jugger74",
+        "mission:jugger75",
+        "mission:jugger76",
+        "MISSION:JUGGER7X"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01001109..01001116",
+          "trigger_name": "[Setting]Noone Can Find it! -> [Setting]Noone_Can_Find it!_3",
+          "csf_keys": [
+            "Name:CYCOM"
+          ],
+          "summary": "新加坡西区五间伪装窝棚坍塌后露出一座中国秘密地下收容舱，隐藏其中的原型半机械特种兵现身击毁厄普西隆单位后隐去，为百夫长计划埋下伏笔。"
+        },
+        {
+          "trigger_id": "01000162",
+          "trigger_name": "[Setting]LOL!",
+          "csf_keys": [
+            "MISSION:jugger12"
+          ],
+          "summary": "苏军炮兵班长路过老旧海岸炮台遗址时自嘲“难道指望这种火炮把尤里战舰送进地狱”，并回收旧备弹。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/32_COOP-S11.md",
+      "chapter_title": "第32章 钢骨",
+      "mission_ids": [
+        "COOP-S11"
+      ],
+      "chronological_index": 32,
+      "dossier_file": "sources/missions/COOP-S11.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/COOP-S11.json",
+      "map_sources": [
+        "sources/missions/COOP-S11.json",
+        "sources/mission_arsenals/soviet/COOP-S11.json",
+        "sources/maps_raw/soviet/COOP-S11.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Cyberanatomy",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "雷泽诺夫",
+        "库可夫",
+        "沃尔科夫",
+        "谢苗·格里戈里耶夫（苏俄潜伏破坏者特工）",
+        "尼古拉·扎哈罗夫（战俘营获救苏联工程师）"
+      ],
+      "canon_outcome_summary": "新加坡谈判期间，秋季自斯大林顿突围后转入地下活动数月的雷泽诺夫与库可夫奉命潜入新疆天山戈壁，救出战俘营内的苏联工程师修复被毁钢桥，在北方废弃哨站与潜伏的破坏者特工汇合。三人借引爆油桶炸开基地围墙并渗透战地情报局切断高压磁暴线圈后，于地下组装大厅惊觉中国已基于两年前滨海边疆区俘获的沃尔科夫神经与骨骼数据秘密批量制造头戴圆锥金属斗笠的半机械人原型。小队顶着重装部队与半机械人原型围堵，在数据清除倒计时归零前夺取并拷贝原子核心数据库，乘卡玛兹卡车全身而退并带回新疆各生产设施坐标。",
+      "csf_keys_used": [
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:volkov",
+        "Name:NATEK",
+        "Name:NAFBUR",
+        "Name:SBTR",
+        "name:cybo",
+        "name:capu",
+        "Name:KAMAZ",
+        "Name:NANANA",
+        "mission:coopcyberaintro001",
+        "mission:coopcyberaintro002",
+        "mission:coopcyberaintro01",
+        "mission:coopcyberaintro02",
+        "mission:coopcyberaintro03",
+        "mission:coopcyberaintro04",
+        "mission:coopcyberaintro05",
+        "mission:coopcyberaobj01",
+        "mission:coopcyberaobj02",
+        "mission:coopcyberaobj03",
+        "mission:coopcyberaangry01",
+        "mission:coopcyberaprison01",
+        "mission:coopcyberaprison02",
+        "mission:coopcyberaprisonb",
+        "mission:coopcyberarocks",
+        "mission:coopcyberabrirep",
+        "mission:coopcyberacentri",
+        "mission:coopcyberasabos01",
+        "mission:coopcyberasabos02",
+        "mission:coopcyberasabos03",
+        "mission:coopcyberasabos04",
+        "mission:coopcyberasabos05",
+        "mission:coopcyberabarrels01",
+        "mission:coopcyberabarrels02",
+        "mission:coopcyberaindzone",
+        "mission:coopcyberateslas01",
+        "mission:coopcyberateslas02",
+        "mission:coopcyberateslas03",
+        "mission:coopcyberafieldb",
+        "mission:coopcyberatimer01",
+        "mission:coopcyberatimer02",
+        "mission:coopcyberatimertag",
+        "mission:coopcyberacyb1",
+        "mission:coopcyberacyb2",
+        "mission:coopcyberacyb3",
+        "mission:coopcyberacyb4",
+        "mission:coopcyberacyb5",
+        "mission:coopcyberacyb6",
+        "mission:coopcyberacyborgsee1",
+        "mission:coopcyberacyborgsee2",
+        "mission:coopcyberaobj2ambush",
+        "mission:coopcyberaobj2reinf",
+        "mission:coopcyberamoai",
+        "mission:coopcyberanewway",
+        "mission:coopcyberainf01",
+        "mission:coopcyberainf02",
+        "mission:coopcyberainf03",
+        "mission:coopcyberawin01"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000509",
+          "trigger_name": "[Random] Moai rekt",
+          "csf_keys": [
+            "mission:coopcyberamoai"
+          ],
+          "summary": "库可夫调侃北方哨站院角的等比例复活节岛摩艾雕像，随后爆炸将其震碎并从底座里滚出备用复合装甲板。"
+        },
+        {
+          "trigger_id": "01000518",
+          "trigger_name": "[Enemy] First Cyborg (Message)",
+          "csf_keys": [
+            "mission:coopcyberacyb2"
+          ],
+          "summary": "库可夫与雷泽诺夫检视头戴圆锥金属斗笠的百夫长半机械人原型，冷幽默吐槽“如果不是那顶滑稽的斗笠……那简直就是一群沃尔科夫？”。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/33_SHEART.md",
+      "chapter_title": "第33章 心血结晶",
+      "mission_ids": [
+        "SHEART"
+      ],
+      "chronological_index": 33,
+      "dossier_file": "sources/missions/SHEART.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SHEART.json",
+      "map_sources": [
+        "sources/missions/SHEART.json",
+        "sources/mission_arsenals/soviet/SHEART.json",
+        "sources/maps_raw/soviet/SHEART.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Heartwork",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "雷泽诺夫",
+        "库可夫",
+        "云茹",
+        "沃尔科夫",
+        "契特卡伊",
+        "德米特里·格罗莫夫中尉（磁能巡航坦克车长）",
+        "周海涛（中国前线动员兵）"
+      ],
+      "canon_outcome_summary": "新加坡谈判破裂与芝加哥增幅器陷落后，苏联将军凭借雷泽诺夫与库可夫带回的《半机械人量产档案》断定北京毫无合作诚意，遂绕开莫斯科残存外交渠道对新疆秘密研究复合基地发动闪电打击。苏军依靠窃取的中国麒麟强袭坦克、半履带车及翻越雪山的磁能巡航坦克与布拉提诺火箭车摧毁前沿第一座纳米离心机，随后清除军犬哨戒并派遣破坏者渗透原子核心定位A、B、C三座地下离心机。尽管雷泽诺夫与库可夫在峡谷遭遇战中被女娲加农炮、铁骑兵与半机械人原型重创撤离，俄军仍借助放射性装甲贝塔与磁能过载全歼全部四座纳米离心机，击毁企图乘卡玛兹卡车北逃的特殊半机械人原型，并从原子核心残骸中打捞出可用于对抗尤里的EMP与神经抗干扰技术资料。",
+      "csf_keys_used": [
+        "brief:SHEART",
+        "post:SHEART",
+        "loadbrief:SHEART",
+        "loadmsg:SHEART",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:YUNRU",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:CYBOV",
+        "name:cybo",
+        "Name:KNIGHT",
+        "Name:NATEK",
+        "Name:NANANA",
+        "Name:TTNK2",
+        "Name:BURA",
+        "Name:EDRN",
+        "Name:madu",
+        "Name:KAMAZ",
+        "Name:CAKANE05",
+        "Name:IrradiateBeta",
+        "MISSION:HEARTWORK03",
+        "MISSION:heartwork04",
+        "MISSION:heartwork05",
+        "MISSION:heartwork06",
+        "MISSION:heartwork08",
+        "MISSION:HEARTWORK09",
+        "MISSION:heartwork11",
+        "MISSION:heartwork12",
+        "MISSION:heartwork14",
+        "MISSION:HEARTWORK15",
+        "MISSION:heartwork16",
+        "MISSION:heartwork18",
+        "MISSION:heartwork19",
+        "MISSION:heartwork20",
+        "MISSION:heartwork21",
+        "MISSION:heartwork22",
+        "MISSION:heartwork23",
+        "MISSION:heartwork24",
+        "MISSION:heartwork25",
+        "MISSION:heartwork26",
+        "MISSION:heartwork27",
+        "MISSION:heartwork28",
+        "MISSION:heartwork29",
+        "MISSION:heartwork31",
+        "MISSION:heartwork32",
+        "MISSION:heartwork33",
+        "MISSION:heartwork34",
+        "MISSION:heartwork40",
+        "MISSION:heartwork41",
+        "MISSION:heartwork42",
+        "MISSION:heartwork43",
+        "MISSION:heartwork44",
+        "MISSION:heartwork45",
+        "MISSION:HEARTWORK49",
+        "MISSION:HEARTWORK50",
+        "MISSION:heartwork51",
+        "MISSION:HEARTWORK52"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000234 / 01000430 / 01000587",
+          "trigger_name": "[Ob3]Find Abandoned Outpost A & B / [Ob3] Capture Engi",
+          "csf_keys": [],
+          "summary": "斥候摸到两座早已断电封存的废弃前哨基地并重启载具，同时收编两名躲在备用变电站的中国后勤工程师，取得应急军费储备与维修套件。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/34_SRED.md",
+      "chapter_title": "第34章 力量嗜欲",
+      "mission_ids": [
+        "SRED"
+      ],
+      "chronological_index": 34,
+      "dossier_file": "sources/missions/SRED.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SRED.json",
+      "map_sources": [
+        "sources/missions/SRED.json",
+        "sources/mission_arsenals/soviet/SRED.json",
+        "sources/maps_raw/soviet/SRED.json"
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Power_Hunger",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "莫拉莱斯",
+        "武秀荣",
+        "云茹",
+        "佐菲亚",
+        "伊万·索科洛夫中尉（苏俄海狼炮艇两栖突击连长）"
+      ],
+      "canon_outcome_summary": "趁中国北太平洋主力舰队南调所罗门及斐济方向之际，集结于北太平洋的苏俄与拉丁同盟部队披上厄普西隆深紫色伪装涂装奇袭上海。莫拉莱斯先行潜入港湾避开女娲加农炮、旋翼飞行兵与恐怖机器人，炸毁核子反应炉及A、B、C三座电磁脉冲控制站后乘破坏神载具撤离；随后阿库拉导弹潜艇、海狼炮艇、烈蚊自爆快艇与库兹涅佐夫无畏舰摧毁海岸地锤防御装置与蜻蜓无人机，掩护野牛运输艇与机动建设车抢滩登陆。中国统帅武秀荣识破伪装并启铁幕装置反扑，苏军遂撕去伪装投入天启坦克、灾厄坦克、布拉提诺火箭车、斯大林之拳与基洛夫飞艇强攻内城，攻占中国军事司令部并俘获审讯武秀荣，彻底揭露天才科学家云茹脱离苏俄打造独立武库的“伟大复兴计划”，并锁定其下一处藏身据点——克什米尔。",
+      "csf_keys_used": [
+        "brief:sred",
+        "post:sred",
+        "loadbrief:sred",
+        "loadmsg:sred",
+        "name:morales",
+        "name:yunru",
+        "name:apoc",
+        "name:cata",
+        "name:nairon",
+        "name:naemps",
+        "name:nahamm",
+        "name:edrn",
+        "name:empr",
+        "name:akula",
+        "name:swlf",
+        "name:dboat",
+        "name:dredk",
+        "name:sapcb",
+        "name:mwf",
+        "name:zep",
+        "name:bplnx",
+        "name:hinatech",
+        "mission:irenic04",
+        "mission:irenic05",
+        "mission:irenic06",
+        "mission:irenic09",
+        "mission:irenic10",
+        "mission:irenic11",
+        "mission:irenic12",
+        "mission:irenic13",
+        "mission:irenic14",
+        "mission:irenic15",
+        "mission:irenic17",
+        "mission:irenic42",
+        "mission:irenic16",
+        "mission:irenic1x",
+        "mission:irenic2x",
+        "mission:irenic18",
+        "mission:irenic19",
+        "mission:irenic20",
+        "mission:irenic21",
+        "mission:irenic22",
+        "mission:irenic23",
+        "mission:irenic24",
+        "mission:irenic27",
+        "mission:irenic28",
+        "mission:irenic29",
+        "mission:irenic31",
+        "mission:irenic30",
+        "mission:irenic32",
+        "mission:irenic33",
+        "mission:irenic34",
+        "mission:irenic36",
+        "mission:irenic37",
+        "mission:irenic40",
+        "mission:irenic63",
+        "mission:irenic41",
+        "mission:irenic62",
+        "mission:irenic35",
+        "mission:irenic50",
+        "mission:irenic57",
+        "mission:irenic38",
+        "mission:irenic39",
+        "mission:irenic43",
+        "mission:irenic44",
+        "mission:irenic45",
+        "mission:irenic46",
+        "mission:irenic48",
+        "mission:irenic47",
+        "mission:irenic49",
+        "name:irondetect",
+        "mission:irenic52",
+        "mission:irenic54",
+        "mission:irenic53",
+        "mission:irenic55",
+        "mission:irenic60",
+        "mission:irenic65",
+        "mission:irenic64",
+        "mission:irenic51",
+        "mission:objc",
+        "mission:irenic4x"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01001613",
+          "trigger_name": "[EGG]1Enter",
+          "csf_keys": [
+            "mission:irenic4x"
+          ],
+          "summary": "白发科研老妇冷笑怒斥“她已经不在这里了！你们这些傀儡要找的东西可不在这座城市里！”，地下暗室抄获两箱秘密研究经费。"
+        },
+        {
+          "trigger_id": "01001602 / 01001604",
+          "trigger_name": "[EGG]3Spotted & [EGG]4Spotted_Leave",
+          "csf_keys": [],
+          "summary": "侦察雷达在黄浦江西南角废旧停机坪捕捉到外军涂装千里马运输直升机搭载云茹与护送军官起飞撤离的加密敌我识别回波。"
+        }
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/35_STHREAD.md",
+      "chapter_title": "第35章 惧之路",
+      "mission_ids": [
+        "STHREAD"
+      ],
+      "chronological_index": 35,
+      "dossier_file": "sources/missions/STHREAD.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/STHREAD.json",
+      "map_sources": [
+        "sources/missions/STHREAD.json",
+        "sources/mission_arsenals/soviet/STHREAD.json",
+        "sources/maps_raw/soviet/STHREAD.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000408",
+          "trigger_name": "[OTHER]/Infiltrated",
+          "entity_or_asset": "CAHSE01@(43,120)",
+          "integration_note": "潜入克什米尔北麓的拉丁同盟破坏者顺道摸进河畔一栋不起眼的木屋民居（CAHSE01），黑入隐藏其中的中国野战中继电台，截获外围巡防暗语与发电风箱换班频段。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Thread_of_Dread",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "何塞·阿尔卡迪奥·莫拉莱斯上校",
+        "云茹",
+        "苏联将军",
+        "佐菲亚中尉",
+        "马特奥·席尔瓦（拉丁同盟捷豹战斗坦克车长）",
+        "卡米拉·门多萨（拉丁同盟火炮机车分队长）"
+      ],
+      "canon_outcome_summary": "依据上海军事司令部情报，拉丁同盟携莫拉莱斯上校突入云茹驻守的克什米尔研发谷地。云茹篡改侦察数据掩藏两座中国前哨与附近厄普西隆部队企图坐收渔利；莫拉莱斯引导破坏者与战术核空袭拔除发电风箱供电墙体使四座战术核弹发射井熄火，配合斯大林之拳及三批苏俄援军攻破地锤防御装置与百夫长攻城机甲并占领中枢计算机。然而随着“你永远无法侵占我的家乡”的广播响起，藏于中枢计算机地基下的最后一枚MIDAS弹头自毁引爆，将莫拉莱斯、百夫长及双方大批部队吞入核爆尘埃，亦彻底引爆云茹投身焚风反抗军的决裂。",
+      "csf_keys_used": [
+        "Brief:STHREAD",
+        "Post:STHREAD",
+        "LoadBrief:STHREAD",
+        "LoadMsg:STHREAD",
+        "MISSION:THREAD01",
+        "MISSION:THREAD02",
+        "MISSION:THREAD03",
+        "MISSION:THREAD04",
+        "MISSION:THREAD05",
+        "MISSION:THREAD06",
+        "MISSION:THREAD07",
+        "MISSION:THREAD08",
+        "MISSION:THREAD09",
+        "MISSION:THREAD10",
+        "MISSION:THREAD11",
+        "MISSION:THREAD12",
+        "MISSION:THREAD13",
+        "MISSION:THREAD14",
+        "MISSION:THREAD19",
+        "MISSION:THREAD20",
+        "MISSION:THREAD22",
+        "MISSION:THREAD23",
+        "MISSION:THREAD24",
+        "MISSION:THREAD31",
+        "MISSION:THREAD35",
+        "MISSION:THREAD36",
+        "MISSION:THREAD37",
+        "MISSION:THREAD38",
+        "MISSION:THREAD39",
+        "MISSION:THREAD40",
+        "MISSION:THREAD41",
+        "MISSION:THREAD45",
+        "MISSION:THREAD46",
+        "NAME:RAGEDETECT",
+        "Name:Morales",
+        "Name:YUNRU",
+        "Name:CNTR",
+        "Name:MWF",
+        "Name:CACORE",
+        "Name:NAHAMM",
+        "Name:NAIRDM",
+        "Name:NAMISL",
+        "Name:NAIRON",
+        "Name:FATRAP",
+        "Name:NANANA",
+        "Name:NATRAP",
+        "Name:IDRAG",
+        "Name:CTNK",
+        "Name:SENT",
+        "Name:EDRN",
+        "Name:GYRO",
+        "Name:DESOR",
+        "name:capu",
+        "Name:CATA",
+        "Name:BURA",
+        "Name:JTNK",
+        "Name:FLAMER",
+        "Name:MOTOR",
+        "Name:SBTR",
+        "Name:DESO2",
+        "Name:MIND",
+        "Name:DEVO",
+        "Name:SHADOW",
+        "Name:YAHCR",
+        "Name:KAOS",
+        "Name:HARP",
+        "Name:INIT",
+        "Name:RageInductor",
+        "Name:EXPPOST",
+        "Name:ZEP",
+        "Name:WOLF",
+        "Name:CAHSE01"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/36_COOP-S12.md",
+      "chapter_title": "第36章 沉醉",
+      "mission_ids": [
+        "COOP-S12"
+      ],
+      "chronological_index": 36,
+      "dossier_file": "sources/missions/COOP-S12.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/COOP-S12.json",
+      "map_sources": [
+        "sources/missions/COOP-S12.json",
+        "sources/mission_arsenals/soviet/COOP-S12.json",
+        "sources/maps_raw/soviet/COOP-S12.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000409 / 01000411",
+          "trigger_name": "[EGG] Left / [EGG] Right",
+          "entity_or_asset": "CAMSC14@(125,121),(144,121)",
+          "integration_note": "雷泽诺夫与库可夫指挥尼古拉·奥西波夫的喷火工兵肃清货运站后方峭壁墙角两处微弱篝火哨位，截获封存的抗毒医疗箱与备用防化护板弹药。"
+        },
+        {
+          "trigger_id": "01000314..01000322",
+          "trigger_name": "[EGGS?] Train 15/122/14/123/121",
+          "entity_or_asset": "KAOS2 along rail tracks",
+          "integration_note": "沿废弃铁道编组站钢轨沿线五处坍塌铁路涵洞与月台阴影中冲出潜伏已久的畸形狂兽人。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Intoxicated",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions/Cooperative",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "雷泽诺夫上校",
+        "库可夫上校",
+        "尼古拉·奥西波夫（苏俄喷火工兵分队长）",
+        "埃米利奥·巴尔加斯（被感染变异的拉丁同盟下士）"
+      ],
+      "canon_outcome_summary": "1985年，雷泽诺夫与库可夫率喷火工兵、苏联机动建设车及卡玛兹卡车返回伊比利亚半岛萨拉戈萨，发现昔日拉丁同盟欧洲总部已沦为厄普西隆的基因突变与毒气实验场。二人面对与里约相同的空置生化罐，顶着泄漏剧毒的铁道罐车、地狱热能塔、加特林机炮及病毒狙击手，炸毁城市核心区的克隆缸并迎战陷入狂乱反扑的畸形狂兽人、毒爆虱、梦魇行者与感染者，亲手让沦为人体实验受害者的昔日战友彻底解脱，随后收拢欧洲残余拉丁同盟力量转往斯大林格勒集结。",
+      "csf_keys_used": [
+        "mission:sduo:intro1",
+        "mission:sduo:intro2",
+        "mission:sduo:obj1",
+        "mission:objc",
+        "mission:sduo:tr1",
+        "mission:sduo:tr2",
+        "mission:sduo:tr3",
+        "mission:sduo:obj2",
+        "MISSION:SDUO:AFTERUS",
+        "mission:sduo:end",
+        "mission:sduo:trucklost",
+        "mission:sduo:infest",
+        "MISSION:SDUO:CAREFUL",
+        "MISSION:SDUO:CAREFUL2",
+        "mission:sduo:biotank1",
+        "mission:sduo:biotank2",
+        "MISSION:SDUO:BROOMER",
+        "MISSION:SDUO:LEAKER",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:FLAMER",
+        "Name:SMCV",
+        "Name:KAMAZ",
+        "Name:Brute",
+        "Name:KAOS",
+        "Name:STALKER",
+        "Name:MUMY",
+        "Name:YABIO",
+        "Name:NACLON",
+        "Name:YARAIL",
+        "Name:YAGGUN",
+        "Name:NAMORT",
+        "Name:YBLABZ",
+        "Name:YAVULT",
+        "Name:Grinder",
+        "Name:Virus",
+        "Name:CATCSK",
+        "Name:CAMSC14"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/37_SMELT.md",
+      "chapter_title": "第37章 熔毁",
+      "mission_ids": [
+        "SMELT"
+      ],
+      "chronological_index": 37,
+      "dossier_file": "sources/missions/SMELT.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SMELT.json",
+      "map_sources": [
+        "sources/missions/SMELT.json",
+        "sources/mission_arsenals/soviet/SMELT.json",
+        "sources/maps_raw/soviet/SMELT.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000245",
+          "trigger_name": "[EGG]/Forced Shield",
+          "entity_or_asset": "GASCEA",
+          "integration_note": "东翼苏联工程师渗透接管秘密护盾指挥中心，夺取力场储备电容与应急军费。"
+        },
+        {
+          "trigger_id": "01000247",
+          "trigger_name": "[EGG]/Coffee Break",
+          "entity_or_asset": "CACAPP@(144,14)",
+          "integration_note": "东北角老式矿石贮存罐（CACAPP）连同管廊外形酷似巨型咖啡杯，库可夫沿用mission:melt47经典冷幽默吐槽“现在可不是让你放松喝‘重制牌’咖啡的时候”，率队取走罐内藏匿物资。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Meltdown",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "佐菲亚中尉",
+        "沃尔科夫",
+        "契特卡伊",
+        "雷泽诺夫上校",
+        "库可夫上校",
+        "阿列克谢·别洛夫（苏俄闪流步兵排长）",
+        "伊万·彼得罗夫（苏俄破坏者）"
+      ],
+      "canon_outcome_summary": "1985年伦敦要塞陷落后，苏俄借由中国电子战技术唤醒欧洲卫星网，锁定尤里利用列宁斯克航天区失窃科技在瑞典北部拉普兰省修筑的隐秘航天站。沃尔科夫开启磁能过载掩护经过中国技术升级的契特卡伊成功骇入并夺取空中要塞伊利卡拉（标记为“契特卡拉”）；苏军依托德拉库夫机动监狱生擒渗透者、夺占西侧铁幕装置抵御心灵支配仪轰击，并配合半机械人先驱、斯大林之拳、放射性装甲伽马、核能奔涌及赶来驰援的雷泽诺夫与库可夫彻底摧毁心灵支配仪，最终夺下发射台A与发射台B，查明尤里正借先进穿梭机持续往返地月之间。",
+      "csf_keys_used": [
+        "Brief:SMELT",
+        "Post:SMELT",
+        "LoadBrief:SMELT",
+        "LoadMsg:SMELT",
+        "MISSION:MELT43",
+        "MISSION:MELT01",
+        "MISSION:MELT02",
+        "MISSION:MELT03",
+        "MISSION:MELT04",
+        "MISSION:MELT05",
+        "MISSION:MELT06",
+        "MISSION:MELT07",
+        "MISSION:MELT08",
+        "MISSION:MELT09",
+        "MISSION:MELT10",
+        "MISSION:MELT11",
+        "MISSION:MELT12",
+        "MISSION:MELT16",
+        "MISSION:MELT17",
+        "MISSION:MELT18",
+        "MISSION:MELT19",
+        "MISSION:MELT20",
+        "MISSION:MELT21",
+        "MISSION:MELT22",
+        "MISSION:MELT23",
+        "MISSION:MELT24",
+        "MISSION:MELT27",
+        "MISSION:MELT28",
+        "MISSION:MELT29",
+        "MISSION:MELT30",
+        "MISSION:MELT34",
+        "MISSION:MELT35",
+        "MISSION:MELT36",
+        "MISSION:MELT38",
+        "MISSION:MELT45",
+        "MISSION:MELT46",
+        "MISSION:MELT48",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:GOTTER",
+        "Name:YAPPET",
+        "Name:NAIRON",
+        "Name:RAVA",
+        "Name:NAFBUR",
+        "name:cybo",
+        "Name:MWF",
+        "Name:Overcharge",
+        "Name:IrradiateGamma",
+        "Name:Smokebombs",
+        "Name:YAROCKT",
+        "Name:CHRTNK",
+        "Name:CARRIERE",
+        "Name:YAHADE",
+        "Name:YAVNMM",
+        "Name:OXID",
+        "Name:PLAG",
+        "Name:SCAV",
+        "Name:REPU",
+        "Name:SCRG",
+        "Name:INTRUDER",
+        "Name:DISK",
+        "Name:Magnetron",
+        "Name:Stinger",
+        "Name:Lasher",
+        "mission:melt47",
+        "Name:CACAPP"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/38_SEARTH.md",
+      "chapter_title": "第38章 地出",
+      "mission_ids": [
+        "SEARTH"
+      ],
+      "chronological_index": 38,
+      "dossier_file": "sources/missions/SEARTH.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SEARTH.json",
+      "map_sources": [
+        "sources/missions/SEARTH.json",
+        "sources/mission_arsenals/soviet/SEARTH.json",
+        "sources/maps_raw/soviet/SEARTH.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000212 / 01000319 / 01000321 / 01000351",
+          "trigger_name": "[BORIS]/1.First Mention..4.Diesel Heart - Engaged",
+          "entity_or_asset": "CBRIS (Space Commando / Cyborg Boris)",
+          "integration_note": "月球监听组截获99.98%匹配克里姆林宫声纹档案的通信残响（EARTHRISE44-45），太空特种兵CBRIS在“柴油心脏”静音协议驱动下出击（EARTHRISE46-47, 50）；契特卡伊通过声纹交叉识别认出1972年东乌克兰恩人鲍里斯，悲痛咬断其肩部神经高压电缆并在合围下终结亵渎，佐菲亚回收残骸解析技术来源（EARTHRISE48-49）。"
+        },
+        {
+          "trigger_id": "01000274 / 01000386 / 01000392 / 01000418",
+          "trigger_name": "[OTHER]/Fake News 1..3 / Fake Supreme",
+          "entity_or_asset": "YAPSIS@(27,124),(197,96),(130,38)",
+          "integration_note": "拔除三座厄普西隆心灵感应器并剥离自相矛盾的假情报诱饵流，方才锁定真正的莫斯科指挥坐标。"
+        },
+        {
+          "trigger_id": "01000420",
+          "trigger_name": "[OTHER]/Fake Landing",
+          "entity_or_asset": "CALUNR01@(65,144)",
+          "integration_note": "清扫高地时天启坦克碾倒旧美国登月小艇与旗帜，震出暗舱封存的高能试验穿甲弹。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Earthrise",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "契特卡伊",
+        "沃尔科夫",
+        "鲍里斯（被改造复活的太空特种兵）",
+        "佐菲亚中尉",
+        "阿列克谢·沃龙佐夫大尉（苏俄天启坦克车长）",
+        "德米特里·沃罗宁（苏俄闪流步兵）"
+      ],
+      "canon_outcome_summary": "1985年，苏俄突击部队与契特卡伊乘改装拉普兰穿梭机降落月球（契特卡伊成为人类史上第一只登上月球的军犬）。面对无法起降猎狼犬与基洛夫飞艇、遍布重力异常区与磁力射线的真空战场，苏军占领美国遗留雷达球与厄普西隆空降舱补给，部署月球飞行兵并完成中国遗留的百夫长攻城机甲计划；在发现与里约相似的失控空置生化罐隔离废墟后，苏军截获与数据库匹配的神秘语音样本，契特卡伊协同天启坦克、百夫长攻城机甲与闪流步兵击毁被尤里窃尸改造的半机械鲍里斯（太空特种兵）。最终苏军踏平厄普西隆月球指挥中心熄灭全图磁力射线，锁定尤里本人正藏身莫斯科，契特卡伊与月球驻守部队守在发射台高地遥望地球迎候反攻莫斯科的最终决战。",
+      "csf_keys_used": [
+        "Brief:SEARTH",
+        "Post:SEARTH",
+        "LoadBrief:SEARTH",
+        "LoadMsg:SEARTH",
+        "MISSION:EARTHRISE01",
+        "MISSION:EARTHRISE02",
+        "MISSION:EARTHRISE03",
+        "MISSION:EARTHRISE05",
+        "MISSION:EARTHRISE06",
+        "MISSION:EARTHRISE08",
+        "MISSION:EARTHRISE09",
+        "MISSION:EARTHRISE11",
+        "MISSION:EARTHRISE12",
+        "MISSION:EARTHRISE13",
+        "MISSION:EARTHRISE14",
+        "MISSION:EARTHRISE19",
+        "MISSION:EARTHRISE20",
+        "MISSION:EARTHRISE21",
+        "MISSION:EARTHRISE22",
+        "MISSION:EARTHRISE23",
+        "MISSION:EARTHRISE24",
+        "MISSION:EARTHRISE25",
+        "MISSION:EARTHRISE26",
+        "MISSION:EARTHRISE27",
+        "MISSION:EARTHRISE28",
+        "MISSION:EARTHRISE29",
+        "MISSION:EARTHRISE30",
+        "MISSION:EARTHRISE31",
+        "MISSION:EARTHRISE32",
+        "MISSION:EARTHRISE33",
+        "MISSION:EARTHRISE34",
+        "MISSION:EARTHRISE35",
+        "MISSION:EARTHRISE38",
+        "MISSION:EARTHRISE39",
+        "MISSION:EARTHRISE40",
+        "MISSION:EARTHRISE41",
+        "MISSION:EARTHRISE42",
+        "MISSION:EARTHRISE43",
+        "MISSION:EARTHRISE44",
+        "MISSION:EARTHRISE45",
+        "MISSION:EARTHRISE46",
+        "MISSION:EARTHRISE47",
+        "MISSION:EARTHRISE48",
+        "MISSION:EARTHRISE49",
+        "MISSION:EARTHRISE50",
+        "MISSION:EARTHRISE51",
+        "MISSION:EARTHRISE54",
+        "MISSION:EARTHRISE55",
+        "Name:CHITZ",
+        "Name:volkov",
+        "Name:CBRIS",
+        "Name:LUNR",
+        "Name:SHOCK",
+        "name:spaceengineer",
+        "Name:MAMM",
+        "Name:HTNK",
+        "Name:SCAR",
+        "Name:MWF",
+        "Name:CNTR",
+        "Name:MAGNET",
+        "Name:GRAV",
+        "Name:BASIL",
+        "Name:SEIZER",
+        "Name:YABIOB",
+        "Name:CADOME",
+        "Name:YACOMDS",
+        "Name:CALUNR01",
+        "Name:CALUNR02",
+        "Name:MARA",
+        "Name:Magnetron",
+        "Name:Stinger",
+        "Name:Lasher",
+        "MISSION:EARTHRISE52",
+        "MISSION:EARTHRISE53"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/39_SDAWN.md",
+      "chapter_title": "破晓者",
+      "mission_ids": [
+        "SDAWN"
+      ],
+      "chronological_index": 39,
+      "dossier_file": "sources/missions/SDAWN.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SDAWN.json",
+      "map_sources": [
+        "sources/missions/SDAWN.json",
+        "sources/mission_arsenals/soviet/SDAWN.json",
+        "sources/maps_raw/soviet/SDAWN.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000000 / 01000004",
+          "trigger_name": "1-Crates Cows / 1-Crates Farm2",
+          "entity_or_asset": "CAFARM01@(153,176), COW, 2xOTRK, 3xMAMU",
+          "integration_note": "苏军侦察班突入挂着天蝎组织伪装网的废弃农场，惊散的奶牛逃入松林，谷仓暗窖内截获复合装甲板、应急储备金与两辆老旧自爆卡车及猛犸坦克。"
+        },
+        {
+          "trigger_id": "01000452",
+          "trigger_name": "1-Crates WarFac",
+          "entity_or_asset": "NAFACT@(152,304)",
+          "integration_note": "天启坦克纵队平推并拆毁矿区深处伪装苏联战争工厂，从坍塌库房回收火控校准件与高能弹药。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Dawnbreaker",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "伊万·科瓦廖夫（苏俄“红-17”号犀牛重型坦克/天启坦克车长）",
+        "佐菲亚",
+        "前线指挥官",
+        "被救苏俄喷火工兵",
+        "投诚钻地运输车驾驶员"
+      ],
+      "canon_outcome_summary": "1985年月球主力锁定尤里藏身莫斯科之际，受1984年政变波及最小的苏维埃远东军团横穿西伯利亚进抵乌拉尔山脉，绕过科技混凝土要塞与科技加农炮阵地封锁的正面隘口，救出东侧受困前哨站并抢在心灵信标完成校准前摧毁之，随后拔除被心灵军团诡计夺占的中国前卫基地与战术核弹发射井；苏俄依托机动建设车、半机械人先驱与废墟重启的老式重型坦克、猛犸坦克死守宫殿，成功复原天启坦克图纸并重开天启坦克与半机械人先驱量产，借助投诚钻地运输车碾平狂暴激发器、克隆缸与心灵支配仪，将厄普西隆残军逐回莫斯科。",
+      "csf_keys_used": [
+        "Brief:SDAWN",
+        "Post:SDAWN",
+        "LoadBrief:SDAWN",
+        "LoadMsg:SDAWN",
+        "MISSION:DAWN01",
+        "MISSION:DAWN02",
+        "MISSION:DAWN03",
+        "MISSION:DAWN04",
+        "MISSION:DAWN05",
+        "MISSION:DAWN06",
+        "MISSION:DAWN07",
+        "MISSION:DAWN08",
+        "MISSION:DAWN11",
+        "MISSION:DAWN13",
+        "MISSION:DAWN14",
+        "MISSION:DAWN15",
+        "MISSION:DAWN16",
+        "MISSION:DAWN17",
+        "MISSION:DAWN18",
+        "MISSION:DAWN19",
+        "MISSION:DAWN20",
+        "MISSION:DAWN21",
+        "MISSION:DAWN22",
+        "MISSION:DAWN23",
+        "MISSION:DAWN24",
+        "MISSION:DAWN25",
+        "MISSION:DAWN26",
+        "MISSION:DAWN27",
+        "MISSION:DAWN28",
+        "MISSION:DAWN29",
+        "MISSION:DAWN30",
+        "MISSION:DAWN31",
+        "MISSION:DAWN32",
+        "MISSION:DAWN35",
+        "MISSION:DAWN36",
+        "MISSION:DAWN37",
+        "MISSION:DAWN38",
+        "MISSION:DAWN39",
+        "MISSION:DAWN40",
+        "MISSION:DAWN42",
+        "MISSION:DAWN43",
+        "MISSION:DAWN44",
+        "MISSION:DAWN45",
+        "MISSION:DAWN46",
+        "MISSION:DAWN47",
+        "MISSION:DAWN49",
+        "MISSION:DAWN:OB1",
+        "MISSION:DAWN:OB2",
+        "MISSION:DAWN:OB3",
+        "MISSION:DAWN:OB4",
+        "NAME:MAMM",
+        "NAME:CYBOV",
+        "NAME:NAPSYBB",
+        "NAME:NATECHZ",
+        "NAME:RageInductor",
+        "NAME:DRIL",
+        "NAME:HTNK",
+        "NAME:TTNK2",
+        "NAME:SCAR",
+        "NAME:EMPR",
+        "NAME:CTNK",
+        "NAME:SHADOW",
+        "NAME:MARA",
+        "NAME:Magnetron"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/40_SARMS.md",
+      "chapter_title": "战火兄弟连",
+      "mission_ids": [
+        "SARMS"
+      ],
+      "chronological_index": 40,
+      "dossier_file": "sources/missions/SARMS.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SARMS.json",
+      "map_sources": [
+        "sources/missions/SARMS.json",
+        "sources/mission_arsenals/soviet/SARMS.json",
+        "sources/maps_raw/soviet/SARMS.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000028",
+          "trigger_name": "3-Mammoth Get",
+          "entity_or_asset": "MAMU@(50,126) & CTECHM",
+          "integration_note": "深化斯大林格勒老技师守护十余年前第二次大战末期天启坦克原型机（MAMU）的工业温情细节：老技师单人封舱驾驶这台免疫电磁脉冲与心灵控制的古董原型巨兽撞毁粉碎回收厂。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Brothers_in_Arms",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "雷泽诺夫",
+        "库可夫",
+        "马特奥·席尔瓦（拉丁同盟捷豹战斗坦克排长）",
+        "赵志刚（被心控又获救的中国女娲加农炮连长）",
+        "老技师",
+        "佐菲亚"
+      ],
+      "canon_outcome_summary": "与莫斯科外围战事同步，未登月的雷泽诺夫与库可夫收拢苏俄精锐与欧洲残余拉丁同盟战士携中国科技转战斯大林格勒，先借盗取的卡玛兹卡车潜入内城炸毁三座核子反应炉瘫痪城防电网随后赶赴莫斯科；拉丁同盟军官马特奥·席尔瓦率捷豹战斗坦克、破坏神载具与苏军在库兹涅佐夫无畏舰及海狼炮艇掩护下死守高速公路、伏尔加河登陆区与跨河大桥迎回机动建设车，护送当地老技师重启尘封十余年的天启坦克原型机碾毁粉碎回收厂，拔除三台敌方斯大林之拳与厄普西隆战争工厂并轰塌备用心灵控制增幅器，解救原本陷入心控迷雾的中国女娲加农炮连长赵志刚及全营官兵，三国残部尽释前嫌联合扫平斯大林格勒，向莫斯科进发。",
+      "csf_keys_used": [
+        "Brief:SARMS",
+        "Post:SARMS",
+        "LoadBrief:SARMS",
+        "LoadMsg:SARMS",
+        "MISSION:Stalingrad1",
+        "MISSION:Stalingrad2",
+        "MISSION:Stalingrad3",
+        "MISSION:Stalingrad4",
+        "MISSION:Stalingrad5",
+        "MISSION:Stalingrad6",
+        "MISSION:Stalingrad7",
+        "MISSION:Stalingrad8",
+        "MISSION:Stalingrad9",
+        "MISSION:Stalingrad10",
+        "MISSION:Stalingrad11",
+        "MISSION:Stalingrad12",
+        "MISSION:Stalingrad14",
+        "MISSION:Stalingrad15",
+        "MISSION:Stalingrad16",
+        "MISSION:Stalingrad17",
+        "MISSION:Stalingrad22",
+        "MISSION:Stalingrad26",
+        "MISSION:Stalingrad27",
+        "MISSION:Stalingrad28",
+        "MISSION:Stalingrad30",
+        "MISSION:Stalingrad33",
+        "MISSION:Stalingrad34",
+        "MISSION:Stalingrad35",
+        "MISSION:Stalingrad36",
+        "MISSION:Stalingrad40",
+        "MISSION:Stalingrad42",
+        "MISSION:Stalingrad43",
+        "MISSION:Stalingrad45",
+        "MISSION:Stalingrad46",
+        "MISSION:Stalingrad47",
+        "MISSION:STALINGRAD50",
+        "MISSION:Stalingrad52",
+        "MISSION:Stalingrad53",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "NAME:NAPSYA",
+        "NAME:MWF",
+        "NAME:CATA",
+        "NAME:JTNK",
+        "NAME:BOREK",
+        "NAME:EMPR",
+        "NAME:CTNK",
+        "NAME:COPA",
+        "NAME:Grinder",
+        "NAME:KAMAZ",
+        "Name:MAMU"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/41_SFATAL.md",
+      "chapter_title": "致命冲击",
+      "mission_ids": [
+        "SFATAL"
+      ],
+      "chronological_index": 41,
+      "dossier_file": "sources/missions/SFATAL.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SFATAL.json",
+      "map_sources": [
+        "sources/missions/SFATAL.json",
+        "sources/mission_arsenals/soviet/SFATAL.json",
+        "sources/maps_raw/soviet/SFATAL.json",
+        "sources/easter_eggs/allied_soviet_eggs.json",
+        "sources/easter_eggs/foehn_capsule_reznov_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01001871",
+          "trigger_name": "[Egg]Torches",
+          "entity_or_asset": "7x CAREDL behind snowy pine woods",
+          "integration_note": "雷泽诺夫渗透雪松林盲区时以七记消音点射逐一熄灭隐藏在树干背面的七盏红色信号灯，顺势掘出松根下的战备暗窖弹药补给。"
+        },
+        {
+          "trigger_id": "01000975..01001379",
+          "trigger_name": "[EsA-1..7 / EsA-X1..X4 / EsA-O1] Slav Supermen's Adventure",
+          "entity_or_asset": "XREZNOV (ReznovSniperX/MININUKE + BPLN), XKRUKOV (KrukovRadBeamX/KrukovSwordX), SVOLKOV, EASTDRIL, CAEASTERE, CAMSC13, CASTAT02",
+          "integration_note": "深度解构“斯拉夫超人”与“437号区域”双层意象（mission:sfatal82-87）：将其写为战前KGB/红军绝密黑档极限方案与莫斯科辐射心灵雾中的战地集体幻听/神话投射——受创伤、辐射与心灵杂波折磨的士兵将绝境求生愿望投射到“微当量核弹狙击+米格照明弹轰炸”的雷泽诺夫与“三段折射辐射棱镜+高空空爆破片”的库可夫之上，并与现实中两位上校带伤退下又缠满绷带归队（sfatal15/23/78/79）及沃尔科夫最终在电磁脉冲与强化磁暴线圈伏击下瘫痪被拖入克里姆林宫的残酷正史形成悲怆对照。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Fatal_Impact",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "佐菲亚",
+        "沃尔科夫",
+        "契特卡伊",
+        "雷泽诺夫",
+        "库可夫",
+        "尤里",
+        "伊万·科瓦廖夫"
+      ],
+      "canon_outcome_summary": "月球情报警示尤里曾窃取鲍里斯遗体实验半机械控制技术且正盘踞莫斯科，苏俄利用瑞典宇航技术与重启的中国军事卫星搭载仓促改装的轨道核弹，兵分三路突袭莫斯科郊外：西路雷泽诺夫带伤摧毁心灵信标并会合乌拉尔南下的天启坦克；东路库可夫在高地护卫机动建设车与斯大林之拳展开，联合苏俄、拉丁同盟与中国科技（原子核心壁垒杀手导弹、女娲加农炮、灾厄坦克）炸毁科技核电站截断敌军电力；中路沃尔科夫与契特卡伊顶着压制飞碟搭货运电梯上高台，解救携带轰鸣防空导弹的动员兵并通过超能转换器过载充能烧毁内层铁幕，成功摧毁全部七座天剑防御系统。轨道核打击随之摧毁莫斯科河畔心灵控制增幅器，却因制导失准误伤苏俄前锋，沃尔科夫遭核爆EMP与伏击的增强型磁暴线圈同时击穿瘫痪，在通讯画面中当着苏军面被尤里的心灵精英以念力拖入克里姆林宫。",
+      "csf_keys_used": [
+        "Brief:SFATAL",
+        "Post:SFATAL",
+        "LoadBrief:SFATAL",
+        "LoadMsg:SFATAL",
+        "mission:sfatal01",
+        "mission:sfatal02",
+        "mission:sfatal03",
+        "mission:sfatal04",
+        "mission:sfatal05",
+        "mission:sfatal06",
+        "mission:sfatal07",
+        "mission:sfatal08",
+        "mission:sfatal09",
+        "mission:sfatal10",
+        "mission:sfatal11",
+        "mission:sfatal15",
+        "mission:sfatal16",
+        "mission:sfatal17",
+        "mission:sfatal18",
+        "mission:sfatal19",
+        "mission:sfatal20",
+        "mission:sfatal21",
+        "mission:sfatal22",
+        "mission:sfatal23",
+        "mission:sfatal25",
+        "mission:sfatal26",
+        "mission:sfatal27",
+        "mission:sfatal28",
+        "mission:sfatal32",
+        "mission:sfatal35",
+        "mission:sfatal42",
+        "mission:sfatal43",
+        "mission:sfatal44",
+        "mission:sfatal45",
+        "mission:sfatal46",
+        "mission:sfatal49",
+        "mission:sfatal50",
+        "mission:sfatal50b",
+        "mission:sfatal51",
+        "mission:sfatal53",
+        "mission:sfatal54",
+        "mission:sfatal56",
+        "mission:sfatal57",
+        "mission:sfatal58",
+        "mission:sfatal59",
+        "mission:sfatal62",
+        "mission:sfatal63",
+        "mission:sfatal64",
+        "mission:sfatal65",
+        "mission:sfatal67",
+        "mission:sfatal70",
+        "mission:sfatal71",
+        "mission:sfatal76",
+        "mission:sfatal77",
+        "mission:sfatal78",
+        "mission:sfatal79",
+        "mission:sfatal80",
+        "mission:sfatal82",
+        "mission:sfatal83",
+        "mission:sfatal84",
+        "mission:sfatal85",
+        "mission:sfatal86",
+        "mission:sfatal87",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "Name:YASPAT",
+        "Name:YABOLT",
+        "Name:RUINER",
+        "Name:GRUMBLE",
+        "Name:MWF",
+        "Name:NATEK",
+        "Name:BPLN",
+        "Name:CAREDL"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/42_SHAND.md",
+      "chapter_title": "死神之手",
+      "mission_ids": [
+        "SHAND"
+      ],
+      "chronological_index": 42,
+      "dossier_file": "sources/missions/SHAND.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SHAND.json",
+      "map_sources": [
+        "sources/missions/SHAND.json",
+        "sources/mission_arsenals/soviet/SHAND.json",
+        "sources/maps_raw/soviet/SHAND.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000554 / 01002568..01002574",
+          "trigger_name": "[PERUN]Perun Warning & Change to Player",
+          "entity_or_asset": "PERUN & 2x CAKANE03",
+          "integration_note": "占领两座与苏维埃宫相连的高级雷达站并反骇夺回被尤里完成的佩龙旗舰（shand83-86），同时点明苏维埃宫紧急撤离隧道伏笔（shand17）。"
+        },
+        {
+          "trigger_id": "01002566",
+          "trigger_name": "[OTHER]Boris Statue Repaired Reward",
+          "entity_or_asset": "CABORS (Boris Statue)",
+          "integration_note": "红场激战间隙苏联工程师冒着弹雨焊正修复受损的鲍里斯雕像，打开基座花岗岩暗格取出应急金库、医疗与精锐配装图纸振奋三军。"
+        },
+        {
+          "trigger_id": "01003060 / 01003070..01003082",
+          "trigger_name": "[OTHER]Amiss Mystery / [Easter]All Factor Completed",
+          "entity_or_asset": "SAMA, DRIL2, CAMORR06@(49,95), DHANDL/DHANDR",
+          "integration_note": "在里克酒馆废墟下方排水总渠声呐监测中捕捉到未登记的漆黑钻地机（DRIL）与身披隐形斗篷的神秘人影（SAMA），导致埃列什基伽勒之手出现一秒反常地下断电抽搐（shand68），暗合天蝎组织与马尔翁阴影第三方窥伺莫斯科终局的黑档传闻。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Death%27s_Hand",
+        "https://moapyr.fandom.com/wiki/Soviet_Union/Missions",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "苏联将军",
+        "沃尔科夫（清醒却被尤里以心灵动能强行操纵）",
+        "契特卡伊",
+        "尤里",
+        "雷泽诺夫",
+        "库可夫",
+        "佐菲亚",
+        "伊万·科瓦廖夫",
+        "德米特里·索科洛夫（“绿炉三号”）",
+        "马特奥·席尔瓦",
+        "赵志刚"
+      ],
+      "canon_outcome_summary": "轨道轰炸撕开莫斯科缺口后，尤里依托互锁的隐形铁幕装置、埃列什基伽勒之手与佩龙旗舰死守克里姆林宫，并以纯粹心灵动能将半机械体沃尔科夫改造成活体铁幕能量源强行操纵其对抗旧友。苏俄联动乌拉尔方面军、斯大林格勒苏中拉丁联军及月球空降增援反攻莫斯科，夺占高级雷达站反骇佩龙旗舰、拔除心灵信标解放黑色警卫队，并派乘猛虎装甲运输车的破坏者潜入超能转换器击落两只埃列什基伽勒之手。在破解隐形铁幕迷魂阵后，以最后半机械零件重组的契特卡伊空降红场，顶着磁能连锁炮弹雨用铁齿铜牙咬碎沃尔科夫胸口的铁幕核心，令清醒受辱的主人在安息中倒下；克里姆林宫随后在万炮齐轰下倒塌，企图乘钻地运输车由运河逃往撤离艇的尤里被沿河堵截的苏俄、拉丁与中国战士当场轰杀，莫斯科光复，南极点巨塔却悄然完成了最终充能。",
+      "csf_keys_used": [
+        "Brief:SHAND",
+        "Post:SHAND",
+        "LoadBrief:SHAND",
+        "LoadMsg:SHAND",
+        "mission:shand01",
+        "mission:shand02",
+        "mission:shand03",
+        "mission:shand04",
+        "mission:shand05",
+        "mission:shand06",
+        "mission:shand07",
+        "mission:shand08",
+        "mission:shand09",
+        "mission:shand10",
+        "mission:shand11",
+        "mission:shand13",
+        "mission:shand14",
+        "mission:shand17",
+        "mission:shand18",
+        "mission:shand19",
+        "mission:shand21",
+        "mission:shand22",
+        "mission:shand23",
+        "mission:shand24",
+        "mission:shand25",
+        "mission:shand26",
+        "mission:shand27",
+        "mission:shand28",
+        "mission:shand29",
+        "mission:shand30",
+        "mission:shand31",
+        "mission:shand32",
+        "mission:shand33",
+        "mission:shand34",
+        "mission:shand38",
+        "mission:shand41",
+        "mission:shand42",
+        "mission:shand43",
+        "mission:shand43b",
+        "mission:shand46",
+        "mission:shand47",
+        "mission:shand49",
+        "mission:shand50",
+        "mission:shand51",
+        "mission:shand52",
+        "mission:shand54",
+        "mission:shand55",
+        "mission:shand58",
+        "mission:shand62",
+        "mission:shand63",
+        "mission:shand67",
+        "mission:shand68",
+        "mission:shand70",
+        "mission:shand83",
+        "mission:shand85",
+        "mission:shand86",
+        "mission:shand87",
+        "mission:shand89",
+        "mission:shand90",
+        "mission:shand93",
+        "mission:shand94",
+        "mission:shand95",
+        "mission:shand101",
+        "mission:shand102",
+        "Name:volkov",
+        "Name:CHITZ",
+        "Name:YURIHIMSELF",
+        "NAME:PERUN",
+        "NAME:YABOLT",
+        "NAME:CARUS03X",
+        "NAME:CARUS01X",
+        "NAME:CAHERT",
+        "NAME:NAIRON",
+        "NAME:CNTR",
+        "NAME:SBTR"
+      ]
+    },
+    {
+      "chapter_file": "chapters/02_soviet/43_SOVEND.md",
+      "chapter_title": "苏联结局",
+      "mission_ids": [
+        "SOVEND"
+      ],
+      "chronological_index": 43,
+      "dossier_file": "sources/missions/SOVEND.json",
+      "arsenal_file": "sources/mission_arsenals/soviet/SOVEND.json",
+      "map_sources": [
+        "sources/missions/SOVEND.json",
+        "sources/mission_arsenals/soviet/SOVEND.json",
+        "sources/maps_raw/soviet/SOVEND.json",
+        "sources/easter_eggs/allied_soviet_eggs.json"
+      ],
+      "easter_eggs_referenced": [
+        {
+          "trigger_id": "01000027 / 01000030..01000035",
+          "trigger_name": "[BRIEF]08.Switch To Boris Statue..11.Krukov Talk 2",
+          "entity_or_asset": "CABORS, CHITZ, REZNOV, KRUKOV, ROLLER, DOLY, FBOAT",
+          "integration_note": "莫斯科红场鲍里斯雕像前胜利集会上融入蒸汽压路机（ROLLER）、军用摄影车（DOLY）与莫斯科河渔船（FBOAT）等场景道具，并在雷泽诺夫与库可夫对峙（sovend05-07）及月球警告（sovend04）后收束至雪夜墓园契特卡伊守坟结局。"
+        }
+      ],
+      "official_urls": [
+        "https://moapyr.fandom.com/wiki/Soviet_Epilogue",
+        "https://moapyr.fandom.com/wiki/Death%27s_Hand",
+        "https://moapyr.fandom.com/wiki/Volkov",
+        "https://mentalomega.com/campaign",
+        "https://mentalomega.com/story"
+      ],
+      "key_characters": [
+        "新任苏维埃联盟总理（苏联将军）",
+        "雷泽诺夫",
+        "库可夫",
+        "契特卡伊",
+        "沃尔科夫（已牺牲安息）",
+        "伊万·科瓦廖夫",
+        "德米特里·索科洛夫",
+        "马特奥·席尔瓦",
+        "赵志刚"
+      ],
+      "canon_outcome_summary": "尤里伏诛48小时后，莫斯科红场鲍里斯雕像前举行盛大阅兵，击溃厄普西隆首脑的苏联将军众望所归地接替罗曼诺夫成为新任苏维埃联盟总理。正当雷泽诺夫与库可夫在欢呼人海旁对峙争论、新总理抬手致敬的瞬间，来自南极的心灵终结仪全球脉冲悄无声息降临莫斯科，将红场数十万军民连同雷泽诺夫、库可夫以及科瓦廖夫、索科洛夫、席尔瓦、赵志刚全部抹成齐声颂扬“伟大的尤里”的心控奴仆。新总理在意识彻底沦陷前接通月球驻军急电，拼尽最后自由意志发出“千万不要回到莫斯科”的绝命警告后终于沦陷；而在莫斯科远郊大雪纷飞的静谧墓园中，唯一免疫心灵波的契特卡伊仍挺立在沃尔科夫的新坟前，面对步步逼近的心控苏军与厄普西隆残部，亮起永不屈服的猩红电子眼。",
+      "csf_keys_used": [
+        "mission:sovend01",
+        "mission:sovend02",
+        "mission:sovend03",
+        "mission:sovend04",
+        "mission:sovend05",
+        "mission:sovend06",
+        "mission:sovend07",
+        "mission:sovend08",
+        "mission:sovend09",
+        "mission:sovend10",
+        "MISSION:SOVEND11",
+        "MISSION:SOVEND12",
+        "MISSION:SOVEND13",
+        "Name:CHITZ",
+        "Name:volkov",
+        "Name:REZNOV",
+        "Name:KRUKOV",
+        "NAME:CABORS",
+        "NAME:CAMAUS",
+        "NAME:CATSAR",
+        "NAME:CARUS01X",
+        "NAME:CARUS03X",
+        "NAME:CNTR",
+        "NAME:MAMM",
+        "NAME:CATA",
+        "NAME:EMPR"
+      ]
+    }
+  ]
+}

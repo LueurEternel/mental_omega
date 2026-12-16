@@ -1,0 +1,6951 @@
+{
+  "missionId": "ETACI",
+  "faction": "epsilon",
+  "category": "specops",
+  "act": 1,
+  "order": 25,
+  "mapFile": "ETACI.MAP",
+  "sourceArchive": "expandmo97.mix",
+  "metadata": {
+    "battleKey": "C13",
+    "sideName": "Epsilon",
+    "description": "厄普西隆特殊行动：沉默是金",
+    "longDescription": "尤里·厄普西隆特殊行动——临时行动：沉默是金@地点：俄罗斯，阿尔泰边疆区——玩家：心灵军团@@一名中国特工已经发现了苏俄政权不再拥有MIDAS弹头的秘密。尤里担心@这可能会促使中国再度对俄罗斯国土展开攻势，因此下令在这位特工设法@回到中国之前将其暗杀。@@   任务目标一：找到中国特工并杀死他",
+    "summaryKey": "MAP:DESCTACI",
+    "uiNameKey": "MAP:TITTACI",
+    "briefingKey": "Brief:ETACI",
+    "loadMessageKey": "LoadMsg:ETACI",
+    "loadBriefingKey": "LoadBrief:ETACI"
+  },
+  "basic": {
+    "Name": "Epsilon Special Op: Taciturn",
+    "Theme": "Aenigmata",
+    "Player": "PsiCorps House",
+    "Percent": "0",
+    "GameMode": "standard",
+    "HomeCell": "98",
+    "InitTime": "10000",
+    "Official": "yes",
+    "EndOfGame": "yes",
+    "FreeRadar": "yes",
+    "MaxPlayer": "8",
+    "MinPlayer": "2",
+    "SkipScore": "no",
+    "TrainCrate": "no",
+    "TruckCrate": "no",
+    "AltHomeCell": "99",
+    "OneTimeOnly": "no",
+    "CarryOverCap": "0",
+    "NewINIFormat": "4",
+    "NextScenario": "",
+    "SkipMapSelect": "no",
+    "CarryOverMoney": "0.000000",
+    "AltNextScenario": "",
+    "MultiplayerOnly": "0",
+    "IceGrowthEnabled": "yes",
+    "VeinGrowthEnabled": "yes",
+    "TiberiumGrowthEnabled": "yes",
+    "IgnoreGlobalAITriggers": "no",
+    "TiberiumDeathToVisceroid": "no"
+  },
+  "stats": {
+    "triggerCount": 75,
+    "eventTriggerCount": 75,
+    "eventCount": 77,
+    "tagCount": 75,
+    "actionTriggerCount": 75,
+    "action11Count": 33,
+    "action103Count": 0,
+    "action53Count": 34,
+    "uniqueCsfKeyCount": 31
+  },
+  "csfKeys": [
+    "mission:deasy",
+    "mission:dmedium",
+    "mission:dhard",
+    "mission:esilence01",
+    "mission:esilence02",
+    "mission:esilence03",
+    "mission:esilence04",
+    "mission:esilence05",
+    "mission:esilence06",
+    "mission:esilence07",
+    "mission:esilence08",
+    "mission:esilence09",
+    "mission:esilence10",
+    "mission:esilence11",
+    "mission:esilence12",
+    "mission:esilence13",
+    "mission:esilence14",
+    "mission:esilence:fail",
+    "mission:esilence15",
+    "mission:esilence16",
+    "mission:esilence17",
+    "mission:esilence18",
+    "mission:esilence19",
+    "mission:esilence20",
+    "mission:esilence22",
+    "mission:objc",
+    "mission:esilence23",
+    "mission:esilence24",
+    "mission:esilence25",
+    "MISSION:ESILENCE26",
+    "mission:esilence21"
+  ],
+  "textActions": [
+    {
+      "triggerId": "01000002",
+      "triggerName": "[D] Easy",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:deasy",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:deasy",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000004",
+      "triggerName": "[D] Normal",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:dmedium",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:dmedium",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000006",
+      "triggerName": "[D] Mental",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:dhard",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:dhard",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000010",
+      "triggerName": "[Brief] 02.Text & Spawn Spy",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence01",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence01",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000015",
+      "triggerName": "[Brief] 03.Text",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence02",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence02",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000017",
+      "triggerName": "[Brief] 04.Text & Spawn Yuri",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence03",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence03",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000022",
+      "triggerName": "[Brief] 05.Text",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence04",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence04",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000024",
+      "triggerName": "[Brief] 06.Text",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence05",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence05",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000026",
+      "triggerName": "[Brief] 07.Kill Adept",
+      "house": "PsiCorps",
+      "disabled": true,
+      "actionIndex": 1,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence06",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence06",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000034",
+      "triggerName": "[Brief] 09.Reinforcement & Text",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 3,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence07",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence07",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000039",
+      "triggerName": "[Brief] 10.Text",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence08",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence08",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000046",
+      "triggerName": "[Obj1] Obj1 Initial",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 1,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence09",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence09",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000048",
+      "triggerName": "[Obj1] Obj1 Repeat",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence09",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence09",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000052",
+      "triggerName": "[Warning] 1.Warning base",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence10",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000058",
+      "triggerName": "[Warning] 2.Warning 21-22",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence11",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence11",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000066",
+      "triggerName": "[Warning] 3.Tesla Coils",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 6,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence12",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence12",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000068",
+      "triggerName": "[Warning] 4.Tesla Reactors",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 5,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence13",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence13",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000070",
+      "triggerName": "[Tesla] Reactor All destroyed",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 1,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence14",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence14",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000074",
+      "triggerName": "[Fail] No Adept",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence:fail",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence:fail",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000080",
+      "triggerName": "[Spy] Find Spy in 34 2",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence15",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence15",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000082",
+      "triggerName": "[Spy] Find Spy in 34 3",
+      "house": "USSR",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence16",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000084",
+      "triggerName": "[Spy] Find Spy in 34 4",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence17",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence17",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000086",
+      "triggerName": "[Warning] 5.Tesla Coils",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence12",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence12",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000088",
+      "triggerName": "[Another Team] 1.Spawn",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence18",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence18",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000092",
+      "triggerName": "[Another Team] 2.Text",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence19",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence19",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000094",
+      "triggerName": "[Fail] No Ivan",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence20",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence20",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000100",
+      "triggerName": "[Fail] Spy Escape",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence22",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence22",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000102",
+      "triggerName": "[Win] Spy Killed",
+      "house": "UnitedStates",
+      "disabled": false,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:objc",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:objc",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000104",
+      "triggerName": "[Win] Text 1",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence23",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence23",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000138",
+      "triggerName": "[Win] Text 2",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence24",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence24",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000172",
+      "triggerName": "[Another Team] 3.Chase Warning",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence25",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence25",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000172",
+      "triggerName": "[Another Team] 3.Chase Warning",
+      "house": "UnitedStates",
+      "disabled": true,
+      "actionIndex": 2,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "MISSION:ESILENCE26",
+      "rawParams": [
+        "11",
+        "4",
+        "MISSION:ESILENCE26",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    },
+    {
+      "triggerId": "01000176",
+      "triggerName": "[Nuclear] Reactor destroyed 02",
+      "house": "Chinese",
+      "disabled": true,
+      "actionIndex": 0,
+      "actionType": 11,
+      "mode": 4,
+      "csfKey": "mission:esilence21",
+      "rawParams": [
+        "11",
+        "4",
+        "mission:esilence21",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A"
+      ]
+    }
+  ],
+  "action53Links": [
+    {
+      "sourceTriggerId": "01000010",
+      "sourceTriggerName": "[Brief] 02.Text & Spawn Spy",
+      "actionIndex": 1,
+      "targetTriggerId": "01000015",
+      "targetTriggerName": "[Brief] 03.Text"
+    },
+    {
+      "sourceTriggerId": "01000022",
+      "sourceTriggerName": "[Brief] 05.Text",
+      "actionIndex": 1,
+      "targetTriggerId": "01000024",
+      "targetTriggerName": "[Brief] 06.Text"
+    },
+    {
+      "sourceTriggerId": "01000024",
+      "sourceTriggerName": "[Brief] 06.Text",
+      "actionIndex": 1,
+      "targetTriggerId": "01000026",
+      "targetTriggerName": "[Brief] 07.Kill Adept"
+    },
+    {
+      "sourceTriggerId": "01000026",
+      "sourceTriggerName": "[Brief] 07.Kill Adept",
+      "actionIndex": 3,
+      "targetTriggerId": "01000034",
+      "targetTriggerName": "[Brief] 09.Reinforcement & Text"
+    },
+    {
+      "sourceTriggerId": "01000034",
+      "sourceTriggerName": "[Brief] 09.Reinforcement & Text",
+      "actionIndex": 4,
+      "targetTriggerId": "01000039",
+      "targetTriggerName": "[Brief] 10.Text"
+    },
+    {
+      "sourceTriggerId": "01000039",
+      "sourceTriggerName": "[Brief] 10.Text",
+      "actionIndex": 1,
+      "targetTriggerId": "01000041",
+      "targetTriggerName": "[Brief] 11.BattleControl"
+    },
+    {
+      "sourceTriggerId": "01000041",
+      "sourceTriggerName": "[Brief] 11.BattleControl",
+      "actionIndex": 2,
+      "targetTriggerId": "01000046",
+      "targetTriggerName": "[Obj1] Obj1 Initial"
+    },
+    {
+      "sourceTriggerId": "01000041",
+      "sourceTriggerName": "[Brief] 11.BattleControl",
+      "actionIndex": 3,
+      "targetTriggerId": "01000074",
+      "targetTriggerName": "[Fail] No Adept"
+    },
+    {
+      "sourceTriggerId": "01000046",
+      "sourceTriggerName": "[Obj1] Obj1 Initial",
+      "actionIndex": 2,
+      "targetTriggerId": "01000048",
+      "targetTriggerName": "[Obj1] Obj1 Repeat"
+    },
+    {
+      "sourceTriggerId": "01000046",
+      "sourceTriggerName": "[Obj1] Obj1 Initial",
+      "actionIndex": 4,
+      "targetTriggerId": "01000074",
+      "targetTriggerName": "[Fail] No Adept"
+    },
+    {
+      "sourceTriggerId": "01000066",
+      "sourceTriggerName": "[Warning] 3.Tesla Coils",
+      "actionIndex": 7,
+      "targetTriggerId": "01000068",
+      "targetTriggerName": "[Warning] 4.Tesla Reactors"
+    },
+    {
+      "sourceTriggerId": "01000068",
+      "sourceTriggerName": "[Warning] 4.Tesla Reactors",
+      "actionIndex": 6,
+      "targetTriggerId": "01000158",
+      "targetTriggerName": "[Other] Mark 85"
+    },
+    {
+      "sourceTriggerId": "01000068",
+      "sourceTriggerName": "[Warning] 4.Tesla Reactors",
+      "actionIndex": 9,
+      "targetTriggerId": "01000203",
+      "targetTriggerName": "[Other] Mark 29"
+    },
+    {
+      "sourceTriggerId": "01000074",
+      "sourceTriggerName": "[Fail] No Adept",
+      "actionIndex": 1,
+      "targetTriggerId": "01000076",
+      "targetTriggerName": "[Fail] Delay"
+    },
+    {
+      "sourceTriggerId": "01000078",
+      "sourceTriggerName": "[Spy] Find Spy in 34 1",
+      "actionIndex": 7,
+      "targetTriggerId": "01000080",
+      "targetTriggerName": "[Spy] Find Spy in 34 2"
+    },
+    {
+      "sourceTriggerId": "01000080",
+      "sourceTriggerName": "[Spy] Find Spy in 34 2",
+      "actionIndex": 1,
+      "targetTriggerId": "01000082",
+      "targetTriggerName": "[Spy] Find Spy in 34 3"
+    },
+    {
+      "sourceTriggerId": "01000082",
+      "sourceTriggerName": "[Spy] Find Spy in 34 3",
+      "actionIndex": 1,
+      "targetTriggerId": "01000084",
+      "targetTriggerName": "[Spy] Find Spy in 34 4"
+    },
+    {
+      "sourceTriggerId": "01000082",
+      "sourceTriggerName": "[Spy] Find Spy in 34 3",
+      "actionIndex": 6,
+      "targetTriggerId": "01000132",
+      "targetTriggerName": "[Other] Mark 84"
+    },
+    {
+      "sourceTriggerId": "01000084",
+      "sourceTriggerName": "[Spy] Find Spy in 34 4",
+      "actionIndex": 1,
+      "targetTriggerId": "01000168",
+      "targetTriggerName": "[Spy] Find Spy in 34 5 - Arrow Loop"
+    },
+    {
+      "sourceTriggerId": "01000086",
+      "sourceTriggerName": "[Warning] 5.Tesla Coils",
+      "actionIndex": 4,
+      "targetTriggerId": "01000088",
+      "targetTriggerName": "[Another Team] 1.Spawn"
+    },
+    {
+      "sourceTriggerId": "01000088",
+      "sourceTriggerName": "[Another Team] 1.Spawn",
+      "actionIndex": 3,
+      "targetTriggerId": "01000092",
+      "targetTriggerName": "[Another Team] 2.Text"
+    },
+    {
+      "sourceTriggerId": "01000092",
+      "sourceTriggerName": "[Another Team] 2.Text",
+      "actionIndex": 1,
+      "targetTriggerId": "01000094",
+      "targetTriggerName": "[Fail] No Ivan"
+    },
+    {
+      "sourceTriggerId": "01000092",
+      "sourceTriggerName": "[Another Team] 2.Text",
+      "actionIndex": 2,
+      "targetTriggerId": "01000172",
+      "targetTriggerName": "[Another Team] 3.Chase Warning"
+    },
+    {
+      "sourceTriggerId": "01000094",
+      "sourceTriggerName": "[Fail] No Ivan",
+      "actionIndex": 1,
+      "targetTriggerId": "01000076",
+      "targetTriggerName": "[Fail] Delay"
+    },
+    {
+      "sourceTriggerId": "01000096",
+      "sourceTriggerName": "[Nuclear] Reactor destroyed",
+      "actionIndex": 4,
+      "targetTriggerId": "01000176",
+      "targetTriggerName": "[Nuclear] Reactor destroyed 02"
+    },
+    {
+      "sourceTriggerId": "01000096",
+      "sourceTriggerName": "[Nuclear] Reactor destroyed",
+      "actionIndex": 5,
+      "targetTriggerId": "01000181",
+      "targetTriggerName": "[Easy] Slow Down 50%"
+    },
+    {
+      "sourceTriggerId": "01000096",
+      "sourceTriggerName": "[Nuclear] Reactor destroyed",
+      "actionIndex": 6,
+      "targetTriggerId": "01000183",
+      "targetTriggerName": "[Normal] Slow Down 70%"
+    },
+    {
+      "sourceTriggerId": "01000096",
+      "sourceTriggerName": "[Nuclear] Reactor destroyed",
+      "actionIndex": 7,
+      "targetTriggerId": "01000189",
+      "targetTriggerName": "[Nuclear] Stop !!!"
+    },
+    {
+      "sourceTriggerId": "01000100",
+      "sourceTriggerName": "[Fail] Spy Escape",
+      "actionIndex": 1,
+      "targetTriggerId": "01000076",
+      "targetTriggerName": "[Fail] Delay"
+    },
+    {
+      "sourceTriggerId": "01000102",
+      "sourceTriggerName": "[Win] Spy Killed",
+      "actionIndex": 2,
+      "targetTriggerId": "01000104",
+      "targetTriggerName": "[Win] Text 1"
+    },
+    {
+      "sourceTriggerId": "01000104",
+      "sourceTriggerName": "[Win] Text 1",
+      "actionIndex": 1,
+      "targetTriggerId": "01000138",
+      "targetTriggerName": "[Win] Text 2"
+    },
+    {
+      "sourceTriggerId": "01000138",
+      "sourceTriggerName": "[Win] Text 2",
+      "actionIndex": 1,
+      "targetTriggerId": "01000140",
+      "targetTriggerName": "[Win] Real Win"
+    },
+    {
+      "sourceTriggerId": "01000176",
+      "sourceTriggerName": "[Nuclear] Reactor destroyed 02",
+      "actionIndex": 11,
+      "targetTriggerId": "01000030",
+      "targetTriggerName": "[Other] Mark 83"
+    },
+    {
+      "sourceTriggerId": "01000189",
+      "sourceTriggerName": "[Nuclear] Stop !!!",
+      "actionIndex": 1,
+      "targetTriggerId": "01000191",
+      "targetTriggerName": "[Nuclear] Run!"
+    }
+  ],
+  "triggers": {
+    "01000000": {
+      "id": "01000000",
+      "house": "PsiCorps",
+      "linkedTriggerId": null,
+      "name": "[Debug] Show map",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000002": {
+      "id": "01000002",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[D] Easy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000004": {
+      "id": "01000004",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[D] Normal",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000006": {
+      "id": "01000006",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[D] Mental",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000008": {
+      "id": "01000008",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 01.Start",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000010": {
+      "id": "01000010",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 02.Text & Spawn Spy",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000015": {
+      "id": "01000015",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 03.Text",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000017": {
+      "id": "01000017",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 04.Text & Spawn Yuri",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000022": {
+      "id": "01000022",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 05.Text",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000024": {
+      "id": "01000024",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 06.Text",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000026": {
+      "id": "01000026",
+      "house": "PsiCorps",
+      "linkedTriggerId": null,
+      "name": "[Brief] 07.Kill Adept",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000030": {
+      "id": "01000030",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Other] Mark 83",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000034": {
+      "id": "01000034",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 09.Reinforcement & Text",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000039": {
+      "id": "01000039",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 10.Text",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000041": {
+      "id": "01000041",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Brief] 11.BattleControl",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000046": {
+      "id": "01000046",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Obj1] Obj1 Initial",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000048": {
+      "id": "01000048",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Obj1] Obj1 Repeat",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000050": {
+      "id": "01000050",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy at 11",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000052": {
+      "id": "01000052",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Warning] 1.Warning base",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000054": {
+      "id": "01000054",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy at 18",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000058": {
+      "id": "01000058",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Warning] 2.Warning 21-22",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000060": {
+      "id": "01000060",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Setting] Change to Russia",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000062": {
+      "id": "01000062",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Setting] Destroy Something in Normal",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000064": {
+      "id": "01000064",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Setting] Destroy Something in Easy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000066": {
+      "id": "01000066",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Warning] 3.Tesla Coils",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000068": {
+      "id": "01000068",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Warning] 4.Tesla Reactors",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000070": {
+      "id": "01000070",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Tesla] Reactor All destroyed",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000072": {
+      "id": "01000072",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Tesla] Shutdown Coils",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000074": {
+      "id": "01000074",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Fail] No Adept",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000076": {
+      "id": "01000076",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Fail] Delay",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000078": {
+      "id": "01000078",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000080": {
+      "id": "01000080",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 2",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000082": {
+      "id": "01000082",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 3",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000084": {
+      "id": "01000084",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 4",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000086": {
+      "id": "01000086",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Warning] 5.Tesla Coils",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000088": {
+      "id": "01000088",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Another Team] 1.Spawn",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000092": {
+      "id": "01000092",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Another Team] 2.Text",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000094": {
+      "id": "01000094",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Fail] No Ivan",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000096": {
+      "id": "01000096",
+      "house": "Chinese",
+      "linkedTriggerId": null,
+      "name": "[Nuclear] Reactor destroyed",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000100": {
+      "id": "01000100",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Fail] Spy Escape",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000102": {
+      "id": "01000102",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Win] Spy Killed",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000104": {
+      "id": "01000104",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Win] Text 1",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000108": {
+      "id": "01000108",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Setting] Garrison",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000132": {
+      "id": "01000132",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Other] Mark 84",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000134": {
+      "id": "01000134",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Spy Arrive 18",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000136": {
+      "id": "01000136",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Spy Arrive 34",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000138": {
+      "id": "01000138",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Win] Text 2",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000140": {
+      "id": "01000140",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Win] Real Win",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000145": {
+      "id": "01000145",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Setting] Start Patrol",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000153": {
+      "id": "01000153",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Reaction] Barrels",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000158": {
+      "id": "01000158",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Other] Mark 85",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000159": {
+      "id": "01000159",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Reaction] Paradrop in 64",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000164": {
+      "id": "01000164",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Crates] EM",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000166": {
+      "id": "01000166",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Crates] Easy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000168": {
+      "id": "01000168",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 5 - Arrow Loop",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000170": {
+      "id": "01000170",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Spy] Find Spy in 34 6 - Kill Arrow Loop",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000172": {
+      "id": "01000172",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Another Team] 3.Chase Warning",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000174": {
+      "id": "01000174",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Crates] Wtfmoney",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000176": {
+      "id": "01000176",
+      "house": "Chinese",
+      "linkedTriggerId": null,
+      "name": "[Nuclear] Reactor destroyed 02",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000181": {
+      "id": "01000181",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Easy] Slow Down 50%",
+      "disabled": true,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000183": {
+      "id": "01000183",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Normal] Slow Down 70%",
+      "disabled": true,
+      "easy": false,
+      "medium": true,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000186": {
+      "id": "01000186",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Tesla] Reactor All destroyed 1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000189": {
+      "id": "01000189",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Nuclear] Stop !!!",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000191": {
+      "id": "01000191",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Nuclear] Run!",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000196": {
+      "id": "01000196",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Hard] Delete DESO",
+      "disabled": false,
+      "easy": false,
+      "medium": false,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000198": {
+      "id": "01000198",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Other] Lighting",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000201": {
+      "id": "01000201",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Tesla] Reactor All destroyed 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000203": {
+      "id": "01000203",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Other] Mark 29",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000205": {
+      "id": "01000205",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Tesla] No more perma power",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000207": {
+      "id": "01000207",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Easy] Destroy",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000209": {
+      "id": "01000209",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Setting] Change to Russia MH",
+      "disabled": false,
+      "easy": false,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000211": {
+      "id": "01000211",
+      "house": "Neutral",
+      "linkedTriggerId": null,
+      "name": "[Easy] Barrels",
+      "disabled": false,
+      "easy": true,
+      "medium": false,
+      "hard": false,
+      "unknown": "0"
+    },
+    "01000213": {
+      "id": "01000213",
+      "house": "UnitedStates",
+      "linkedTriggerId": null,
+      "name": "[Crates] Wtfmoney 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000215": {
+      "id": "01000215",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Other] Special Tesla",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    },
+    "01000217": {
+      "id": "01000217",
+      "house": "USSR",
+      "linkedTriggerId": null,
+      "name": "[Other] Special Tesla Kill",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0"
+    }
+  },
+  "events": {
+    "01000000": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000002": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000004": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000006": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000008": {
+      "count": 1,
+      "items": [
+        {
+          "type": 8,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000010": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000015": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000017": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000022": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000024": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000026": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000030": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000034": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "15"
+          ]
+        }
+      ]
+    },
+    "01000039": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000041": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000046": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000048": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "450"
+          ]
+        }
+      ]
+    },
+    "01000050": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000052": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000054": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000058": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000060": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000062": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "01000064": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "01000066": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000068": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000070": {
+      "count": 2,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "7"
+          ]
+        },
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "8"
+          ]
+        }
+      ]
+    },
+    "01000072": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "01000074": {
+      "count": 1,
+      "items": [
+        {
+          "type": 61,
+          "paramFlag": 2,
+          "params": [
+            "0",
+            "YURI"
+          ]
+        }
+      ]
+    },
+    "01000076": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000078": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000080": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000082": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000084": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000086": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000088": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000092": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000094": {
+      "count": 1,
+      "items": [
+        {
+          "type": 61,
+          "paramFlag": 2,
+          "params": [
+            "0",
+            "IVAN"
+          ]
+        }
+      ]
+    },
+    "01000096": {
+      "count": 1,
+      "items": [
+        {
+          "type": 29,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000100": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "01000102": {
+      "count": 1,
+      "items": [
+        {
+          "type": 29,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000104": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "01000108": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "01000132": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000134": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000136": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000138": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "01000140": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000145": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000153": {
+      "count": 1,
+      "items": [
+        {
+          "type": 29,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000158": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000159": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000164": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000166": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000168": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "01000170": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000172": {
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        },
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000174": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000176": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "01000181": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000183": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000186": {
+      "count": 1,
+      "items": [
+        {
+          "type": 29,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000189": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000191": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "01000196": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000198": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000201": {
+      "count": 1,
+      "items": [
+        {
+          "type": 29,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000203": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000205": {
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "paramFlag": 0,
+          "params": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "01000207": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000209": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "01000211": {
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "paramFlag": 0,
+          "params": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "01000213": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000215": {
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    },
+    "01000217": {
+      "count": 1,
+      "items": [
+        {
+          "type": 48,
+          "paramFlag": 0,
+          "params": [
+            "6"
+          ]
+        }
+      ]
+    }
+  },
+  "tags": {
+    "01000001": {
+      "id": "01000001",
+      "persistence": 0,
+      "name": "[Debug] Show map 1",
+      "triggerId": "01000000"
+    },
+    "01000003": {
+      "id": "01000003",
+      "persistence": 0,
+      "name": "[D] Easy 1",
+      "triggerId": "01000002"
+    },
+    "01000005": {
+      "id": "01000005",
+      "persistence": 0,
+      "name": "[D] Normal 1",
+      "triggerId": "01000004"
+    },
+    "01000007": {
+      "id": "01000007",
+      "persistence": 0,
+      "name": "[D] Mental 1",
+      "triggerId": "01000006"
+    },
+    "01000009": {
+      "id": "01000009",
+      "persistence": 0,
+      "name": "[Brief] 01.Start 1",
+      "triggerId": "01000008"
+    },
+    "01000011": {
+      "id": "01000011",
+      "persistence": 0,
+      "name": "[Brief] 02.Text & Spawn Spy 1",
+      "triggerId": "01000010"
+    },
+    "01000016": {
+      "id": "01000016",
+      "persistence": 0,
+      "name": "[Brief] 03.Text 1",
+      "triggerId": "01000015"
+    },
+    "01000018": {
+      "id": "01000018",
+      "persistence": 0,
+      "name": "[Brief] 04.Text & Spawn Yuri 1",
+      "triggerId": "01000017"
+    },
+    "01000023": {
+      "id": "01000023",
+      "persistence": 0,
+      "name": "[Brief] 05.Text 1",
+      "triggerId": "01000022"
+    },
+    "01000025": {
+      "id": "01000025",
+      "persistence": 0,
+      "name": "[Brief] 06.Text 1",
+      "triggerId": "01000024"
+    },
+    "01000027": {
+      "id": "01000027",
+      "persistence": 0,
+      "name": "[Brief] 07.Kill Adept 1",
+      "triggerId": "01000026"
+    },
+    "01000033": {
+      "id": "01000033",
+      "persistence": 2,
+      "name": "[Other] Mark 83 1",
+      "triggerId": "01000030"
+    },
+    "01000035": {
+      "id": "01000035",
+      "persistence": 0,
+      "name": "[Brief] 09.Reinforcement & Text 1",
+      "triggerId": "01000034"
+    },
+    "01000040": {
+      "id": "01000040",
+      "persistence": 0,
+      "name": "[Brief] 10.Text 1",
+      "triggerId": "01000039"
+    },
+    "01000042": {
+      "id": "01000042",
+      "persistence": 0,
+      "name": "[Brief] 11.BattleControl 1",
+      "triggerId": "01000041"
+    },
+    "01000047": {
+      "id": "01000047",
+      "persistence": 0,
+      "name": "[Obj1] Obj1 Initial 1",
+      "triggerId": "01000046"
+    },
+    "01000049": {
+      "id": "01000049",
+      "persistence": 2,
+      "name": "[Obj1] Obj1 Repeat 1",
+      "triggerId": "01000048"
+    },
+    "01000051": {
+      "id": "01000051",
+      "persistence": 0,
+      "name": "[Spy] Find Spy at 11 1",
+      "triggerId": "01000050"
+    },
+    "01000053": {
+      "id": "01000053",
+      "persistence": 0,
+      "name": "[Warning] 1.Warning base 1",
+      "triggerId": "01000052"
+    },
+    "01000055": {
+      "id": "01000055",
+      "persistence": 0,
+      "name": "[Spy] Find Spy at 18 1",
+      "triggerId": "01000054"
+    },
+    "01000059": {
+      "id": "01000059",
+      "persistence": 0,
+      "name": "[Warning] 2.Warning 21-22 1",
+      "triggerId": "01000058"
+    },
+    "01000061": {
+      "id": "01000061",
+      "persistence": 0,
+      "name": "[Setting] Change to Russia 1",
+      "triggerId": "01000060"
+    },
+    "01000063": {
+      "id": "01000063",
+      "persistence": 0,
+      "name": "[Setting] Destroy Something in Normal 1",
+      "triggerId": "01000062"
+    },
+    "01000065": {
+      "id": "01000065",
+      "persistence": 0,
+      "name": "[Setting] Destroy Something in Easy 1",
+      "triggerId": "01000064"
+    },
+    "01000067": {
+      "id": "01000067",
+      "persistence": 0,
+      "name": "[Warning] 3.Tesla Coils 1",
+      "triggerId": "01000066"
+    },
+    "01000069": {
+      "id": "01000069",
+      "persistence": 0,
+      "name": "[Warning] 4.Tesla Reactors 1",
+      "triggerId": "01000068"
+    },
+    "01000071": {
+      "id": "01000071",
+      "persistence": 0,
+      "name": "[Tesla] Reactor All destroyed 1",
+      "triggerId": "01000070"
+    },
+    "01000073": {
+      "id": "01000073",
+      "persistence": 0,
+      "name": "[Tesla] Shutdown Coils 1",
+      "triggerId": "01000072"
+    },
+    "01000075": {
+      "id": "01000075",
+      "persistence": 0,
+      "name": "[Fail] No Adept 1",
+      "triggerId": "01000074"
+    },
+    "01000077": {
+      "id": "01000077",
+      "persistence": 0,
+      "name": "[Fail] Delay 1",
+      "triggerId": "01000076"
+    },
+    "01000079": {
+      "id": "01000079",
+      "persistence": 0,
+      "name": "[Spy] Find Spy in 34 1 1",
+      "triggerId": "01000078"
+    },
+    "01000081": {
+      "id": "01000081",
+      "persistence": 0,
+      "name": "[Spy] Find Spy in 34 2 1",
+      "triggerId": "01000080"
+    },
+    "01000083": {
+      "id": "01000083",
+      "persistence": 0,
+      "name": "[Spy] Find Spy in 34 3 1",
+      "triggerId": "01000082"
+    },
+    "01000085": {
+      "id": "01000085",
+      "persistence": 0,
+      "name": "[Spy] Find Spy in 34 4 1",
+      "triggerId": "01000084"
+    },
+    "01000087": {
+      "id": "01000087",
+      "persistence": 0,
+      "name": "[Warning] 5.Tesla Coils 1",
+      "triggerId": "01000086"
+    },
+    "01000089": {
+      "id": "01000089",
+      "persistence": 0,
+      "name": "[Another Team] 1.Spawn 1",
+      "triggerId": "01000088"
+    },
+    "01000093": {
+      "id": "01000093",
+      "persistence": 0,
+      "name": "[Another Team] 2.Text 1",
+      "triggerId": "01000092"
+    },
+    "01000095": {
+      "id": "01000095",
+      "persistence": 0,
+      "name": "[Fail] No Ivan 1",
+      "triggerId": "01000094"
+    },
+    "01000097": {
+      "id": "01000097",
+      "persistence": 0,
+      "name": "[Nuclear] Reactor destroyed 1",
+      "triggerId": "01000096"
+    },
+    "01000101": {
+      "id": "01000101",
+      "persistence": 0,
+      "name": "[Fail] Spy Escape 1",
+      "triggerId": "01000100"
+    },
+    "01000103": {
+      "id": "01000103",
+      "persistence": 0,
+      "name": "[Win] Spy Killed 1",
+      "triggerId": "01000102"
+    },
+    "01000105": {
+      "id": "01000105",
+      "persistence": 0,
+      "name": "[Win] Text 1 1",
+      "triggerId": "01000104"
+    },
+    "01000109": {
+      "id": "01000109",
+      "persistence": 0,
+      "name": "[Setting] Garrison 1",
+      "triggerId": "01000108"
+    },
+    "01000133": {
+      "id": "01000133",
+      "persistence": 2,
+      "name": "[Other] Mark 84 1",
+      "triggerId": "01000132"
+    },
+    "01000135": {
+      "id": "01000135",
+      "persistence": 0,
+      "name": "[Spy] Spy Arrive 18 1",
+      "triggerId": "01000134"
+    },
+    "01000137": {
+      "id": "01000137",
+      "persistence": 0,
+      "name": "[Spy] Spy Arrive 34 1",
+      "triggerId": "01000136"
+    },
+    "01000139": {
+      "id": "01000139",
+      "persistence": 0,
+      "name": "[Win] Text 2 1",
+      "triggerId": "01000138"
+    },
+    "01000141": {
+      "id": "01000141",
+      "persistence": 0,
+      "name": "[Win] Real Win 1",
+      "triggerId": "01000140"
+    },
+    "01000146": {
+      "id": "01000146",
+      "persistence": 0,
+      "name": "[Setting] Start Patrol 1",
+      "triggerId": "01000145"
+    },
+    "01000154": {
+      "id": "01000154",
+      "persistence": 0,
+      "name": "[Reaction] Barrels 1",
+      "triggerId": "01000153"
+    },
+    "01000160": {
+      "id": "01000160",
+      "persistence": 0,
+      "name": "[Reaction] Paradrop in 64 1",
+      "triggerId": "01000159"
+    },
+    "01000165": {
+      "id": "01000165",
+      "persistence": 0,
+      "name": "[Crates] EM 1",
+      "triggerId": "01000164"
+    },
+    "01000167": {
+      "id": "01000167",
+      "persistence": 0,
+      "name": "[Crates] Easy 1",
+      "triggerId": "01000166"
+    },
+    "01000169": {
+      "id": "01000169",
+      "persistence": 2,
+      "name": "[Spy] Find Spy in 34 5 - Arrow Loop 1",
+      "triggerId": "01000168"
+    },
+    "01000171": {
+      "id": "01000171",
+      "persistence": 0,
+      "name": "[Spy] Find Spy in 34 6 - Kill Arrow Loop 1",
+      "triggerId": "01000170"
+    },
+    "01000173": {
+      "id": "01000173",
+      "persistence": 0,
+      "name": "[Another Team] 3.Chase Warning 1",
+      "triggerId": "01000172"
+    },
+    "01000175": {
+      "id": "01000175",
+      "persistence": 0,
+      "name": "[Crates] Wtfmoney 1",
+      "triggerId": "01000174"
+    },
+    "01000177": {
+      "id": "01000177",
+      "persistence": 0,
+      "name": "[Nuclear] Reactor destroyed 02 1",
+      "triggerId": "01000176"
+    },
+    "01000182": {
+      "id": "01000182",
+      "persistence": 0,
+      "name": "[Easy] Slow Down 50% 1",
+      "triggerId": "01000181"
+    },
+    "01000184": {
+      "id": "01000184",
+      "persistence": 0,
+      "name": "[Normal] Slow Down 70% 1",
+      "triggerId": "01000183"
+    },
+    "01000185": {
+      "id": "01000185",
+      "persistence": 2,
+      "name": "[Other] Mark 85 1",
+      "triggerId": "01000158"
+    },
+    "01000190": {
+      "id": "01000190",
+      "persistence": 0,
+      "name": "[Nuclear] Stop !!! 1",
+      "triggerId": "01000189"
+    },
+    "01000192": {
+      "id": "01000192",
+      "persistence": 0,
+      "name": "[Nuclear] Run! 1",
+      "triggerId": "01000191"
+    },
+    "01000197": {
+      "id": "01000197",
+      "persistence": 0,
+      "name": "[Hard] Delete DESO 1",
+      "triggerId": "01000196"
+    },
+    "01000199": {
+      "id": "01000199",
+      "persistence": 0,
+      "name": "[Other] Lighting 1",
+      "triggerId": "01000198"
+    },
+    "01000200": {
+      "id": "01000200",
+      "persistence": 1,
+      "name": "[Tesla] Reactor All destroyed 1 1",
+      "triggerId": "01000186"
+    },
+    "01000202": {
+      "id": "01000202",
+      "persistence": 1,
+      "name": "[Tesla] Reactor All destroyed 2 1",
+      "triggerId": "01000201"
+    },
+    "01000204": {
+      "id": "01000204",
+      "persistence": 2,
+      "name": "[Other] Mark 29 1",
+      "triggerId": "01000203"
+    },
+    "01000206": {
+      "id": "01000206",
+      "persistence": 0,
+      "name": "[Tesla] No more perma power 1",
+      "triggerId": "01000205"
+    },
+    "01000208": {
+      "id": "01000208",
+      "persistence": 0,
+      "name": "[Easy] Destroy 1",
+      "triggerId": "01000207"
+    },
+    "01000210": {
+      "id": "01000210",
+      "persistence": 0,
+      "name": "[Setting] Change to Russia MH 1",
+      "triggerId": "01000209"
+    },
+    "01000212": {
+      "id": "01000212",
+      "persistence": 0,
+      "name": "[Easy] Barrels 1",
+      "triggerId": "01000211"
+    },
+    "01000214": {
+      "id": "01000214",
+      "persistence": 0,
+      "name": "[Crates] Wtfmoney 2 1",
+      "triggerId": "01000213"
+    },
+    "01000216": {
+      "id": "01000216",
+      "persistence": 0,
+      "name": "[Other] Special Tesla 1",
+      "triggerId": "01000215"
+    },
+    "01000218": {
+      "id": "01000218",
+      "persistence": 0,
+      "name": "[Other] Special Tesla Kill 1",
+      "triggerId": "01000217"
+    }
+  },
+  "actions": {
+    "01000000": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 16,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000002": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:deasy",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000004": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:dmedium",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000006": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:dhard",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000008": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_EstablishBattlefieldControl",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "B"
+        },
+        {
+          "index": 1,
+          "type": 112,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "B"
+        },
+        {
+          "index": 2,
+          "type": 46,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 17,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 17,
+          "param1": "0",
+          "param2": "2",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 17,
+          "param1": "0",
+          "param2": "3",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000014",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 146,
+          "param1": "11",
+          "param2": "3",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "10000"
+        }
+      ]
+    },
+    "01000010": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence01",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000015",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000015": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence02",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000017": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence03",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000021",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000022": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence04",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000024",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000024": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence05",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000026",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 5,
+          "param1": "1",
+          "param2": "01000021",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000026": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000029",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence06",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000034",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000030": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CF"
+        }
+      ]
+    },
+    "01000034": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 48,
+          "param1": "0",
+          "param2": "4",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "I"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "8",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000038",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence07",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000039",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_ReinforcementsHaveArrived",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 55,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "I"
+        }
+      ]
+    },
+    "01000039": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence08",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000041",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000041": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 47,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_BattleControlOnline",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000046",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000074",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000046": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "Objective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence09",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000048",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_NewMissionObjective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000074",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000048": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence09",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000050": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "11",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "12",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "15",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 17,
+          "param1": "0",
+          "param2": "16",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 17,
+          "param1": "0",
+          "param2": "17",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000045",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "L"
+        },
+        {
+          "index": 6,
+          "type": 19,
+          "param1": "7",
+          "param2": "Objective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "L"
+        }
+      ]
+    },
+    "01000052": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence10",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000054": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "18",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 19,
+          "param1": "7",
+          "param2": "Objective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000057",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "S"
+        },
+        {
+          "index": 3,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "S"
+        }
+      ]
+    },
+    "01000058": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "21",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "22",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence11",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "W"
+        }
+      ]
+    },
+    "01000060": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 14,
+          "param1": "0",
+          "param2": "3",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000062": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 63,
+          "param1": "0",
+          "param2": "63",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 63,
+          "param1": "0",
+          "param2": "63",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 63,
+          "param1": "0",
+          "param2": "63",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 63,
+          "param1": "0",
+          "param2": "63",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000064": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 63,
+          "param1": "0",
+          "param2": "61",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 63,
+          "param1": "0",
+          "param2": "61",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 63,
+          "param1": "0",
+          "param2": "62",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 63,
+          "param1": "0",
+          "param2": "62",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000066": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "23",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "24",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "25",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 17,
+          "param1": "0",
+          "param2": "26",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AB"
+        },
+        {
+          "index": 5,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence12",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000068",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000068": {
+      "count": 10,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "28",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "29",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AC"
+        },
+        {
+          "index": 3,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AD"
+        },
+        {
+          "index": 4,
+          "type": 19,
+          "param1": "7",
+          "param2": "Objective",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence13",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000158",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CH"
+        },
+        {
+          "index": 8,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AD"
+        },
+        {
+          "index": 9,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000203",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000070": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 56,
+          "param1": "0",
+          "param2": "3",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence14",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 19,
+          "param1": "7",
+          "param2": "ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000072": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 61,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000074": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence:fail",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000076",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 20,
+          "param1": "8",
+          "param2": "Nothing",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_Critical",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000076": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 2,
+          "param1": "0",
+          "param2": "6",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000078": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "31",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "32",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "33",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 17,
+          "param1": "0",
+          "param2": "34",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 17,
+          "param1": "0",
+          "param2": "35",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 19,
+          "param1": "7",
+          "param2": "BeaconPlaced",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AI"
+        },
+        {
+          "index": 7,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000080",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000080": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence15",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000082",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000082": {
+      "count": 8,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence16",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000084",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "30",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 19,
+          "param1": "7",
+          "param2": "BeaconPlaced",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "5",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AE"
+        },
+        {
+          "index": 5,
+          "type": 131,
+          "param1": "9",
+          "param2": "NANRCT",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "60"
+        },
+        {
+          "index": 6,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000132",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CG"
+        }
+      ]
+    },
+    "01000084": {
+      "count": 4,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence17",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000168",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "71",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 41,
+          "param1": "0",
+          "param2": "479",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BT"
+        }
+      ]
+    },
+    "01000086": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 17,
+          "param1": "0",
+          "param2": "36",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "37",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence12",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000088",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000088": {
+      "count": 14,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence18",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 80,
+          "param1": "1",
+          "param2": "01000091",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AM"
+        },
+        {
+          "index": 2,
+          "type": 17,
+          "param1": "0",
+          "param2": "38",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000092",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AM"
+        },
+        {
+          "index": 5,
+          "type": 63,
+          "param1": "0",
+          "param2": "43",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 63,
+          "param1": "0",
+          "param2": "43",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 63,
+          "param1": "0",
+          "param2": "43",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 8,
+          "type": 63,
+          "param1": "0",
+          "param2": "43",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 9,
+          "type": 63,
+          "param1": "0",
+          "param2": "44",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 10,
+          "type": 63,
+          "param1": "0",
+          "param2": "44",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 11,
+          "type": 63,
+          "param1": "0",
+          "param2": "44",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 12,
+          "type": 63,
+          "param1": "0",
+          "param2": "44",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 13,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_ReinforcementsHaveArrived",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000092": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence19",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000094",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000172",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000094": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence20",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000076",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 20,
+          "param1": "8",
+          "param2": "Nothing",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_CriticalUnitLost",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000096": {
+      "count": 9,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000094",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 61,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000188",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000176",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000181",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000183",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000189",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 8,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000132",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000100": {
+      "count": 5,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence22",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000076",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 20,
+          "param1": "8",
+          "param2": "Nothing",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 55,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AQ"
+        }
+      ]
+    },
+    "01000102": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:objc",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 21,
+          "param1": "6",
+          "param2": "EVA_ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000104",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000074",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000048",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 19,
+          "param1": "7",
+          "param2": "ObjectiveComplete",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000030",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000104": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence23",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000138",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000108": {
+      "count": 12,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000107",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000111",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000113",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000123",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 4,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000124",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000125",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000126",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000127",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 8,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000128",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 9,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000129",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 10,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000130",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 11,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000131",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000132": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CG"
+        }
+      ]
+    },
+    "01000134": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 5,
+          "param1": "1",
+          "param2": "01000045",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000136": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 5,
+          "param1": "1",
+          "param2": "01000057",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000138": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence24",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000140",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000140": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 1,
+          "param1": "0",
+          "param2": "6",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000145": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000144",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000149",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000157",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000153": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000152",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000158": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CH"
+        }
+      ]
+    },
+    "01000159": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000163",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000164": {
+      "count": 6,
+      "items": [
+        {
+          "index": 0,
+          "type": 108,
+          "param1": "0",
+          "param2": "14",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BN"
+        },
+        {
+          "index": 1,
+          "type": 108,
+          "param1": "0",
+          "param2": "10",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BO"
+        },
+        {
+          "index": 2,
+          "type": 108,
+          "param1": "0",
+          "param2": "11",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BP"
+        },
+        {
+          "index": 3,
+          "type": 108,
+          "param1": "0",
+          "param2": "2",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BQ"
+        },
+        {
+          "index": 4,
+          "type": 108,
+          "param1": "0",
+          "param2": "9",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BR"
+        },
+        {
+          "index": 5,
+          "type": 108,
+          "param1": "0",
+          "param2": "2",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BU"
+        }
+      ]
+    },
+    "01000166": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 108,
+          "param1": "0",
+          "param2": "10",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BS"
+        },
+        {
+          "index": 1,
+          "type": 108,
+          "param1": "0",
+          "param2": "9",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CI"
+        },
+        {
+          "index": 2,
+          "type": 108,
+          "param1": "0",
+          "param2": "14",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CJ"
+        }
+      ]
+    },
+    "01000168": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 41,
+          "param1": "0",
+          "param2": "479",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BT"
+        }
+      ]
+    },
+    "01000170": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000168",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000172": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence25",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 11,
+          "param1": "4",
+          "param2": "MISSION:ESILENCE26",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000174": {
+      "count": 7,
+      "items": [
+        {
+          "index": 0,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BW"
+        },
+        {
+          "index": 1,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BX"
+        },
+        {
+          "index": 2,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BZ"
+        },
+        {
+          "index": 3,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CA"
+        },
+        {
+          "index": 4,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CB"
+        },
+        {
+          "index": 5,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CC"
+        },
+        {
+          "index": 6,
+          "type": 108,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CD"
+        }
+      ]
+    },
+    "01000176": {
+      "count": 12,
+      "items": [
+        {
+          "index": 0,
+          "type": 11,
+          "param1": "4",
+          "param2": "mission:esilence21",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "73",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000099",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 3,
+          "type": 55,
+          "param1": "0",
+          "param2": "1",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "BV"
+        },
+        {
+          "index": 4,
+          "type": 17,
+          "param1": "0",
+          "param2": "39",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 5,
+          "type": 17,
+          "param1": "0",
+          "param2": "40",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 6,
+          "type": 17,
+          "param1": "0",
+          "param2": "41",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 7,
+          "type": 17,
+          "param1": "0",
+          "param2": "45",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 8,
+          "type": 17,
+          "param1": "0",
+          "param2": "46",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 9,
+          "type": 19,
+          "param1": "7",
+          "param2": "WarningAlarm",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 10,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CF"
+        },
+        {
+          "index": 11,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000030",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000181": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000179",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000179",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000183": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 7,
+          "param1": "1",
+          "param2": "01000179",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000186": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 56,
+          "param1": "0",
+          "param2": "7",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000158",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000189": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 5,
+          "param1": "1",
+          "param2": "01000188",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 53,
+          "param1": "2",
+          "param2": "01000191",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000191": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000099",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000196": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 4,
+          "param1": "1",
+          "param2": "01000195",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000198": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 142,
+          "param1": "0",
+          "param2": "112",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 143,
+          "param1": "0",
+          "param2": "72",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 144,
+          "param1": "0",
+          "param2": "92",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000201": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 56,
+          "param1": "0",
+          "param2": "8",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000203",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000203": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 41,
+          "param1": "0",
+          "param2": "1859",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "AD"
+        }
+      ]
+    },
+    "01000205": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 60,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000207": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 32,
+          "param1": "0",
+          "param2": "0",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000209": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 14,
+          "param1": "0",
+          "param2": "3",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000211": {
+      "count": 6,
+      "items": [
+        {
+          "index": 0,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC01B",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CK"
+        },
+        {
+          "index": 1,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC02B",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CL"
+        },
+        {
+          "index": 2,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC02B",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CM"
+        },
+        {
+          "index": 3,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC02",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CN"
+        },
+        {
+          "index": 4,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC02B",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CO"
+        },
+        {
+          "index": 5,
+          "type": 125,
+          "param1": "10",
+          "param2": "CAMISC01B",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "CP"
+        }
+      ]
+    },
+    "01000213": {
+      "count": 3,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "CoreDestroyed",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 17,
+          "param1": "0",
+          "param2": "78",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 2,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000174",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000215": {
+      "count": 2,
+      "items": [
+        {
+          "index": 0,
+          "type": 19,
+          "param1": "7",
+          "param2": "CoreDestroyed",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        },
+        {
+          "index": 1,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000215",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    },
+    "01000217": {
+      "count": 1,
+      "items": [
+        {
+          "index": 0,
+          "type": 12,
+          "param1": "2",
+          "param2": "01000215",
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "waypoint": "A"
+        }
+      ]
+    }
+  }
+}

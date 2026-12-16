@@ -1,0 +1,592 @@
+{
+  "metadata": {
+    "game": "Mental Omega: Almost Perfect Yuri's Revenge (MO 3.3.6)",
+    "scope": "Foehn Revolt official 3.3.6 canon lore: faction overview, Great Rewrite Plan, VOLKNET, Foehn Theory, The Council, 3 subfactions (Haihead, Wings of Coronia, Last Bastion), 5 heroes (Yunru, Eureka, Fin, Alize, Uragan), all 6 Origins missions (FNOBODY..FREMNANT), Special Operation Time Capsule (FCAPSULE), and Foehn Origins Epilogue (FOEEND / Time Freeze activation).",
+    "canon_boundary": "Strictly verified against Mental Omega 3.3.6 official canon (released October 29, 2021). Excludes unreleased post-3.3.6 Act III: New Horizon content and fan theories.",
+    "primary_sources": [
+      "https://mentalomega.com/story",
+      "https://mentalomega.com/factions",
+      "https://mentalomega.com/campaign",
+      "https://mentalomega.com/index.php?page=foehn_info",
+      "https://mentalomega.com/index.php?page=foehn_infantry",
+      "https://mentalomega.com/index.php?page=foehn_units",
+      "https://mentalomega.com/index.php?page=foehn_structures",
+      "https://mentalomega.com/index.php?page=foehn_techtree",
+      "https://moapyr.fandom.com/wiki/Foehn_Revolt",
+      "https://moapyr.fandom.com/wiki/Foehn_Revolt/Missions/Origins",
+      "https://moapyr.fandom.com/wiki/Foehn_Revolt/Missions/Special_Operations",
+      "https://moapyr.fandom.com/wiki/Third_Interbellum",
+      "https://moapyr.fandom.com/wiki/Mental_Omega/Series_3.x"
+    ]
+  },
+  "faction_overview": {
+    "name": "Foehn Revolt",
+    "aliases": [
+      "Foehn",
+      "The Revolt"
+    ],
+    "introduced_in": "Mental Omega 3.3 (December 16, 2016); Origins campaign completed in Version 3.3.6 (October 29, 2021)",
+    "colors": [
+      "Teal (#007D80)",
+      "Green (#00FF00)",
+      "Olive (#807D00)"
+    ],
+    "etymology": "Named after the 'Foehn Theory' devised by Albert Einstein and Siegfried (itself referencing the foehn/föhn warm downslope wind; English 'foehn' derives from the Roman wind god Favōnius / Greek Zephyrus). Symbol is derived from the Consortium logo of the discontinued Reign of Steel mod.",
+    "capitals": [
+      "\"Home\" Base, Kashmir (formerly; destroyed by MIDAS detonation in Thread of Dread / evacuated in Nobody Home)",
+      "Point Hope, Alaska (\"Last Bastion\", established in Vanishing Point and isolated by Time Freeze in The Remnant / FOEEND)"
+    ],
+    "leadership": {
+      "body": "The Foehn Council",
+      "known_members": [
+        "Yunru (The Architect; former Chinese scientist)",
+        "Rashidi (former Scorpion Cell leader)",
+        "General Ben Carville (former U.S. General / American resistance leader)",
+        "Special Agent Tanya Adams (sole Allied heroine survivor of Antarctica)",
+        "Unnamed PRC commanders who defected from the People's Republic of China"
+      ],
+      "tactical_ai_advisor": "VOLKNET (created by Yunru; acts as player character and EVA/commander in Origins)",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/The_Council",
+        "https://moapyr.fandom.com/wiki/VOLKNET",
+        "https://moapyr.fandom.com/wiki/Foehn_Revolt"
+      ]
+    },
+    "doctrine_and_technology": {
+      "core_doctrine": "Technological supremacy as a force multiplier for a numerically inferior coalition, engineered specifically to counter Epsilon's mind-control and psychic weapons using robotics, artificial intelligence, cybernetics, nanotechnology, plasma railguns, particle collision weapons, ECM/disruption systems, and wind/weather manipulation.",
+      "foundational_pillars": [
+        {
+          "pillar": "Great Rewrite Plan",
+          "description": "Secret Chinese military R&D program led by Yunru in Kashmir (using captured Kanegawa Industries sites, stolen US tech, and reverse-engineered Volkov/Chitzkoi cybernetics) intended to give China an advanced army independent of Soviet equipment. After China refused to ally with Russia against Epsilon (Juggernaut) and failed to protect Yunru, loyal commanders and scientists siphoned its fruits to form the Revolt.",
+          "source_urls": [
+            "https://moapyr.fandom.com/wiki/Great_Rewrite_Plan",
+            "https://moapyr.fandom.com/wiki/Development_of_Foehn%27s_technology"
+          ]
+        },
+        {
+          "pillar": "VOLKNET",
+          "description": "Advanced artificial intelligence created by Yunru (possibly with Kanegawa Industries assistance). Originally housed in the Kashmir Home Mainframe (destroyed in Thread of Dread), transferred and reactivated to rescue Yunru in Nobody Home. Immune to mind control, operates independent subroutines (auxiliary commanders and the Last Bastion android Uragan), and hosts simulation briefings such as Time Capsule.",
+          "source_urls": [
+            "https://moapyr.fandom.com/wiki/VOLKNET",
+            "https://mentalomega.com/story"
+          ]
+        },
+        {
+          "pillar": "Foehn Theory & Time Freeze",
+          "description": "Theory devised by Albert Einstein and his protégé Siegfried using time-manipulation circuits to generate a time bubble isolating a region from reality. After the Allies failed to seal the Mental Omega Device in Antarctica (Hamartia), Siegfried chronoshifted the Paradox Engine Wreckage and his notes to Point Hope. Yunru, Rashidi, and Revolt engineers repaired and overloaded its Time Freeze circuits in The Remnant / FOEEND, freezing nearby Epsilon invaders in stasis and placing Point Hope out-of-sync with the space-time continuum, shielding it from the Mental Omega Device.",
+          "source_urls": [
+            "https://moapyr.fandom.com/wiki/Foehn_Theory",
+            "https://moapyr.fandom.com/wiki/Time_Freeze",
+            "https://moapyr.fandom.com/wiki/The_Remnant"
+          ]
+        },
+        {
+          "pillar": "Multi-Faction Technological Synthesis",
+          "description": "Combines Great Rewrite Plan (Mastodon, Gharial, Knightframe/Heavy Trooper, Lancer/Cyborg Prototype, Infector Tank, Iron Dragon), Kanegawa Industries / Pacific Front (Jackal Racer, Diverbee, Tarchia Cannon, Future Tank X-0/Alpha, Blackout tech, wind/weather tech), SteinsTech (weather manipulation, Foehn Theory), US experimental weapons (Harbinger Gunship), Second Great War Russian tech (Volkov cybernetics, M.A.D. warheads), and Rashidi's Scorpion Cell engineering (Bison Tank, smart-polymer/nanofiber insights, neurotoxin knowledge).",
+          "source_urls": [
+            "https://moapyr.fandom.com/wiki/Development_of_Foehn%27s_technology",
+            "https://moapyr.fandom.com/wiki/Foehn_Revolt"
+          ]
+        }
+      ],
+      "signature_technologies": [
+        "Air & Wind Manipulation (Windspin engines, Spinblades, Tempest Architect artificial hurricanes, indefinite-flight aircraft built from War Factory, SODAR stealth/subterranean sensors, SODAR-guided Golden Rockets, high-pressure Blast steam weapons)",
+        "Nanotechnology (Nanocentrifuges, Nanite repair clouds / Nanocharge / Reprocessor salvage, Nanofiber Looms & Nanofiber Sync unit transformations such as Knightframe->Kingsframe, Lancer->Railguneer, Zorbtrotter->Zorbfloater, Giantsbane->Godsbane, Syncronin->Syncronaut)",
+        "Disruption & Hacking (ECM jammers, Signal Inhibitors blocking superweapon targeting, Blackout pulses/missiles, Confusion rays)",
+        "Cybernetics, Robotics & AI (Knightframes, Lancers, autonomous vehicles, Megalodons, VOLKNET & Uragan)",
+        "Plasma, Particle Collision, Sonic & Microwave Weapons (Plasma railguns/cutters/bombs, M.A.D.M.A.N. & M.A.D. Mines, Harbinger & Boidmachine particle colliders, Jackal Racer & Sonic Emitter, Condor & Shadray microwaves, Quetzal orbital target designation, Holograms)"
+      ],
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Foehn_Revolt",
+        "https://mentalomega.com/index.php?page=foehn_infantry",
+        "https://mentalomega.com/index.php?page=foehn_structures"
+      ]
+    }
+  },
+  "subfactions": [
+    {
+      "id": "haihead",
+      "name": "Haihead",
+      "abbreviation": "HH",
+      "role": "Dedicated aggressive strike force / attack division of the Foehn Revolt.",
+      "official_website_characteristics": [
+        "Focus on maximizing firepower.",
+        "Advanced disruption technology."
+      ],
+      "official_info_terminal_text": "LEVEL 2021 ACCESS UNLOCKED. READING DATA.. *WARNING - Time Freeze activated!* SIGNAL LOST.",
+      "headquarters": "Unknown (location obscured by Haihead's jamming technologies).",
+      "heroes": [
+        "Fin",
+        "Alize"
+      ],
+      "doctrine": "Rapid blitzkriegs and aggressive counterattacks; disables enemy bases, power, and superweapon targeting with advanced ECM, Blackout, and confusion-ray disruption before crushing defenders with mechanized walkers, microwave vessels, and M.A.D.M.A.N. explosives.",
+      "unique_arsenal": {
+        "structures": [
+          "Cyberkernel Expansion"
+        ],
+        "infantry": [
+          "Fin",
+          "Alize",
+          "Neonwasp"
+        ],
+        "vehicles": [
+          "Cyclops Walker",
+          "Hovracoon",
+          "Irritator",
+          "Megalodon",
+          "Shadray",
+          "M.A.D.M.A.N."
+        ],
+        "aircraft": [
+          "Diverbee"
+        ],
+        "support_powers": [
+          "Blackout Missile",
+          "Megaarena (Megaarena Projector)",
+          "Signal Jammer"
+        ]
+      },
+      "etymology_note": "Alludes to 'Hai' (German/Finnish/Estonian for 'shark'), matching Foehn's shark-like emblem and Haihead's Megalodon mech—representing the 'attacking head of the shark'.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Haihead",
+        "https://mentalomega.com/index.php?page=foehn_info"
+      ]
+    },
+    {
+      "id": "wings_of_coronia",
+      "name": "Wings of Coronia",
+      "abbreviation": "WoC",
+      "role": "Primary airforce and aerial raid division of the Foehn Revolt.",
+      "official_website_characteristics": [
+        "Focus on aircraft and wind control.",
+        "Powerful area-of-effect weapons."
+      ],
+      "official_info_terminal_text": "LEVEL 2021 ACCESS UNLOCKED. READING DATA.. *WARNING - Time Freeze activated!* SIGNAL LOST.",
+      "headquarters": "Coronia (speculated; exact location unrevealed in 3.3.6).",
+      "heroes": [
+        "Eureka"
+      ],
+      "doctrine": "Aerial supremacy, rapid deployment, windspin mobility, and heavy area-of-effect / crowd-control bombardment using indefinite-flight aircraft and particle-collision/plasma artillery.",
+      "unique_arsenal": {
+        "structures": [
+          "Cloud Piercer Expansion",
+          "Knightfall Protocol"
+        ],
+        "defenses": [
+          "Harbinger Tower"
+        ],
+        "infantry": [
+          "Eureka",
+          "Zorbtrotter / Zorbfloater"
+        ],
+        "vehicles": [
+          "Draco Tank",
+          "Roadrunner",
+          "Tarchia Cannon",
+          "Orcinus Waveshaper"
+        ],
+        "aircraft": [
+          "Pteranodon",
+          "Alanqa Skystation"
+        ],
+        "support_powers": [
+          "Decoy Squadron",
+          "Harbinger",
+          "Knightfall"
+        ]
+      },
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Wings_of_Coronia",
+        "https://mentalomega.com/index.php?page=foehn_info"
+      ]
+    },
+    {
+      "id": "last_bastion",
+      "name": "Last Bastion",
+      "abbreviation": "LB",
+      "role": "Defensive garrison division protecting Foehn's stronghold in Alaska.",
+      "official_website_characteristics": [
+        "Focus on army durability.",
+        "Long-range area denial."
+      ],
+      "official_info_terminal_text": "LEVEL 2021 ACCESS UNLOCKED. READING DATA.. *WARNING - Time Freeze activated!* SIGNAL LOST.",
+      "headquarters": "Point Hope, Alaska ('The Last Bastion' fortress).",
+      "heroes": [
+        "Uragan"
+      ],
+      "doctrine": "Maximum durability, nanite self-repair, SODAR stealth detection with Golden Rocket interception, and long-range plasma railgun / particle-collider area denial guarding the Point Hope stronghold.",
+      "unique_arsenal": {
+        "structures": [
+          "Nanofiber Loom Expansion"
+        ],
+        "defenses": [
+          "Plasmerizer"
+        ],
+        "infantry": [
+          "Uragan",
+          "Giantsbane / Godsbane"
+        ],
+        "vehicles": [
+          "Bison Tank",
+          "Sweeper",
+          "Mastodon",
+          "Gharial",
+          "Boidmachine"
+        ],
+        "aircraft": [
+          "Condor"
+        ],
+        "support_powers": [
+          "Nanocharge",
+          "Sweeper Drop",
+          "Boid Blitz",
+          "M.A.D. Mine"
+        ]
+      },
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Last_Bastion",
+        "https://mentalomega.com/index.php?page=foehn_info"
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "yunru",
+      "name": "Yunru",
+      "native_name": "云茹 (Yún Rú)",
+      "title_or_alias": "The Architect",
+      "canon_name_verification": "In official MO 3.3.6 canon (mentalomega.com & moapyr.fandom.com), her only canonical name is 'Yunru' (title: 'The Architect'). External/fan names such as 'Mara Yunru', 'Thaleia Yunru', or 'Cheng Yunru' do NOT appear in official MO 3.3.6 canon.",
+      "faction": "China (formerly, Act I & early Act II; defected after Nobody Home); Foehn Revolt (founder/Architect since 1983 Time Capsule flashback & Origins)",
+      "role": "Support heroine, chief scientist of the Great Rewrite Plan, creator of VOLKNET, Architect of the Foehn Revolt, and Foehn Council member.",
+      "status": "Alive",
+      "voice_actress": "Aimee Smith (credited as ATheatricalSongBird; shares voice actress with Libra)",
+      "weapons_and_abilities": {
+        "primary": "EMP Immobilizer wrist device (long-range DDOS/clutter-data EMP disabling vehicles/cyborgs/hovering units for 24 in-game seconds; deals no direct damage except sinking hovercraft over water; can be fired from inside a Centurion Siege Crawler).",
+        "deploy_ability": "Earth Breaker (massive exo-suit-mounted heavy drill reducing nearby structures and vehicles to rubble; causes friendly fire).",
+        "traits": "Immune to radiation, confusion rays, mind control, abduction; detects cloaked/submerged units; self-healing; vulnerable to Dogs, Spooks, magnetic weapons, and aircraft."
+      },
+      "official_description_summary": "A prodigious young scientist forced by the Chinese military (via threats to her family) to develop weapons for war. Isolation and trauma—especially her first devastating field test of the Earth Breaker in a remote village—caused abrupt mood swings and erratic/self-harming behavior. After her 1983 kidnapping by PsiCorps in Afghanistan (Time Capsule), she realized Yuri's global threat; when PRC leadership ignored her warnings, she allied with Rashidi/Malver and loyal commanders to secretly build the Revolt, eventually evacuating Kashmir and leading the Point Hope survival effort.",
+      "campaign_appearances": [
+        "Soviet Co-Op 07: Ego Ergo Hax (hacks Allied Chronosphere)",
+        "Soviet 10: The Lunatic (briefly appears at end with Chinese armor)",
+        "Soviet 12: Dragonstorm (inspects captured Volkov & Chitzkoi)",
+        "Soviet 19: Power Hunger (flees with her parents in Stallion Transport)",
+        "Soviet 20: Thread of Dread (escapes Kashmir Home with Centurion before MIDAS blast)",
+        "Epsilon 20: Machinehead (evades Epsilon; disables Libra's CAS with Immobilizer, driving Libra berserk)",
+        "Foehn 01: Nobody Home (escorted to Mangla Dam Lake -> evacuates on Jackal Racer)",
+        "Foehn 02: Kill the Messenger (boards Ironwing in Fort Shevchenko)",
+        "Foehn 03: Tainted Empire (retrieves particle-collision workprints at Hidaka Adapted Tech Center)",
+        "Foehn 04: The Great Beyond (lands in Bering Sea with Rashidi to research inside Nanocentrifuge)",
+        "Foehn 05: Vanishing Point (welcomes Tanya and Allied survivors at Point Hope)",
+        "Foehn 06: The Remnant & FOEEND (repairs Paradox Engine Wreckage and triggers overcharged Time Freeze)",
+        "Foehn Special Op: Time Capsule (Council briefing narrator & 1983 flashback protagonist)"
+      ],
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Yunru",
+        "https://moapyr.fandom.com/wiki/Yunru/Character",
+        "https://mentalomega.com/index.php?page=soviet_infantry#yunru"
+      ]
+    },
+    {
+      "id": "fin",
+      "name": "Fin",
+      "pair_codename": "Finalize (Fin + Alize)",
+      "faction": "Foehn Revolt — Haihead",
+      "role": "Anti-infantry sniper commando (twin brother of Alize).",
+      "status": "Alive (active inside Last Bastion / Post-Origins era)",
+      "voice_actor": "George \"Seòras\" Exley",
+      "weapons_and_abilities": {
+        "primary": "Custom automated sniper rifle (15-round magazine, ultra-fast fire rate, long range 8.5, lethal vs. infantry; cannot target vehicles/aircraft/structures).",
+        "synergy": "Rapidly heals himself when within radius 4 of Alize via paired nanotechnology.",
+        "traits": "Detects cloaked/submerged units, immune to Dogs/Spooks/mind control/confusion rays, uncrushable by normal vehicles, vulnerable to magnetic weapons and radiation."
+      },
+      "official_description_summary": "Discovered with his twin sister Alize near death in the ruins of the old world by a Foehn expedition—uncorrupted by the Mental Omega Device. Recovered and trained under the unique temporal conditions of the Last Bastion, gaining years of combat mastery in a short span and fighting inseparably beside Alize to clear threats for Haihead's counterattacks.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Fin",
+        "https://mentalomega.com/index.php?page=foehn_infantry#finalize"
+      ]
+    },
+    {
+      "id": "alize",
+      "name": "Alize",
+      "pair_codename": "Finalize (Fin + Alize)",
+      "faction": "Foehn Revolt — Haihead",
+      "role": "Anti-armor blast-rifle commando (twin sister of Fin).",
+      "status": "Alive (active inside Last Bastion / Post-Origins era)",
+      "voice_actress": "Sally Feng",
+      "weapons_and_abilities": {
+        "primary": "High-pressure Blast Rifle (uses pressurized superheated steam tech derived from Blast Furnace trenches; deals massive splash damage to armored vehicles; cannot target infantry/aircraft/structures).",
+        "synergy": "Rapidly heals herself when within radius 4 of Fin via paired nanotechnology.",
+        "traits": "Detects cloaked/submerged units, immune to Dogs/Spooks/mind control/confusion rays, uncrushable by normal vehicles, vulnerable to magnetic weapons and radiation."
+      },
+      "official_description_summary": "Found exhausted alongside her twin brother Fin in the ruins of the Mental Omega-dominated world, uncorrupted by Yuri's Tower. Nursed back to health and rapidly trained inside the Last Bastion's time-isolated conditions, she fights strictly back-to-back with Fin to obliterate enemy armor.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Alize",
+        "https://mentalomega.com/index.php?page=foehn_infantry#finalize"
+      ]
+    },
+    {
+      "id": "eureka",
+      "name": "Eureka",
+      "faction": "Foehn Revolt — Wings of Coronia",
+      "role": "Anti-armor / siege plasma shockwave heroine.",
+      "status": "Alive (active Post-Origins era)",
+      "voice_actress": "Sally Feng",
+      "weapons_and_abilities": {
+        "primary": "Heavy Plasma Wave emitter (unleashes blinding green inner/outer shockwave arcs up to range 12 that devastate tank columns and structures; cannot target aircraft; causes friendly fire).",
+        "mobility": "Miniature windspin engines in her boots grant a speed boost (from 6 to 10) inside a Spinblade's radius.",
+        "traits": "Detects cloaked/submerged units, uncrushable, immune to Dogs/Spooks/mind control/confusion rays, vulnerable to magnetic weapons and radiation."
+      },
+      "official_description_summary": "A mysterious heroine who 'appeared out of nowhere' and rapidly forged a terrifying reputation among tank divisions. Because her shockwaves are hard to control and endanger nearby allies, she typically fights alone ahead of Wings of Coronia formations and uses her windspin-boosted boots to regroup quickly when needed.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Eureka",
+        "https://mentalomega.com/index.php?page=foehn_infantry#eureka"
+      ]
+    },
+    {
+      "id": "uragan",
+      "name": "Uragan",
+      "native_name": "Ураган (Russian/Slavic for 'hurricane')",
+      "faction": "Foehn Revolt — Last Bastion",
+      "role": "Flying mechanical assault & anti-air hero ('guardian spirit' of the Last Bastion).",
+      "status": "Active (created during the final phase of the Last Bastion's base operations)",
+      "voice_actor": "George \"Seòras\" Exley",
+      "weapons_and_abilities": {
+        "primary": "Quad Plasma Bombs (hits ground range 12 and air range 14, chaining splash fragments to up to 2 nearby targets; strongest against vehicles and structures).",
+        "traits": "Flying mechanical android housing a sentient VOLKNET subroutine; self-healing; immune to mind control and confusion rays; compensates for Last Bastion's lack of a conventional mobile artillery vehicle."
+      },
+      "official_description_summary": "Despite his menacing stature and booming voice, Uragan is a young, sentient subroutine of the VOLKNET AI installed into a heavy flying mechanical body engineered specifically to generate plasma projectiles rapidly. Created during the final phase of establishing the Last Bastion fortress in Point Hope, he serves as its guardian angel.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Uragan",
+        "https://mentalomega.com/index.php?page=foehn_infantry#uragan"
+      ]
+    }
+  ],
+  "origins_campaign_missions": [
+    {
+      "order": 1,
+      "map_code": "FNOBODY",
+      "title": "Operation: Nobody Home",
+      "conflict": "Mental Omega War (Foehn Origins 01)",
+      "date": "Several days after the destruction of the Centurion (in Machinehead), 1984",
+      "location": "Kashmir -> Mangla Dam Lake (Jhelum River), Pakistan",
+      "player_character": "VOLKNET",
+      "factions": {
+        "ally": [
+          "The Revolt (loyal Chinese commanders & arsenal, Yunru)"
+        ],
+        "hostile": [
+          "China (PRC loyalists)",
+          "PsiCorps (Epsilon)"
+        ]
+      },
+      "objectives": [
+        "Get Yunru to the Mangla Dam Lake.",
+        "Protect Yunru until her transport arrives."
+      ],
+      "plot_summary": "After the Kashmir Home Mainframe is destroyed by the MIDAS blast (Thread of Dread) and Yunru's Centurion is destroyed by Libra (Machinehead), VOLKNET transfers and comes online. Recognizing that PRC leadership refused to ally with Russia (Juggernaut) and marked Revolt tech as treason, VOLKNET guides Yunru and loyalist defecting PRC commanders (forming the early Council) past Chinese roadblocks and PsiCorps ambushes to Mangla Dam Lake. After holding out against massive Chinese and Epsilon waves at the port, a Kanegawa Industries Jackal Racer prototype arrives and evacuates Yunru.",
+      "aftermath": "Yunru escapes Kashmir safely, though the Kashmir Home is lost. Unable to use naval routes to reach the main Revolt army in Sakhalin, Yunru directs VOLKNET to Kazakhstan to hijack an experimental hypersonic jet.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Nobody_Home",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/The_Revolt_Arises"
+      ]
+    },
+    {
+      "order": 2,
+      "map_code": "FKILL",
+      "title": "Operation: Kill the Messenger",
+      "conflict": "Mental Omega War (Foehn Origins 02)",
+      "date": "One week after the escape from Kashmir, 1985",
+      "location": "Fort Shevchenko, Chinese-controlled Kazakhstan",
+      "player_character": "VOLKNET",
+      "factions": {
+        "ally": [
+          "The Revolt (Yunru, Huntress, Jackal Racer prototypes, Chinese arsenal)"
+        ],
+        "hostile": [
+          "China (garrison occupying Kazakhstan after Yuri took Moscow)",
+          "PsiCorps & mind-controlled Russian forces (with Stalin's Fist)"
+        ]
+      },
+      "objectives": [
+        "Destroy the Iron Curtain Device & capture the Airbase.",
+        "Clear the airstrip area & get Yunru on the Ironwing."
+      ],
+      "plot_summary": "To carry Yunru quickly to the Revolt's main army hiding at Sakhalin, VOLKNET raids a Chinese outpost in Fort Shevchenko, hijacks an MCV via a Huntress, and races against an incoming PsiCorps invasion force (which deploys a Psychic Beacon, Psychic Dominator, and mind-controlled Russians). Using guerrilla raids and a Tactical Nuke to shatter the Iron Curtain Device guarding the airstrip, VOLKNET captures the Airbase codes and escorts Yunru—arriving via Jackal Racer—onto the experimental Kanegawa Industries hypersonic jet 'Ironwing', which takes off safely.",
+      "aftermath": "Yunru flies to join the main Revolt forces, while China places all occupied Kanegawa Industries facilities on lockdown—prompting the Revolt's next raid into Japan.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Kill_the_Messenger",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/The_Revolt_Arises"
+      ]
+    },
+    {
+      "order": 3,
+      "map_code": "FEMPIRE",
+      "title": "Operation: Tainted Empire",
+      "conflict": "Mental Omega War (Foehn Origins 03)",
+      "date": "Several days after the recovery of the Ironwing, 1985",
+      "location": "Hidaka Mountains, Hokkaido, Japan",
+      "player_character": "VOLKNET",
+      "factions": {
+        "ally": [
+          "The Revolt",
+          "Restricted / pro-Revolt Pacific Front & Kanegawa Industries"
+        ],
+        "hostile": [
+          "China (enforcing KI lockdown while defending the Hokkaido Seismic Stabilizer)",
+          "PsiCorps & Epsilon Headquarters (mind-controlling PF outposts and attempting to destroy the Seismic Stabilizer)"
+        ]
+      },
+      "objectives": [
+        "Bring Yunru to the Adapted Tech Center to retrieve particle collision workprints.",
+        "Capture two Epsilon-held Comm Towers.",
+        "Destroy Psychic Beacons to liberate Pacific Front outposts and keep the Seismic Stabilizer intact."
+      ],
+      "plot_summary": "With Kashmir's Iron Dragon particle-collision data lost, Yunru paradrops from the Ironwing onto Hokkaido to retrieve particle collision blueprints from an Adapted Tech Center. After infiltrating the facility and fending off Chinese forces, VOLKNET learns Epsilon is targeting the Hokkaido Seismic Stabilizer and holding two Allied Comm Towers. Avoiding unnecessary conflict with the Chinese defenders, the Revolt liberates three mind-controlled Pacific Front outposts, recovers Future Tank X-0 and Alpha prototypes (plus 6 Jackal Racers), and captures the Comm Towers, forcing Epsilon HQ troops to flee.",
+      "aftermath": "Hacked Epsilon communications reveal the Allies have launched a massive assault on Epsilon HQ in Antarctica (Insomnia), forcing Yuri to accelerate activation of his global mind-control device. Unaffiliated Pacific Front troops join the Revolt and depart for the Bering Sea.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Tainted_Empire",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/The_Revolt_Arises"
+      ]
+    },
+    {
+      "order": 4,
+      "map_code": "FBEYOND",
+      "title": "Operation: The Great Beyond",
+      "conflict": "Mental Omega War (Foehn Origins 04)",
+      "date": "Three weeks after K.I. troops joined the Revolt, 1985",
+      "location": "Bering Sea",
+      "player_character": "VOLKNET (with an auxiliary VOLKNET subroutine controlling the partner base)",
+      "factions": {
+        "ally": [
+          "The Revolt (Chinese & Pacific Front forces, Rashidi, prototype Gharial/Tarchia/Diverbee/Harbinger/Jackal/Future Tank units)"
+        ],
+        "hostile": [
+          "PsiCorps & Epsilon Headquarters",
+          "Mind-controlled Russian forces"
+        ]
+      },
+      "objectives": [
+        "Clear and establish a secondary base on one of three islands while protecting Yunru, Rashidi, and the Nanocentrifuge.",
+        "Attempt to capture the Epsilon Rocket Launchpad to escape into space.",
+        "Destroy all Epsilon forces in the Bering Sea."
+      ],
+      "plot_summary": "The Revolt's main army repositions from Sakhalin to the Bering Sea, where Yunru lands in the Ironwing and meets Rashidi (who escaped Bissau after Obsidian Sands and witnessed the Allied Paradox Engine heading south). While Yunru and Rashidi research inside a Nanocentrifuge, VOLKNET and a subroutine clear an island forward base and attempt to seize an Epsilon Rocket Launchpad to escape Earth's atmosphere (above Yuri's mind control). Epsilon scuttles the launchpad—having anticipated the escape or finished lunar shuttle operations—so VOLKNET silences Dybbuk Hives (by destroying Mind Readers) and obliterates the Epsilon naval base with prototype Harbinger gunships.",
+      "aftermath": "With space escape blocked, the Revolt establishes its first Bering settlement and heads north to the 'second furthest place' from Antarctica: the last American stronghold at Point Hope, Alaska.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/The_Great_Beyond",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/The_Revolt_Arises"
+      ]
+    },
+    {
+      "order": 5,
+      "map_code": "FPOINT",
+      "title": "Operation: Vanishing Point",
+      "conflict": "Mental Omega War (Foehn Origins 05; concurrent with Hamartia & Babel)",
+      "date": "Two weeks after the Revolt's meeting with Rashidi at the Bering Sea, 1985",
+      "location": "Point Hope, Alaska",
+      "player_character": "VOLKNET (with subroutines)",
+      "factions": {
+        "ally": [
+          "The Revolt (first operational Knightframes & Lancers, last 4 Iron Dragons, prototype Mastodons/Gharials/Tarchias/Harbingers/Diverbees/Future Tanks)",
+          "Mind-controlled American garrison under General Carville (liberated)"
+        ],
+        "hostile": [
+          "Epsilon Army (garrison defending Point Hope)"
+        ]
+      },
+      "objectives": [
+        "Infiltrate rear Epsilon production facilities with Knightframes and Lancers.",
+        "Survive the Mental Omega Device's initial surge, regroup, and destroy the central Psychic Beacon to free American forces and the mind-controlled vanguard.",
+        "Contact the Allied expedition in Antarctica."
+      ],
+      "plot_summary": "An elite Knightframe and Lancer strike force penetrates the rear of Point Hope Fortress, only for a massive psychic surge—the initial activation of the Mental Omega Device in Babel—to overwhelm the Psychic Beacon and mind-control the vanguard, severing VOLKNET's battlefield link. Because VOLKNET is an AI immune to mind control, it regains contact, assesses that the Antarctic Tower is operating below full power (due to Hamartia), and launches a full-scale multi-front blitzkrieg using the last four Iron Dragons and Revolt prototypes. Destroying the Psychic Beacon frees both the vanguard and General Ben Carville's American holdouts. Using Carville's encrypted comms, the Revolt broadcasts a distress signal to Antarctica.",
+      "aftermath": "At the conclusion of Hamartia / ALLEND, Siegfried uses the old Chronosphere to teleport Tanya Adams, surviving Allied forces, and the Paradox Engine Wreckage to Point Hope, uniting all remnants against Epsilon.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Vanishing_Point",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/Alpha_and_Omega"
+      ]
+    },
+    {
+      "order": 6,
+      "map_code": "FREMNANT",
+      "title": "Operation: The Remnant",
+      "conflict": "Mental Omega War Finale (Foehn Origins 06)",
+      "date": "24 hours after the Paradox Engine chronoshift to Point Hope, 1985",
+      "location": "Point Hope, Alaska",
+      "player_character": "VOLKNET (with subroutines)",
+      "factions": {
+        "ally": [
+          "The Revolt + Allied Nations remnants (General Carville, Tanya, Yunru, Rashidi, Chinese/Pacific Front/American/Euro Alliance forces)"
+        ],
+        "hostile": [
+          "Epsilon Army",
+          "Mind-controlled American, Russian, and Latin Confederation forces"
+        ]
+      },
+      "objectives": [
+        "Protect the Paradox Engine Wreckage.",
+        "Deliver materials from Reclamation Bays via Heavy Kamaz transports to repair and overcharge the Engine's Time Freeze circuits.",
+        "Activate the overcharged Time Freeze."
+      ],
+      "plot_summary": "With the Mental Omega Device repaired and radiating escalating global mind-control waves, the combined remnants unify at Point Hope—even achieving on-demand production of both Allied and Soviet MCVs—while Yunru, Rashidi, and Revolt engineers work to repair the Paradox Engine Wreckage's intact Time Freeze circuitry to execute Siegfried's 'Foehn Theory'. Massive waves of mind-controlled Soviets, Americans, and Epsilon forces assault the fortress from all sides while increasingly powerful Mental Omega waves turn outer defenders and buildings. Using a single test Time Freeze only when critical, VOLKNET protects enough Reclamation Bays and Heavy Kamaz convoys to complete the overcharge just as the inner perimeter collapses.",
+      "aftermath": "Transitions directly into FOEEND (Foehn Origins Epilogue): Yunru activates the overcharged Time Freeze, isolating Point Hope and marking the end of the Mental Omega War.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/The_Remnant",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_War/Alpha_and_Omega"
+      ]
+    }
+  ],
+  "time_capsule": {
+    "map_code": "FCAPSULE",
+    "title": "Operation: Time Capsule",
+    "category": "Foehn Special Operation (released in Version 3.3.6, October 29, 2021)",
+    "dual_timeline_structure": {
+      "present_framing": {
+        "date": "1985 (Post-Mental Omega War / Third Interbellum, after The Remnant / FOEEND)",
+        "location": "The Foehn Council Seat, Last Bastion (Point Hope, Alaska)",
+        "plot": "With the Foehn Council Seat nearing completion and VOLKNET integrated into the Last Bastion, Council founders (Yunru, Rashidi, Tanya, General Carville) hold an information-sharing meeting before testing how to step outside the temporal barrier to recover Rashidi's neurotoxin supplies. VOLKNET simulates Yunru's 1983 memories. Afterward, Tanya questions Yunru's MIDAS detonation in Kashmir (Thread of Dread), Rashidi expresses guilt over aiding Yuri, and Carville urges the Council to focus forward. Comparing notes, the Council realizes the psychic powerhouse from Kashmir (Libra) was the key to Yuri's global mind control, uniting their resolve."
+      },
+      "yunru_flashback": {
+        "date": "1983 (Second Interbellum)",
+        "location": "Bamiyan Valley, Afghanistan",
+        "playable_force": "General Xiurong Wu's elite Feng Squad (Chinese commando team) + Yunru + freed Soviet and Allied POWs",
+        "hostiles": [
+          "PsiCorps (underground research bunker, Genequads, Beholders, Boss Brutes, Grinders, Viruses, Masterminds)",
+          "Scorpion Cell (surface camp)",
+          "Russia (surface base)"
+        ],
+        "plot": [
+          "While returning to Kashmir in 1983, Yunru's convoy is ambushed and she is imprisoned inside a secret underground PsiCorps laboratory in Bamiyan Valley. General Xiurong Wu dispatches Feng Squad to rescue her.",
+          "Inside the sealed underground complex, Yunru (temporarily unarmed) accesses Control Panels and uncovers PsiCorps's secret research: magnetic weapons, Dybbuk aircraft, Terminus/Rage gas, Bloaticks, Brutes, Genequads converting POWs, bomb-rigged slave miners, and Grinders. Feng Squad frees Chinese, Russian, and Allied prisoners and defends the Underground Lab while Yunru downloads critical intelligence, surviving waves of enhanced Boss Brutes.",
+          "Exiting to the surface, Yunru and Feng Squad are caught in a crossfire between Russian forces and Scorpion Cell. Reaching a forward Chinese outpost, Yunru re-equips her EMP Immobilizer and Earth Breaker, destroys a Soviet Tech Concrete Fortress, and breaks through the Russian base to safety across a bridge (which they blow behind them).",
+          "In the aftermath of the flashback, Scorpion Cell assassin Malver contacts Yunru, suspecting Yuri is using Cell fighters as bait and test subjects. Malver introduces Rashidi, initiating the secret Rashidi-Yunru alliance (and later Rashidi's transfer of the last MIDAS warhead to Yunru). However, when Yunru reports PsiCorps's betrayal to PRC leadership, Beijing ignores the existential threat and plots only to exploit Russian weakness to seize Comintern primacy—convincing Yunru to secretly form the Revolt."
+        ]
+      }
+    },
+    "source_urls": [
+      "https://moapyr.fandom.com/wiki/Time_Capsule",
+      "https://moapyr.fandom.com/wiki/Second_Interbellum",
+      "https://moapyr.fandom.com/wiki/Mental_Omega_War/Alpha_and_Omega"
+    ]
+  },
+  "foehn_epilogue": {
+    "map_code": "FOEEND",
+    "title": "Foehn Origins Epilogue (Post-The Remnant)",
+    "date": "1985 (End of Mental Omega War / Beginning of Third Interbellum)",
+    "location": "Point Hope, Alaska (The Last Bastion)",
+    "key_events": [
+      "As Epsilon and mind-controlled armies overwhelm Point Hope's inner perimeter and a stronger Mental Omega Device pulse approaches, Tanya urges Yunru to act and Yunru activates the Paradox Engine Wreckage's overcharged Time Freeze circuits.",
+      "Executing Albert Einstein and Siegfried's Foehn Theory, a blue temporal distortion wave freezes all attacking Epsilon forces in stasis and seals a wide zone around Point Hope out-of-sync with the space-time continuum—completely blocking the Mental Omega Device's global mind control and preventing outside intrusion.",
+      "Weeks later, the combined remnants—Tanya's Antarctic Allied survivors, General Carville's Point Hope Americans, Rashidi's Scorpion Cell defectors, and Yunru's loyal Chinese and Pacific Front forces—formally unite under the Foehn Council and adopt the name 'Foehn Revolt' in honor of the Foehn Theory.",
+      "Inside the time bubble, Point Hope's outer bases are rebuilt with Nanocentrifuges and joint technologies from multiple nations, culminating in the deployment of the first wholly original Foehn Mobile Construction Vehicle (MCV) in front of the Paradox Engine Wreckage.",
+      "Scientists warn that the temporal distortion is of uncertain duration and will eventually collapse, meaning the Revolt must race to complete its anti-Epsilon arsenal (leading to Haihead, Wings of Coronia, and Last Bastion) before hostilities resume. As Tanya laments being stuck in Alaska's cold, Yunru replies that 'warmer winds are yet to come.'"
+    ],
+    "source_urls": [
+      "https://moapyr.fandom.com/wiki/The_Remnant",
+      "https://moapyr.fandom.com/wiki/Foehn_Theory",
+      "https://moapyr.fandom.com/wiki/Third_Interbellum",
+      "https://moapyr.fandom.com/wiki/Mental_Omega_War/Alpha_and_Omega"
+    ]
+  }
+}

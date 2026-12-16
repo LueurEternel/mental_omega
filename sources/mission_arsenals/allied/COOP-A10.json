@@ -1,0 +1,6739 @@
+{
+  "mission_id": "COOP-A10",
+  "category": "coop",
+  "scenario": "coop_abalance.map",
+  "resolved_from": "MapsMO\\Cooperative\\coop_abalance.map",
+  "basic_name": "Allies: Balance of Power",
+  "player_house": "<Player @ A>/<Player @ B>",
+  "houses": [
+    {
+      "house_name": "<Player @ A>",
+      "country": "Europeans",
+      "parent_country": null,
+      "side": "GDI",
+      "side_label": "Allied",
+      "name_en": "Euro Alliance",
+      "name_zh": "欧洲联盟",
+      "player_control": true,
+      "color": null,
+      "allies": [
+        "<Player @ A>",
+        "<Player @ B>"
+      ],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 0,
+      "teamtypes_count": 21,
+      "active_on_map": true
+    },
+    {
+      "house_name": "<Player @ B>",
+      "country": "Europeans",
+      "parent_country": null,
+      "side": "GDI",
+      "side_label": "Allied",
+      "name_en": "Euro Alliance",
+      "name_zh": "欧洲联盟",
+      "player_control": true,
+      "color": null,
+      "allies": [
+        "<Player @ A>",
+        "<Player @ B>"
+      ],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 0,
+      "teamtypes_count": 13,
+      "active_on_map": true
+    },
+    {
+      "house_name": "<Player @ C>",
+      "country": "USSR",
+      "parent_country": null,
+      "side": "Nod",
+      "side_label": "Soviet",
+      "name_en": "Russia",
+      "name_zh": "苏维埃俄罗斯",
+      "player_control": false,
+      "color": null,
+      "allies": [
+        "<Player @ C>",
+        "<Player @ D>"
+      ],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 0,
+      "teamtypes_count": 66,
+      "active_on_map": true
+    },
+    {
+      "house_name": "<Player @ D>",
+      "country": "Latin",
+      "parent_country": null,
+      "side": "Nod",
+      "side_label": "Soviet",
+      "name_en": "Confederation",
+      "name_zh": "拉丁同盟",
+      "player_control": false,
+      "color": null,
+      "allies": [
+        "<Player @ C>",
+        "<Player @ D>"
+      ],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 0,
+      "teamtypes_count": 16,
+      "active_on_map": true
+    },
+    {
+      "house_name": "Neutral",
+      "country": "Neutral",
+      "parent_country": null,
+      "side": "Civilian",
+      "side_label": "Civilian",
+      "name_en": "Civilian",
+      "name_zh": "平民",
+      "player_control": false,
+      "color": null,
+      "allies": [],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 1307,
+      "teamtypes_count": 6,
+      "active_on_map": true
+    },
+    {
+      "house_name": "Special",
+      "country": "Special",
+      "parent_country": null,
+      "side": "Mutant",
+      "side_label": "Mutant",
+      "name_en": "JP",
+      "name_zh": "治安官",
+      "player_control": false,
+      "color": null,
+      "allies": [],
+      "tech_level": null,
+      "node_count": 0,
+      "placed_objects_count": 40,
+      "teamtypes_count": 0,
+      "active_on_map": true
+    }
+  ],
+  "units": [
+    {
+      "id": "JTNK",
+      "name_en": "Jaguar Battle Tank",
+      "name_zh": "捷豹战斗坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 25,
+      "in_taskforces": true,
+      "count_in_taskforces": 6,
+      "primary_weapon": "120mmJaguar",
+      "secondary_weapon": null,
+      "elite_primary": "120mmJaguarE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "MTNK",
+      "name_en": "Cavalier Medium Tank",
+      "name_zh": "骑士中型坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 13,
+      "in_taskforces": true,
+      "count_in_taskforces": 3,
+      "primary_weapon": "105mmR",
+      "secondary_weapon": null,
+      "elite_primary": "105mmRE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "HTK",
+      "name_en": "Halftrack",
+      "name_zh": "半履带车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 9,
+      "in_taskforces": true,
+      "count_in_taskforces": 4,
+      "primary_weapon": "HalftrackGun",
+      "secondary_weapon": "FlakTrackAAGun",
+      "elite_primary": "HalftrackGunE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "PICK",
+      "name_en": "Pickup Truck",
+      "name_zh": "皮卡货车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TRUCKA",
+      "name_en": "Truck (Empty)",
+      "name_zh": "卡车（空）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 13,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "AMC",
+      "name_en": "Archon AMC",
+      "name_zh": "执政官装甲步兵车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": true,
+      "count_in_taskforces": 5,
+      "primary_weapon": "HoverMissile",
+      "secondary_weapon": null,
+      "elite_primary": "HoverMissileE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CMIN",
+      "name_en": "Chrono Miner",
+      "name_zh": "超时空采矿车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Support",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "AHMV",
+      "name_en": "Airborne Humvee",
+      "name_zh": "武装悍马车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "HumveeGun",
+      "secondary_weapon": null,
+      "elite_primary": "HumveeGunE",
+      "owner_hints": [
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "BOREK",
+      "name_en": "Borillo",
+      "name_zh": "破坏神载具",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": true,
+      "count_in_taskforces": 7,
+      "primary_weapon": "BorilloFlamethrower",
+      "secondary_weapon": null,
+      "elite_primary": "BorilloFlamethrowerE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "HCRUIS",
+      "name_en": "Trident Battleship",
+      "name_zh": "三叉戟战列舰",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": null,
+      "secondary_weapon": "CruiserCannonB",
+      "elite_primary": "CruiserCannonAE",
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SWLF",
+      "name_en": "Seawolf Gunboat",
+      "name_zh": "海狼炮艇",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "SeawolfCannon",
+      "secondary_weapon": "SeawolfAAGun",
+      "elite_primary": "SeawolfCannonE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "DRED",
+      "name_en": "Kuznetsov Dreadnought",
+      "name_zh": "库兹涅佐夫无畏舰",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Support",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "DredLauncher",
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SPGRE",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 10,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "BEETL",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "DDBX",
+      "name_en": "Double Decker Bus",
+      "name_zh": "双层巴士",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "REDR12",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 8,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CAR",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SUVB",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "PRS",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "HTNK",
+      "name_en": "Rhino Heavy Tank",
+      "name_zh": "犀牛重型坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 28,
+      "in_taskforces": true,
+      "count_in_taskforces": 34,
+      "primary_weapon": "120mm",
+      "secondary_weapon": "Super120mm",
+      "elite_primary": "120mmE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SCAR",
+      "name_en": "Tigr APC",
+      "name_zh": "猛虎装甲运输车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 21,
+      "in_taskforces": true,
+      "count_in_taskforces": 12,
+      "primary_weapon": "HalftrackGunX",
+      "secondary_weapon": "FlakTrackAAGun",
+      "elite_primary": "HalftrackGunXE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SUV",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "WZHDL",
+      "name_en": "Delivery Truck",
+      "name_zh": "运输卡车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "PTRUCK",
+      "name_en": "Pickup Truck",
+      "name_zh": "皮卡货车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "PRSA",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TAXI2",
+      "name_en": "Taxi",
+      "name_zh": "出租车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CONA",
+      "name_en": "Excavator",
+      "name_zh": "挖掘机",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SUVW",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "BUS",
+      "name_en": "School Bus",
+      "name_zh": "校车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "JEEP",
+      "name_en": "Jeep",
+      "name_zh": "吉普车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TTNK",
+      "name_en": "Tesla Cruiser",
+      "name_zh": "磁能巡航坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "TankBolt",
+      "secondary_weapon": null,
+      "elite_primary": "TankBoltE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "YCAB",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "STANG",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TRASH",
+      "name_en": "Garbage Truck",
+      "name_zh": "垃圾车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TAXI",
+      "name_en": "Taxi",
+      "name_zh": "出租车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TRUCKB",
+      "name_en": "Truck (Loaded)",
+      "name_zh": "卡车（载货）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "WINI",
+      "name_en": "Campervan",
+      "name_zh": "露营车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "LIMO",
+      "name_en": "Limousine",
+      "name_zh": "豪华轿车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "MAMM",
+      "name_en": "Apocalypse Tank",
+      "name_zh": "天启坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "120mmx",
+      "secondary_weapon": "ApocMissile",
+      "elite_primary": "120mmxE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "V3",
+      "name_en": "Scud Launcher",
+      "name_zh": "飞毛腿导弹发射车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "V3Launcher",
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "MGTK",
+      "name_en": "Mirage Tank",
+      "name_zh": "幻影坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "MirageGun",
+      "secondary_weapon": null,
+      "elite_primary": "MirageGunE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "EUROC",
+      "name_en": "Automobile",
+      "name_zh": "汽车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Transport",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "TUG",
+      "name_en": "Tug Boat",
+      "name_zh": "拖船",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Support",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "BURA",
+      "name_en": "Buratino",
+      "name_zh": "布拉提诺火箭车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "BuratinoStrike",
+      "secondary_weapon": null,
+      "elite_primary": "BuratinoStrikeE",
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "DMCV",
+      "name_en": "Dummy Base Unit",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Support",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "ABRM",
+      "name_en": "Abrams Tank",
+      "name_zh": "艾布拉姆斯坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "145mm",
+      "secondary_weapon": "AbramsLaser",
+      "elite_primary": "145mmE",
+      "owner_hints": [
+        "<Player @ B> (Euro Alliance)"
+      ]
+    },
+    {
+      "id": "WOLF",
+      "name_en": "Wolfhound",
+      "name_zh": "猎狼犬直升机",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AirPower",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "WolfStrike",
+      "secondary_weapon": "WolfCannon",
+      "elite_primary": "WolfStrikeE",
+      "owner_hints": [
+        "<Player @ C> (Russia)"
+      ]
+    },
+    {
+      "id": "BGGY",
+      "name_en": "Bomb Buggy",
+      "name_zh": "自爆吉普车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "Demobomb",
+      "secondary_weapon": null,
+      "elite_primary": "DemobombE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "SCHP",
+      "name_en": "Vulture",
+      "name_zh": "劫掠者武装直升机",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AirPower",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "VultureCannon",
+      "secondary_weapon": "VultureBombs",
+      "elite_primary": "VultureCannonE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "APOC",
+      "name_en": "Catastrophe Tank",
+      "name_zh": "灾厄坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "CatastropheGren",
+      "secondary_weapon": "MammothTusk",
+      "elite_primary": "CatastropheGrenE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "SREF",
+      "name_en": "Prism Tank",
+      "name_zh": "光棱坦克",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "AFV",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)"
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "id": "CABARR02",
+      "name_en": "Hedgehog",
+      "name_zh": "拒马",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 43,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABARR01",
+      "name_en": "Hedgehog",
+      "name_zh": "拒马",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 40,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC05",
+      "name_en": "Pipes",
+      "name_zh": "管道",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 37,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NALASR",
+      "name_en": "Sentry Gun",
+      "name_zh": "哨戒机炮",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 31,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "Vulcan",
+      "secondary_weapon": null,
+      "elite_primary": "VulcanE",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NASPOT",
+      "name_en": "Watch Tower",
+      "name_zh": "哨塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 26,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK05",
+      "name_en": "Bench",
+      "name_zh": "长椅",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 25,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK06",
+      "name_en": "Bench",
+      "name_zh": "长椅",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 25,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC03",
+      "name_en": "Dumpster",
+      "name_zh": "子母垃圾车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 23,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC04",
+      "name_en": "Mailbox",
+      "name_zh": "邮筒",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 18,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAARMY03",
+      "name_en": "Army Tent",
+      "name_zh": "军队营帐",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 17,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK01",
+      "name_en": "Bench",
+      "name_zh": "长椅",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 17,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "TESLA",
+      "name_en": "Tesla Coil",
+      "name_zh": "磁暴线圈",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 17,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "CoilBolt",
+      "secondary_weapon": "OPCoilBolt",
+      "elite_primary": "CoilBoltE",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAFRMB",
+      "name_en": "Outhouse",
+      "name_zh": "移动式厕所",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 16,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC02",
+      "name_en": "Barrel",
+      "name_zh": "油桶",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 14,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK04",
+      "name_en": "Bench",
+      "name_zh": "长椅",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 14,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARS07",
+      "name_en": "Phone Booth",
+      "name_zh": "电话亭",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 14,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAURB02",
+      "name_en": "Fire Hydrant",
+      "name_zh": "消防栓",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 14,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAPOWR",
+      "name_en": "Tesla Reactor",
+      "name_zh": "磁能反应炉",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 14,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAFLAK",
+      "name_en": "Flak Cannon",
+      "name_zh": "高射炮",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 13,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "FlakFake",
+      "secondary_weapon": "FlakWeapon",
+      "elite_primary": "FlakFake",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAARMY02",
+      "name_en": "Army Tent",
+      "name_zh": "军队营帐",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC02B",
+      "name_en": "Barrel",
+      "name_zh": "油桶",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC06",
+      "name_en": "Scud Ammunition",
+      "name_zh": "飞毛腿导弹架",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC01",
+      "name_en": "Mr. Yummy's Hot Dogs!",
+      "name_zh": "美又美热狗摊！　",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 10,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC11",
+      "name_en": "Tires",
+      "name_zh": "轮胎",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 9,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK02",
+      "name_en": "Swing Set",
+      "name_zh": "秋千",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 9,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAURB01",
+      "name_en": "Telephone Booth",
+      "name_zh": "电话亭",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 9,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CALGHT01",
+      "name_en": "Worklight",
+      "name_zh": "工作灯",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 8,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARUFGL",
+      "name_en": "Russia Flag",
+      "name_zh": "苏俄旗帜",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 8,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC06",
+      "name_en": "Camp Fire",
+      "name_zh": "营火",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPICN01",
+      "name_en": "Picnic Table",
+      "name_zh": "野餐桌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPICN02",
+      "name_en": "Picnic Table",
+      "name_zh": "野餐桌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAPILL",
+      "name_en": "Pillbox",
+      "name_zh": "机枪碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 7,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "Vulcan2",
+      "secondary_weapon": null,
+      "elite_primary": "Vulcan2E",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABUS02",
+      "name_en": "Bus Stop",
+      "name_zh": "公交站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMISC01",
+      "name_en": "Barrels",
+      "name_zh": "油桶",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARK03",
+      "name_en": "Merry-Go-Round",
+      "name_zh": "旋转盘",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARUS08",
+      "name_en": "GUM Corner",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASCRG01",
+      "name_en": "Container",
+      "name_zh": "集装箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASCRG02",
+      "name_en": "Container",
+      "name_zh": "集装箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABHUT",
+      "name_en": "Bridge Repair Hut",
+      "name_zh": "桥梁维修小屋",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABUS01",
+      "name_en": "Bus Stop",
+      "name_zh": "公交站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CALCFGL",
+      "name_en": "Confederation Flag",
+      "name_zh": "拉丁同盟旗帜",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC04",
+      "name_en": "Towels",
+      "name_zh": "浴巾",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY17",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY18",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTAT06",
+      "name_en": "Statue",
+      "name_zh": "雕塑",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTRT05",
+      "name_en": "Bus Stop",
+      "name_zh": "公交站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GASNPR",
+      "name_en": "Watch Tower",
+      "name_zh": "哨塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAHAND",
+      "name_en": "Soviet Barracks",
+      "name_zh": "苏联兵营",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAARMY04",
+      "name_en": "Army Tent",
+      "name_zh": "军队营帐",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAFRFGL",
+      "name_en": "French Flag",
+      "name_zh": "法国旗帜",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAGARD01",
+      "name_en": "Guard Shack",
+      "name_zh": "警戒哨",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY11",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY12",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY16",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANWY09",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAOILD",
+      "name_en": "Tech Oil Derrick",
+      "name_zh": "科技钻油井",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARODS02",
+      "name_en": "Steel Rods",
+      "name_zh": "钢管",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAURB03",
+      "name_en": "Spotlight",
+      "name_zh": "聚光灯",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CUTARGET",
+      "name_en": "Practice Target",
+      "name_zh": "练习靶",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAGATE_A",
+      "name_en": "Gate",
+      "name_zh": "闸门",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAPOWR",
+      "name_en": "Power Plant",
+      "name_zh": "发电厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": [
+        {
+          "id": "GAPOWRUP",
+          "name_en": "Power Plant Upgrade: Power Turbine",
+          "name_zh": "发电厂升级：动力涡轮"
+        }
+      ]
+    },
+    {
+      "id": "NABNKR",
+      "name_en": "Battle Bunker",
+      "name_zh": "战斗碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAHOSP",
+      "name_en": "Medic Bunker",
+      "name_zh": "医疗碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NEGLAMPBIG",
+      "name_en": "Negative White Light Post Big",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "SNONITLAMP",
+      "name_en": "Snow Night Light Post",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "AMMOCRAT",
+      "name_en": "Ammo Crates",
+      "name_zh": "弹药箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAEURO05",
+      "name_en": "Statue of Priest",
+      "name_zh": "牧师雕像",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMIAM04",
+      "name_en": "Lifeguard",
+      "name_zh": "救生员休息亭",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC05",
+      "name_en": "Towels",
+      "name_zh": "浴巾",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC08",
+      "name_en": "Hut",
+      "name_zh": "小屋",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY06",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY07",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY10",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY15",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANWY24",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANWY25",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARUS11",
+      "name_en": "GUM Wall EW",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASIN03E",
+      "name_en": "Construction Sign",
+      "name_zh": "施工标识",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASIN03S",
+      "name_en": "Construction Sign",
+      "name_zh": "施工标识",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTAT04",
+      "name_en": "Statue",
+      "name_zh": "雕塑",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTEI",
+      "name_en": "Classics Billboard",
+      "name_zh": "经典老作广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAWOODS",
+      "name_en": "Wooden Boards",
+      "name_zh": "木板",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAGUN",
+      "name_en": "Gun Turret",
+      "name_zh": "定点炮台",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "TurretGun",
+      "secondary_weapon": null,
+      "elite_primary": "TurretGunE",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NASAM",
+      "name_en": "Patriot Missiles",
+      "name_zh": "爱国者防空导弹",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "FakeEye",
+      "secondary_weapon": "RedEye2",
+      "elite_primary": "FakeEye",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAAFLG",
+      "name_en": "Allied Flag",
+      "name_zh": "盟军旗帜",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAARMY01",
+      "name_en": "Army Tents",
+      "name_zh": "军队营帐",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABUNK02",
+      "name_en": "Tech Concrete Bunker",
+      "name_zh": "科技混凝土碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CACARG1",
+      "name_en": "Container",
+      "name_zh": "集装箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CACARG2",
+      "name_en": "Container",
+      "name_zh": "集装箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CADOME",
+      "name_en": "Radar Dome",
+      "name_zh": "雷达球",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAEAFLG",
+      "name_en": "Euro Alliance Flag",
+      "name_zh": "欧洲联盟旗帜",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAFARM02",
+      "name_en": "Farm Silo",
+      "name_zh": "农庄贮槽",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAGARD",
+      "name_en": "Guard Tower",
+      "name_zh": "守卫塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAGARD02",
+      "name_en": "Guard Shack",
+      "name_zh": "警戒哨",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHSE02",
+      "name_en": "House",
+      "name_zh": "房子",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMIKU",
+      "name_en": "World Beyond Billboard",
+      "name_zh": "World Beyond 广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMOV02",
+      "name_en": "Concession Stand",
+      "name_zh": "停车场商店",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC02",
+      "name_en": "Umbrellas",
+      "name_zh": "伞",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC03",
+      "name_en": "Umbrellas",
+      "name_zh": "伞",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC09",
+      "name_en": "Hut",
+      "name_zh": "小屋",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY08",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY20",
+      "name_en": "Warehouse",
+      "name_zh": "仓库",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARSIN02",
+      "name_en": "Radiation Sign B",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARUS10",
+      "name_en": "GUM Wall NS",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASANF16",
+      "name_en": "Lighthouse",
+      "name_zh": "灯塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASHGIVE",
+      "name_en": "Dummy Cash Give",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTAT01",
+      "name_en": "Statue",
+      "name_zh": "雕塑",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTAT05",
+      "name_en": "Statue",
+      "name_zh": "雕塑",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTEI2",
+      "name_en": "Classics Billboard",
+      "name_zh": "经典老作广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASUPLA",
+      "name_en": "Supplies",
+      "name_zh": "补给",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATENT02",
+      "name_en": "Tent",
+      "name_zh": "帐篷",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATENT03",
+      "name_en": "Tent",
+      "name_zh": "帐篷",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAWATR",
+      "name_en": "Water Tower",
+      "name_zh": "水塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAWIND",
+      "name_en": "Windmill",
+      "name_zh": "风车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NABNKRR",
+      "name_en": "Battle Bunker",
+      "name_zh": "战斗碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAGATE_A",
+      "name_en": "Gate NS",
+      "name_zh": "闸门（南北方向）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NANRCT",
+      "name_en": "Nuclear Reactor",
+      "name_zh": "核子反应炉",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "NuclearPathWeapon",
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": [
+        {
+          "id": "NANRCTUP",
+          "name_en": "Nuclear Converter",
+          "name_zh": "核能转换器"
+        }
+      ]
+    },
+    {
+      "id": "NAPRIS",
+      "name_en": "Field Bureau",
+      "name_zh": "战地情报局",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "InstantShelterSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "NARADR",
+      "name_en": "Radar Dish",
+      "name_zh": "雷达站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "SpyPlaneSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "NAREFN",
+      "name_en": "Soviet Ore Refinery",
+      "name_zh": "苏联矿石精炼厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAWEAP",
+      "name_en": "Soviet War Factory",
+      "name_zh": "苏联战争工厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "RepairDroneSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "NAYARD",
+      "name_en": "Soviet Naval Shipyard",
+      "name_zh": "苏联海军船坞",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "NavalMineSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "CABUBB",
+      "name_en": "Barrels",
+      "name_zh": "水箱",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CABUNK04",
+      "name_en": "Tech Concrete Bunker",
+      "name_zh": "科技混凝土碉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CACHIG02",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CACHUT",
+      "name_en": "Checkpoint",
+      "name_zh": "检查点",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CADFLY",
+      "name_en": "Dragonfly",
+      "name_zh": "蜻蜓雕像",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CADTBG2",
+      "name_en": "Expansion Pack Billboard",
+      "name_zh": "扩展包广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAFARM01",
+      "name_en": "Farm",
+      "name_zh": "农庄",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAGAS01",
+      "name_en": "Gas Station",
+      "name_zh": "加油站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHMG",
+      "name_en": "Tech HMG Tower",
+      "name_zh": "科技重机枪塔",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "HMGWeapon",
+      "secondary_weapon": null,
+      "elite_primary": "HMGWeaponE",
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHSE01",
+      "name_en": "House",
+      "name_zh": "房子",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHSE03",
+      "name_en": "House",
+      "name_zh": "房子",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHSE05",
+      "name_en": "Mobile Home",
+      "name_zh": "活动住房",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAHSE06",
+      "name_en": "Mobile Home",
+      "name_zh": "活动住房",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CALA09",
+      "name_en": "Convenience Store",
+      "name_zh": "便利商店",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CALA10",
+      "name_en": "Westwood Billboard",
+      "name_zh": "Westwood 广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CALB10",
+      "name_en": "All Your Base Are Belong To Us",
+      "name_zh": "你家被偷了 ！广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAMSC07",
+      "name_en": "Hut",
+      "name_zh": "小屋",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY13",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANEWY21",
+      "name_en": "Warehouse",
+      "name_zh": "仓库",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANRCT",
+      "name_en": "Tech Nuclear Plant",
+      "name_zh": "科技核电站",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANWY23",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CANWY26",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARS04",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARS05",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPARS06",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPIPE",
+      "name_en": "Concrete Pipes",
+      "name_zh": "混凝土管道",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAPLF01",
+      "name_en": "Train Platform",
+      "name_zh": "火车站台",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARODS01",
+      "name_en": "Steel Rods",
+      "name_zh": "钢管",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARSIN01",
+      "name_en": "Radiation Sign A",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CARUS09",
+      "name_en": "GUM Middle",
+      "name_zh": null,
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASANF17",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASHIP01",
+      "name_en": "Shipwreck",
+      "name_zh": "舰船残骸",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASHIP02",
+      "name_en": "Shipwreck",
+      "name_zh": "舰船残骸",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTAT07",
+      "name_en": "Statue",
+      "name_zh": "雕塑",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASTOR",
+      "name_en": "Storage",
+      "name_zh": "贮存室",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CASYDN02",
+      "name_en": "McRoo Burger",
+      "name_zh": "麦克鲁汉堡",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATENT06",
+      "name_en": "Tent",
+      "name_zh": "帐篷",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATEXS07",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATEXS08",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CATEXS08B",
+      "name_en": "Building",
+      "name_zh": "建筑物",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "CAWASH18",
+      "name_en": "Fountain",
+      "name_zh": "喷泉",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "DBMOV",
+      "name_en": "Darker than Black Sign",
+      "name_zh": "黑之契约者LOGO广告牌",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GADEPO",
+      "name_en": "Arsenal Depot",
+      "name_zh": "军械库",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAGATE_C",
+      "name_en": "Gate NS",
+      "name_zh": "闸门（南北方向）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAGATE_D",
+      "name_en": "Gate EW",
+      "name_zh": "闸门（东西方向）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAPILE",
+      "name_en": "Allied Barracks",
+      "name_zh": "盟军兵营",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GAREFN",
+      "name_en": "Allied Ore Refinery",
+      "name_zh": "盟军矿石精炼厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "GASCEA",
+      "name_en": "Shield Command",
+      "name_zh": "防御指挥部",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "ForceShieldSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "GAWEAP",
+      "name_en": "Allied War Factory",
+      "name_zh": "盟军战争工厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAAIR",
+      "name_en": "Soviet Airbase",
+      "name_zh": "苏联空军基地",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NACNST",
+      "name_en": "Soviet Construction Yard",
+      "name_zh": "苏联建造场",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NADRON",
+      "name_en": "Repair Crane",
+      "name_zh": "维修起重机",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "CraneWeapon",
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "CraneSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "NAGATE_B",
+      "name_en": "Gate EW",
+      "name_zh": "闸门（东西方向）",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    },
+    {
+      "id": "NAINDP",
+      "name_en": "Industrial Plant",
+      "name_zh": "工业工厂",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": "GearChangeSpecial",
+      "upgrades": []
+    },
+    {
+      "id": "NATECHR",
+      "name_en": "Palace",
+      "name_zh": "宫殿",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": null,
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ],
+      "script_build_count": 0,
+      "superweapon": null,
+      "upgrades": []
+    }
+  ],
+  "infantry": [
+    {
+      "id": "E2",
+      "name_en": "Conscript",
+      "name_zh": "动员兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 50,
+      "in_taskforces": true,
+      "count_in_taskforces": 102,
+      "primary_weapon": "M1Carbine",
+      "secondary_weapon": null,
+      "elite_primary": "M1CarbineE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)",
+        "Neutral",
+        "Special"
+      ]
+    },
+    {
+      "id": "FLAKT",
+      "name_en": "Flak Trooper",
+      "name_zh": "防空步兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 32,
+      "in_taskforces": true,
+      "count_in_taskforces": 39,
+      "primary_weapon": "FlakGuyGun",
+      "secondary_weapon": "FlakGuyAAGun",
+      "elite_primary": "FlakGuyGunE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)",
+        "Neutral",
+        "Special"
+      ]
+    },
+    {
+      "id": "SHK",
+      "name_en": "Tesla Trooper",
+      "name_zh": "磁暴步兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 9,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "ElectricBolt",
+      "secondary_weapon": "AssaultBolt",
+      "elite_primary": "ElectricBoltE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "E1",
+      "name_en": "GI",
+      "name_zh": "盟军大兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 15,
+      "in_taskforces": true,
+      "count_in_taskforces": 22,
+      "primary_weapon": "M60",
+      "secondary_weapon": "Para",
+      "elite_primary": "M60E",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "ENFO",
+      "name_en": "Siege Cadre",
+      "name_zh": "光棱攻城兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": true,
+      "count_in_taskforces": 17,
+      "primary_weapon": "EnforcerGun",
+      "secondary_weapon": "EnforcerGun2",
+      "elite_primary": "EnforcerGunE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "FLAMER",
+      "name_en": "Pyro",
+      "name_zh": "喷火工兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": true,
+      "count_in_taskforces": 8,
+      "primary_weapon": "Flamethrower",
+      "secondary_weapon": "Flamethrower2",
+      "elite_primary": "FlamethrowerE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)",
+        "Neutral",
+        "Special"
+      ]
+    },
+    {
+      "id": "SENGINEER",
+      "name_en": "Soviet Engineer",
+      "name_zh": "苏联工程师",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVSTM",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVSFM",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIV1",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SHOCK",
+      "name_en": "Shock Trooper",
+      "name_zh": "闪流步兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 11,
+      "in_taskforces": true,
+      "count_in_taskforces": 19,
+      "primary_weapon": "ShockBolt",
+      "secondary_weapon": "AssaultBolt",
+      "elite_primary": "ShockBoltE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "DOG",
+      "name_en": "Soviet Attack Dog",
+      "name_zh": "苏联军犬",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 8,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "DogBite",
+      "secondary_weapon": "VirtualScanner",
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ]
+    },
+    {
+      "id": "CIVX2",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVX6",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 5,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVC",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Special"
+      ]
+    },
+    {
+      "id": "CIVX3",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 6,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVX7",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVX5",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 4,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVX1",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVSF",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVA",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIV4",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIV2",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "GGI",
+      "name_en": "Guardian GI",
+      "name_zh": "守卫大兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 12,
+      "in_taskforces": true,
+      "count_in_taskforces": 20,
+      "primary_weapon": "MissileLauncher",
+      "secondary_weapon": "MissileLauncherDep",
+      "elite_primary": "MissileLauncherE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "SNIPE",
+      "name_en": "Sniper",
+      "name_zh": "狙击手",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": true,
+      "count_in_taskforces": 6,
+      "primary_weapon": "AWP",
+      "secondary_weapon": "AWP2",
+      "elite_primary": "AWPE",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "ENGINEER",
+      "name_en": "Allied Engineer",
+      "name_zh": "盟军工程师",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 3,
+      "in_taskforces": true,
+      "count_in_taskforces": 4,
+      "primary_weapon": "DefuseKit",
+      "secondary_weapon": "EngineerScanner",
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "<Player @ B> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "DESO",
+      "name_en": "Desolator",
+      "name_zh": "辐射工兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": "RadBeamWeapon",
+      "secondary_weapon": "RadEruptionWeapon",
+      "elite_primary": "RadBeamWeaponE",
+      "owner_hints": [
+        "Neutral",
+        "Special"
+      ]
+    },
+    {
+      "id": "AMEDIC",
+      "name_en": "Field Medic",
+      "name_zh": "军医",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "Heal",
+      "secondary_weapon": "Heal2",
+      "elite_primary": null,
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "MOTOR",
+      "name_en": "Mortar Quad",
+      "name_zh": "火炮机车",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 8,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "QuadMortar",
+      "secondary_weapon": "QuadMortar2",
+      "elite_primary": "QuadMortarE",
+      "owner_hints": [
+        "<Player @ D> (Confederation)",
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVBF",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 2,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVBTM",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "CIVBFM",
+      "name_en": "Civilian",
+      "name_zh": "市民",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Civilian",
+      "is_hero": false,
+      "count_on_map": 1,
+      "in_taskforces": false,
+      "count_in_taskforces": 0,
+      "primary_weapon": null,
+      "secondary_weapon": null,
+      "elite_primary": null,
+      "owner_hints": [
+        "Neutral"
+      ]
+    },
+    {
+      "id": "INIT",
+      "name_en": "Conscript",
+      "name_zh": "动员兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 8,
+      "primary_weapon": "M1Carbine",
+      "secondary_weapon": null,
+      "elite_primary": "M1CarbineE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "HARP",
+      "name_en": "Flak Trooper",
+      "name_zh": "防空步兵",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 6,
+      "primary_weapon": "FlakGuyGun",
+      "secondary_weapon": "FlakGuyAAGun",
+      "elite_primary": "FlakGuyGunE",
+      "owner_hints": [
+        "<Player @ C> (Russia)",
+        "<Player @ D> (Confederation)"
+      ]
+    },
+    {
+      "id": "IVAN",
+      "name_en": "Crazy Ivan",
+      "name_zh": "疯狂伊文",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 1,
+      "primary_weapon": "IvanBomber",
+      "secondary_weapon": null,
+      "elite_primary": "IvanBomberE",
+      "owner_hints": [
+        "<Player @ C> (Russia)"
+      ]
+    },
+    {
+      "id": "RIOT",
+      "name_en": "Riot Trooper",
+      "name_zh": "镇暴部队",
+      "desc_en": null,
+      "desc_zh": null,
+      "category": "Soldier",
+      "is_hero": false,
+      "count_on_map": 0,
+      "in_taskforces": true,
+      "count_in_taskforces": 2,
+      "primary_weapon": "RiotGun",
+      "secondary_weapon": "RiotGrenade",
+      "elite_primary": "RiotGun",
+      "owner_hints": [
+        "<Player @ A> (Euro Alliance)"
+      ]
+    }
+  ],
+  "aircraft": [],
+  "heroes": [],
+  "notable_weapons_and_superweapons": {
+    "superweapons": [
+      {
+        "id": "CraneSpecial",
+        "name_en": "Repair Crane",
+        "name_zh": "维修起重机",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "EMPulse",
+        "recharge_time": 0.1,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NADRON"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "ForceShieldSpecial",
+        "name_en": "Force Shield",
+        "name_zh": "力场护盾",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "ForceShield",
+        "recharge_time": 6,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "GASCEA"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "GearChangeSpecial",
+        "name_en": "Gear Change\nBonus +$3000",
+        "name_zh": "工厂停产维护\n资金增加$3000",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "HunterSeeker",
+        "recharge_time": 7.5,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NAINDP"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "InstantShelterSpecial",
+        "name_en": "Instant Shelter",
+        "name_zh": "应急碉堡",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "UnitDelivery",
+        "recharge_time": 5.5,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NAPRIS"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "NavalMineSpecial",
+        "name_en": "Naval Mine",
+        "name_zh": "水雷",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "UnitDelivery",
+        "recharge_time": 3.5,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NAYARD"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "RepairDroneSpecial",
+        "name_en": "Repair Drone",
+        "name_zh": "维修无人机",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "AmerParaDrop",
+        "recharge_time": 4,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NAWEAP"
+        ],
+        "trigger_actions": []
+      },
+      {
+        "id": "SpyPlaneSpecial",
+        "name_en": "Spy Plane",
+        "name_zh": "侦察机",
+        "desc_en": null,
+        "desc_zh": null,
+        "type": "SpyPlane",
+        "recharge_time": 4,
+        "sources": [
+          "structure"
+        ],
+        "granted_by_structures": [
+          "NARADR"
+        ],
+        "trigger_actions": []
+      }
+    ],
+    "tech_actions": [
+      {
+        "id": "ENFO",
+        "name_en": "Siege Cadre",
+        "name_zh": "光棱攻城兵",
+        "action_type": 106,
+        "action_label": "enable_techno",
+        "trigger_name": "[Ob2]ENFO_Trainable"
+      },
+      {
+        "id": "ENFO",
+        "name_en": "Siege Cadre",
+        "name_zh": "光棱攻城兵",
+        "action_type": 115,
+        "action_label": "disable_or_toggle_techno",
+        "trigger_name": "[Ob2]ENFO_Trainable_2"
+      }
+    ],
+    "notable_weapons": [
+      {
+        "weapon_id": "AssaultBolt",
+        "used_by": [
+          {
+            "id": "SHK",
+            "name_en": "Tesla Trooper",
+            "name_zh": "磁暴步兵"
+          },
+          {
+            "id": "SHOCK",
+            "name_en": "Shock Trooper",
+            "name_zh": "闪流步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakGuyAAGun",
+        "used_by": [
+          {
+            "id": "FLAKT",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          },
+          {
+            "id": "HARP",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakGuyGun",
+        "used_by": [
+          {
+            "id": "FLAKT",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          },
+          {
+            "id": "HARP",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakGuyGunE",
+        "used_by": [
+          {
+            "id": "FLAKT",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          },
+          {
+            "id": "HARP",
+            "name_en": "Flak Trooper",
+            "name_zh": "防空步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakTrackAAGun",
+        "used_by": [
+          {
+            "id": "HTK",
+            "name_en": "Halftrack",
+            "name_zh": "半履带车"
+          },
+          {
+            "id": "SCAR",
+            "name_en": "Tigr APC",
+            "name_zh": "猛虎装甲运输车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "M1Carbine",
+        "used_by": [
+          {
+            "id": "E2",
+            "name_en": "Conscript",
+            "name_zh": "动员兵"
+          },
+          {
+            "id": "INIT",
+            "name_en": "Conscript",
+            "name_zh": "动员兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "M1CarbineE",
+        "used_by": [
+          {
+            "id": "E2",
+            "name_en": "Conscript",
+            "name_zh": "动员兵"
+          },
+          {
+            "id": "INIT",
+            "name_en": "Conscript",
+            "name_zh": "动员兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "105mmR",
+        "used_by": [
+          {
+            "id": "MTNK",
+            "name_en": "Cavalier Medium Tank",
+            "name_zh": "骑士中型坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "105mmRE",
+        "used_by": [
+          {
+            "id": "MTNK",
+            "name_en": "Cavalier Medium Tank",
+            "name_zh": "骑士中型坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mm",
+        "used_by": [
+          {
+            "id": "HTNK",
+            "name_en": "Rhino Heavy Tank",
+            "name_zh": "犀牛重型坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mmE",
+        "used_by": [
+          {
+            "id": "HTNK",
+            "name_en": "Rhino Heavy Tank",
+            "name_zh": "犀牛重型坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mmJaguar",
+        "used_by": [
+          {
+            "id": "JTNK",
+            "name_en": "Jaguar Battle Tank",
+            "name_zh": "捷豹战斗坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mmJaguarE",
+        "used_by": [
+          {
+            "id": "JTNK",
+            "name_en": "Jaguar Battle Tank",
+            "name_zh": "捷豹战斗坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mmx",
+        "used_by": [
+          {
+            "id": "MAMM",
+            "name_en": "Apocalypse Tank",
+            "name_zh": "天启坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "120mmxE",
+        "used_by": [
+          {
+            "id": "MAMM",
+            "name_en": "Apocalypse Tank",
+            "name_zh": "天启坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "145mm",
+        "used_by": [
+          {
+            "id": "ABRM",
+            "name_en": "Abrams Tank",
+            "name_zh": "艾布拉姆斯坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "145mmE",
+        "used_by": [
+          {
+            "id": "ABRM",
+            "name_en": "Abrams Tank",
+            "name_zh": "艾布拉姆斯坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "AbramsLaser",
+        "used_by": [
+          {
+            "id": "ABRM",
+            "name_en": "Abrams Tank",
+            "name_zh": "艾布拉姆斯坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "ApocMissile",
+        "used_by": [
+          {
+            "id": "MAMM",
+            "name_en": "Apocalypse Tank",
+            "name_zh": "天启坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "AWP",
+        "used_by": [
+          {
+            "id": "SNIPE",
+            "name_en": "Sniper",
+            "name_zh": "狙击手"
+          }
+        ]
+      },
+      {
+        "weapon_id": "AWP2",
+        "used_by": [
+          {
+            "id": "SNIPE",
+            "name_en": "Sniper",
+            "name_zh": "狙击手"
+          }
+        ]
+      },
+      {
+        "weapon_id": "AWPE",
+        "used_by": [
+          {
+            "id": "SNIPE",
+            "name_en": "Sniper",
+            "name_zh": "狙击手"
+          }
+        ]
+      },
+      {
+        "weapon_id": "BorilloFlamethrower",
+        "used_by": [
+          {
+            "id": "BOREK",
+            "name_en": "Borillo",
+            "name_zh": "破坏神载具"
+          }
+        ]
+      },
+      {
+        "weapon_id": "BorilloFlamethrowerE",
+        "used_by": [
+          {
+            "id": "BOREK",
+            "name_en": "Borillo",
+            "name_zh": "破坏神载具"
+          }
+        ]
+      },
+      {
+        "weapon_id": "BuratinoStrike",
+        "used_by": [
+          {
+            "id": "BURA",
+            "name_en": "Buratino",
+            "name_zh": "布拉提诺火箭车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "BuratinoStrikeE",
+        "used_by": [
+          {
+            "id": "BURA",
+            "name_en": "Buratino",
+            "name_zh": "布拉提诺火箭车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CatastropheGren",
+        "used_by": [
+          {
+            "id": "APOC",
+            "name_en": "Catastrophe Tank",
+            "name_zh": "灾厄坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CatastropheGrenE",
+        "used_by": [
+          {
+            "id": "APOC",
+            "name_en": "Catastrophe Tank",
+            "name_zh": "灾厄坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CoilBolt",
+        "used_by": [
+          {
+            "id": "TESLA",
+            "name_en": "Tesla Coil",
+            "name_zh": "磁暴线圈"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CoilBoltE",
+        "used_by": [
+          {
+            "id": "TESLA",
+            "name_en": "Tesla Coil",
+            "name_zh": "磁暴线圈"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CraneWeapon",
+        "used_by": [
+          {
+            "id": "NADRON",
+            "name_en": "Repair Crane",
+            "name_zh": "维修起重机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CruiserCannonAE",
+        "used_by": [
+          {
+            "id": "HCRUIS",
+            "name_en": "Trident Battleship",
+            "name_zh": "三叉戟战列舰"
+          }
+        ]
+      },
+      {
+        "weapon_id": "CruiserCannonB",
+        "used_by": [
+          {
+            "id": "HCRUIS",
+            "name_en": "Trident Battleship",
+            "name_zh": "三叉戟战列舰"
+          }
+        ]
+      },
+      {
+        "weapon_id": "DefuseKit",
+        "used_by": [
+          {
+            "id": "ENGINEER",
+            "name_en": "Allied Engineer",
+            "name_zh": "盟军工程师"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Demobomb",
+        "used_by": [
+          {
+            "id": "BGGY",
+            "name_en": "Bomb Buggy",
+            "name_zh": "自爆吉普车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "DemobombE",
+        "used_by": [
+          {
+            "id": "BGGY",
+            "name_en": "Bomb Buggy",
+            "name_zh": "自爆吉普车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "DogBite",
+        "used_by": [
+          {
+            "id": "DOG",
+            "name_en": "Soviet Attack Dog",
+            "name_zh": "苏联军犬"
+          }
+        ]
+      },
+      {
+        "weapon_id": "DredLauncher",
+        "used_by": [
+          {
+            "id": "DRED",
+            "name_en": "Kuznetsov Dreadnought",
+            "name_zh": "库兹涅佐夫无畏舰"
+          }
+        ]
+      },
+      {
+        "weapon_id": "ElectricBolt",
+        "used_by": [
+          {
+            "id": "SHK",
+            "name_en": "Tesla Trooper",
+            "name_zh": "磁暴步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "ElectricBoltE",
+        "used_by": [
+          {
+            "id": "SHK",
+            "name_en": "Tesla Trooper",
+            "name_zh": "磁暴步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "EnforcerGun",
+        "used_by": [
+          {
+            "id": "ENFO",
+            "name_en": "Siege Cadre",
+            "name_zh": "光棱攻城兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "EnforcerGun2",
+        "used_by": [
+          {
+            "id": "ENFO",
+            "name_en": "Siege Cadre",
+            "name_zh": "光棱攻城兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "EnforcerGunE",
+        "used_by": [
+          {
+            "id": "ENFO",
+            "name_en": "Siege Cadre",
+            "name_zh": "光棱攻城兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "EngineerScanner",
+        "used_by": [
+          {
+            "id": "ENGINEER",
+            "name_en": "Allied Engineer",
+            "name_zh": "盟军工程师"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FakeEye",
+        "used_by": [
+          {
+            "id": "NASAM",
+            "name_en": "Patriot Missiles",
+            "name_zh": "爱国者防空导弹"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakFake",
+        "used_by": [
+          {
+            "id": "NAFLAK",
+            "name_en": "Flak Cannon",
+            "name_zh": "高射炮"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlakWeapon",
+        "used_by": [
+          {
+            "id": "NAFLAK",
+            "name_en": "Flak Cannon",
+            "name_zh": "高射炮"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Flamethrower",
+        "used_by": [
+          {
+            "id": "FLAMER",
+            "name_en": "Pyro",
+            "name_zh": "喷火工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Flamethrower2",
+        "used_by": [
+          {
+            "id": "FLAMER",
+            "name_en": "Pyro",
+            "name_zh": "喷火工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "FlamethrowerE",
+        "used_by": [
+          {
+            "id": "FLAMER",
+            "name_en": "Pyro",
+            "name_zh": "喷火工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HalftrackGun",
+        "used_by": [
+          {
+            "id": "HTK",
+            "name_en": "Halftrack",
+            "name_zh": "半履带车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HalftrackGunE",
+        "used_by": [
+          {
+            "id": "HTK",
+            "name_en": "Halftrack",
+            "name_zh": "半履带车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HalftrackGunX",
+        "used_by": [
+          {
+            "id": "SCAR",
+            "name_en": "Tigr APC",
+            "name_zh": "猛虎装甲运输车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HalftrackGunXE",
+        "used_by": [
+          {
+            "id": "SCAR",
+            "name_en": "Tigr APC",
+            "name_zh": "猛虎装甲运输车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Heal",
+        "used_by": [
+          {
+            "id": "AMEDIC",
+            "name_en": "Field Medic",
+            "name_zh": "军医"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Heal2",
+        "used_by": [
+          {
+            "id": "AMEDIC",
+            "name_en": "Field Medic",
+            "name_zh": "军医"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HMGWeapon",
+        "used_by": [
+          {
+            "id": "CAHMG",
+            "name_en": "Tech HMG Tower",
+            "name_zh": "科技重机枪塔"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HMGWeaponE",
+        "used_by": [
+          {
+            "id": "CAHMG",
+            "name_en": "Tech HMG Tower",
+            "name_zh": "科技重机枪塔"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HoverMissile",
+        "used_by": [
+          {
+            "id": "AMC",
+            "name_en": "Archon AMC",
+            "name_zh": "执政官装甲步兵车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HoverMissileE",
+        "used_by": [
+          {
+            "id": "AMC",
+            "name_en": "Archon AMC",
+            "name_zh": "执政官装甲步兵车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HumveeGun",
+        "used_by": [
+          {
+            "id": "AHMV",
+            "name_en": "Airborne Humvee",
+            "name_zh": "武装悍马车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "HumveeGunE",
+        "used_by": [
+          {
+            "id": "AHMV",
+            "name_en": "Airborne Humvee",
+            "name_zh": "武装悍马车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "IvanBomber",
+        "used_by": [
+          {
+            "id": "IVAN",
+            "name_en": "Crazy Ivan",
+            "name_zh": "疯狂伊文"
+          }
+        ]
+      },
+      {
+        "weapon_id": "IvanBomberE",
+        "used_by": [
+          {
+            "id": "IVAN",
+            "name_en": "Crazy Ivan",
+            "name_zh": "疯狂伊文"
+          }
+        ]
+      },
+      {
+        "weapon_id": "M60",
+        "used_by": [
+          {
+            "id": "E1",
+            "name_en": "GI",
+            "name_zh": "盟军大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "M60E",
+        "used_by": [
+          {
+            "id": "E1",
+            "name_en": "GI",
+            "name_zh": "盟军大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MammothTusk",
+        "used_by": [
+          {
+            "id": "APOC",
+            "name_en": "Catastrophe Tank",
+            "name_zh": "灾厄坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MirageGun",
+        "used_by": [
+          {
+            "id": "MGTK",
+            "name_en": "Mirage Tank",
+            "name_zh": "幻影坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MirageGunE",
+        "used_by": [
+          {
+            "id": "MGTK",
+            "name_en": "Mirage Tank",
+            "name_zh": "幻影坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MissileLauncher",
+        "used_by": [
+          {
+            "id": "GGI",
+            "name_en": "Guardian GI",
+            "name_zh": "守卫大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MissileLauncherDep",
+        "used_by": [
+          {
+            "id": "GGI",
+            "name_en": "Guardian GI",
+            "name_zh": "守卫大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "MissileLauncherE",
+        "used_by": [
+          {
+            "id": "GGI",
+            "name_en": "Guardian GI",
+            "name_zh": "守卫大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "NuclearPathWeapon",
+        "used_by": [
+          {
+            "id": "NANRCT",
+            "name_en": "Nuclear Reactor",
+            "name_zh": "核子反应炉"
+          }
+        ]
+      },
+      {
+        "weapon_id": "OPCoilBolt",
+        "used_by": [
+          {
+            "id": "TESLA",
+            "name_en": "Tesla Coil",
+            "name_zh": "磁暴线圈"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Para",
+        "used_by": [
+          {
+            "id": "E1",
+            "name_en": "GI",
+            "name_zh": "盟军大兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "QuadMortar",
+        "used_by": [
+          {
+            "id": "MOTOR",
+            "name_en": "Mortar Quad",
+            "name_zh": "火炮机车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "QuadMortar2",
+        "used_by": [
+          {
+            "id": "MOTOR",
+            "name_en": "Mortar Quad",
+            "name_zh": "火炮机车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "QuadMortarE",
+        "used_by": [
+          {
+            "id": "MOTOR",
+            "name_en": "Mortar Quad",
+            "name_zh": "火炮机车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RadBeamWeapon",
+        "used_by": [
+          {
+            "id": "DESO",
+            "name_en": "Desolator",
+            "name_zh": "辐射工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RadBeamWeaponE",
+        "used_by": [
+          {
+            "id": "DESO",
+            "name_en": "Desolator",
+            "name_zh": "辐射工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RadEruptionWeapon",
+        "used_by": [
+          {
+            "id": "DESO",
+            "name_en": "Desolator",
+            "name_zh": "辐射工兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RedEye2",
+        "used_by": [
+          {
+            "id": "NASAM",
+            "name_en": "Patriot Missiles",
+            "name_zh": "爱国者防空导弹"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RiotGrenade",
+        "used_by": [
+          {
+            "id": "RIOT",
+            "name_en": "Riot Trooper",
+            "name_zh": "镇暴部队"
+          }
+        ]
+      },
+      {
+        "weapon_id": "RiotGun",
+        "used_by": [
+          {
+            "id": "RIOT",
+            "name_en": "Riot Trooper",
+            "name_zh": "镇暴部队"
+          }
+        ]
+      },
+      {
+        "weapon_id": "SeawolfAAGun",
+        "used_by": [
+          {
+            "id": "SWLF",
+            "name_en": "Seawolf Gunboat",
+            "name_zh": "海狼炮艇"
+          }
+        ]
+      },
+      {
+        "weapon_id": "SeawolfCannon",
+        "used_by": [
+          {
+            "id": "SWLF",
+            "name_en": "Seawolf Gunboat",
+            "name_zh": "海狼炮艇"
+          }
+        ]
+      },
+      {
+        "weapon_id": "SeawolfCannonE",
+        "used_by": [
+          {
+            "id": "SWLF",
+            "name_en": "Seawolf Gunboat",
+            "name_zh": "海狼炮艇"
+          }
+        ]
+      },
+      {
+        "weapon_id": "ShockBolt",
+        "used_by": [
+          {
+            "id": "SHOCK",
+            "name_en": "Shock Trooper",
+            "name_zh": "闪流步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "ShockBoltE",
+        "used_by": [
+          {
+            "id": "SHOCK",
+            "name_en": "Shock Trooper",
+            "name_zh": "闪流步兵"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Super120mm",
+        "used_by": [
+          {
+            "id": "HTNK",
+            "name_en": "Rhino Heavy Tank",
+            "name_zh": "犀牛重型坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "TankBolt",
+        "used_by": [
+          {
+            "id": "TTNK",
+            "name_en": "Tesla Cruiser",
+            "name_zh": "磁能巡航坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "TankBoltE",
+        "used_by": [
+          {
+            "id": "TTNK",
+            "name_en": "Tesla Cruiser",
+            "name_zh": "磁能巡航坦克"
+          }
+        ]
+      },
+      {
+        "weapon_id": "TurretGun",
+        "used_by": [
+          {
+            "id": "GAGUN",
+            "name_en": "Gun Turret",
+            "name_zh": "定点炮台"
+          }
+        ]
+      },
+      {
+        "weapon_id": "TurretGunE",
+        "used_by": [
+          {
+            "id": "GAGUN",
+            "name_en": "Gun Turret",
+            "name_zh": "定点炮台"
+          }
+        ]
+      },
+      {
+        "weapon_id": "V3Launcher",
+        "used_by": [
+          {
+            "id": "V3",
+            "name_en": "Scud Launcher",
+            "name_zh": "飞毛腿导弹发射车"
+          }
+        ]
+      },
+      {
+        "weapon_id": "VirtualScanner",
+        "used_by": [
+          {
+            "id": "DOG",
+            "name_en": "Soviet Attack Dog",
+            "name_zh": "苏联军犬"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Vulcan",
+        "used_by": [
+          {
+            "id": "NALASR",
+            "name_en": "Sentry Gun",
+            "name_zh": "哨戒机炮"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Vulcan2",
+        "used_by": [
+          {
+            "id": "GAPILL",
+            "name_en": "Pillbox",
+            "name_zh": "机枪碉堡"
+          }
+        ]
+      },
+      {
+        "weapon_id": "Vulcan2E",
+        "used_by": [
+          {
+            "id": "GAPILL",
+            "name_en": "Pillbox",
+            "name_zh": "机枪碉堡"
+          }
+        ]
+      },
+      {
+        "weapon_id": "VulcanE",
+        "used_by": [
+          {
+            "id": "NALASR",
+            "name_en": "Sentry Gun",
+            "name_zh": "哨戒机炮"
+          }
+        ]
+      },
+      {
+        "weapon_id": "VultureBombs",
+        "used_by": [
+          {
+            "id": "SCHP",
+            "name_en": "Vulture",
+            "name_zh": "劫掠者武装直升机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "VultureCannon",
+        "used_by": [
+          {
+            "id": "SCHP",
+            "name_en": "Vulture",
+            "name_zh": "劫掠者武装直升机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "VultureCannonE",
+        "used_by": [
+          {
+            "id": "SCHP",
+            "name_en": "Vulture",
+            "name_zh": "劫掠者武装直升机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "WolfCannon",
+        "used_by": [
+          {
+            "id": "WOLF",
+            "name_en": "Wolfhound",
+            "name_zh": "猎狼犬直升机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "WolfStrike",
+        "used_by": [
+          {
+            "id": "WOLF",
+            "name_en": "Wolfhound",
+            "name_zh": "猎狼犬直升机"
+          }
+        ]
+      },
+      {
+        "weapon_id": "WolfStrikeE",
+        "used_by": [
+          {
+            "id": "WOLF",
+            "name_en": "Wolfhound",
+            "name_zh": "猎狼犬直升机"
+          }
+        ]
+      }
+    ]
+  },
+  "summary_counts": {
+    "houses_total": 6,
+    "houses_active": 6,
+    "units_unique": 51,
+    "units_on_map": 254,
+    "structures_unique": 177,
+    "structures_on_map": 877,
+    "infantry_unique": 36,
+    "infantry_on_map": 216,
+    "aircraft_unique": 0,
+    "aircraft_on_map": 0,
+    "heroes_unique": 0,
+    "superweapons_unique": 7,
+    "taskforces_total": 72,
+    "teamtypes_total": 122
+  }
+}

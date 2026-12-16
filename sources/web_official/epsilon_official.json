@@ -1,0 +1,930 @@
+{
+  "metadata": {
+    "mod": "Mental Omega: Almost Perfect Yuri's Revenge",
+    "version": "3.3.6",
+    "faction": "Epsilon Army",
+    "research_role": "W3: Epsilon Official Lore Researcher",
+    "canonical_sources": [
+      "https://mentalomega.com/",
+      "https://mentalomega.com/story",
+      "https://mentalomega.com/factions",
+      "https://mentalomega.com/campaign",
+      "https://mentalomega.com/index.php?page=epsilon_info",
+      "https://mentalomega.com/index.php?page=epsilon_infantry",
+      "https://moapyr.fandom.com/wiki/Mental_Omega_Wiki"
+    ],
+    "notes": "Strict 3.3.6 official English canon. No fanfiction or post-3.3.6 speculation. Internal map IDs verified against MentalOmegaMaps.ini / BattleClient.ini."
+  },
+  "faction_and_subfactions": {
+    "epsilon_army": {
+      "name": "The Epsilon Army",
+      "leader_act1_to_act2": "Yuri (until killed in Moscow during Death's Hand / Reality Check)",
+      "leader_endgame": "The Proselyte (Yuri's second-in-command and successor)",
+      "origin": "Originated from the Soviet PsiCorps psychic division established by Yuri under Joseph Stalin during the Second Great War; operated covertly beneath Premier Alexander Romanov's government until formally emerging as an independent superpower after Operation: Moonlight (1982) and launching open war on September 1, 1984.",
+      "source_urls": [
+        "https://mentalomega.com/index.php?page=epsilon_info",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army"
+      ]
+    },
+    "subfactions": [
+      {
+        "id": "psicorps",
+        "name": "PsiCorps",
+        "leader": "Yuri (succeeded by The Proselyte)",
+        "hero": "Libra",
+        "characteristics": "Emphasis on psychic technologies. All-terrain & amphibious assaults.",
+        "official_lore": "PsiCorps is the first wing of the Epsilon army, founded and led by Yuri himself during his early days in Russia, all the way back under Stalin's rule. Under his guidance, PsiCorps have remained pioneers in the psychic technologies such as mind control or telekinesis. This allowed PsiCorps to turn the tables on opponents who vastly outgun or outnumber them, despite the generally poor armor of its units. The forces of PsiCorps utilize anti-gravity propulsion for several of their mechanical units in order to further increase their mobility and maneuverability. The gravity manipulation has also been weaponized in the form of their Repulsors, Magnetrons and Magnetic Beams. The combined use of these bizarre, but effective forces, along with the presence of Yuri's cherished progeny and possibly the strongest psychic manipulator yet, Libra, makes the PsiCorps one of the biggest threats to the free world.",
+        "source_urls": [
+          "https://mentalomega.com/index.php?page=epsilon_info",
+          "https://moapyr.fandom.com/wiki/PsiCorps"
+        ]
+      },
+      {
+        "id": "scorpion_cell",
+        "name": "Scorpion Cell",
+        "leader": "Rashidi (later rebels against Yuri; crushed in Obsidian Sands, remnants go into hiding under Malver)",
+        "hero": "Malver",
+        "characteristics": "Numerical superiority & hit'n'run. Advanced chemical weapons arsenal.",
+        "official_lore": "The Scorpion Cell is the African and Middle-Eastern division of Epsilon, led by the charismatic Rashidi and his right hand man, Africa's greatest assassin, Malver. Due to their history as a terrorist group, the Cell initially relied on scavenged weapons and vehicles cleverly cobbled together from scrap, but has expanded their arsenal with acquired technologies after growing their web of allies. The inhumane weaponry such as deadly toxins and aggressive chemicals strips both the morale and exposed flesh off their enemies alike. The poor armor, yet low production costs and high speed of their vehicles means the Scorpion Cell relies on overwhelming their enemies with sheer numbers. In addition, a selection of their weapons such as Tyrants, Bloatick Traps or Hijackers in disguise is used to set effective traps against their opponents. These characteristics make the Cell a ruthless opponent, prepared to go under the belt whenever necessary.",
+        "source_urls": [
+          "https://mentalomega.com/index.php?page=epsilon_info",
+          "https://moapyr.fandom.com/wiki/Scorpion_Cell"
+        ]
+      },
+      {
+        "id": "epsilon_hq",
+        "name": "Epsilon Headquarters",
+        "leader": "Yuri / The Proselyte",
+        "hero": "Rahn",
+        "characteristics": "Emphasis on genetic-based weaponry. Territory control & stealth ambushes.",
+        "official_lore": "The Epsilon Headquarters task force is the defense regiment of Yuri's central hub of operations on the Antarctic continent. As this Epsilon division is dedicated wholly to the protection of Yuri's ultimate weapon he's been building in utmost secrecy for decades, they work to push the boundaries of their advanced technologies further than most would dare even think of. Their designated objective dictates they can conduct only the most important off-continent operations for their Great Leader, which has resulted in them often providing their special arsenal units to the other Epsilon divisions. Thanks to the extensive research into genetic manipulation, Headquarters' infantry ranks are filled with mutant super soldiers strengthened with a myriad of enhancements, culminating in the perfect killing machine, Rahn. The Epsilon Headquarters is also the manufacturer of dangerous stealth weapons as well as the imposing Aerial Fortress Irkalla, ensuring the complete inaccessibility of their frozen stronghold.",
+        "source_urls": [
+          "https://mentalomega.com/index.php?page=epsilon_info",
+          "https://moapyr.fandom.com/wiki/Epsilon_Headquarters"
+        ]
+      }
+    ]
+  },
+  "heroes_and_commanders": [
+    {
+      "id": "yuri",
+      "name": "Yuri",
+      "title": "Supreme Leader of Epsilon / Former Chief Adviser to Premier Romanov & Stalin",
+      "subfaction": "Epsilon Army (Founder)",
+      "origin": "Romania; remnant of Stalin's psychic legacy.",
+      "lore": "Enigmatic, cunning founder of PsiCorps and the Epsilon Army. Served as an advisor to Joseph Stalin during the Second Great War, covertly searching conquered nations for psychics. Forced into hiding by the Allies after Stalin's defeat, he undermined the Allied occupation of Russia (including smuggling mind-control/surveillance hardware onto Russia's first TV satellite in 1977) and returned to the Kremlin as Chief Adviser to puppet Premier Alexander Romanov. Masterminded the Third Great War (1982) to pit the Allies and Soviets against each other while building Epsilon's true infrastructure in Antarctica and on the Moon. Fled underground late in 1982 (Focus Shift / Moonlight), re-emerged on September 1, 1984 (The Conqueror) to assassinate Romanov and conquer Moscow/Stalington. Ultimately slain (K.I.A.) in Moscow when Soviet remnants destroyed the Kremlin during Operation: Death's Hand (concurrent with Reality Check, 1985), leaving pre-recorded instructions for the Proselyte and Libra to activate the Mental Omega Device.",
+      "source_urls": [
+        "https://mentalomega.com/story",
+        "https://moapyr.fandom.com/wiki/Yuri",
+        "https://moapyr.fandom.com/wiki/Yuri/Character"
+      ]
+    },
+    {
+      "id": "proselyte",
+      "name": "The Proselyte",
+      "title": "PsiCorps Commander / Yuri's Second-in-Command / Post-War Supreme Leader of Epsilon",
+      "subfaction": "PsiCorps / Epsilon Army",
+      "lore": "The unnamed, unseen player-character commander of Epsilon Acts One and Two. Widely regarded as Yuri's second-in-command and Epsilon's most notorious commander during the Third Great War and Mental Omega War. Executed Yuri's most sensitive covert operations—from disabling Vandenberg's Peacekeeper ICBMs (1982) to assaulting London Fortress with the Aerial Fortress Irkalla (1984) and defending Antarctica (1985). Following Yuri's death in Moscow and the activation of the Mental Omega Device in Operation: Babel, the Proselyte formally ascended as the supreme leader of the Epsilon Empire.",
+      "source_urls": [
+        "https://mentalomega.com/story",
+        "https://moapyr.fandom.com/wiki/The_Proselyte"
+      ]
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "title": "The Creation / Prototype Hivemind",
+      "subfaction": "PsiCorps",
+      "origin": "Created at Yuri's Moon fortress by linking psychics gathered worldwide into a prototype hivemind (alongside her weaker genetic clones, the 'Sisters').",
+      "official_profile": "According to scarce intel available on her, Libra is the most powerful psychic in the Epsilon ranks, possibly even rivaling Yuri himself. However, she is incapable of using her mind to create a mind control link with targets due to serious personality issues. Instead, she concentrates on destructive telekinesis and object manipulation, wielding custom-made explosive darts. Protected by a passive kinetic shield and capable of levitating across water, she wears a Cerebral Amplifier/Suppressor (CAS) permanently attached to her spine that both amplifies her powers and keeps them in check; partially deactivating it unleashes a devastating Gravity Field against armor and ships. Because she experiences the death of every linked psychic—made acute after the attack in Rio—she suffers violent mood swings and a sadistic streak. She is usually accompanied by weaker Libra Clones ('Sisters') who absorb her psychic presence, until she snaps and eliminates them in Reality Check, becoming the living key to activate the Mental Omega Device in Babel.",
+      "source_urls": [
+        "https://mentalomega.com/index.php?page=epsilon_infantry",
+        "https://moapyr.fandom.com/wiki/Libra"
+      ]
+    },
+    {
+      "id": "rahn",
+      "name": "Rahn",
+      "title": "Epsilon Headquarters Genetic Superhuman Commando",
+      "subfaction": "Epsilon Headquarters",
+      "origin": "Born from a powerful soldier/prisoner captured in Zaragoza, Spain, and perfected through secret human genetic manipulation experiments on Alcatraz Island.",
+      "official_profile": "The crowning achievement of Epsilon's genetic manipulation experiments, Rahn surpasses Stalkers and Brutes in weapon expertise, combat effectiveness, regeneration, and tactical thinking—capable of rivaling Yuri's finest proselytes in strategy despite masking his intellect behind a sadistic, bloodthirsty facade. Wields an experimental energy beam infused with Terranova mutation viral particles that pierces reinforced steel and mutates enemy infantry into loyal Brutes. Confrontational and occasionally disobedient toward active proselytes, he views normal humans as frail and Brute mutation as an upgrade. Key field leader in Huehuecoyotl, Metaphor, Research Stroke, Nightcrawler, and Babel.",
+      "source_urls": [
+        "https://mentalomega.com/index.php?page=epsilon_infantry",
+        "https://moapyr.fandom.com/wiki/Rahn"
+      ]
+    },
+    {
+      "id": "malver",
+      "name": "Malver",
+      "title": "Assassin of the Scorpion Cell",
+      "subfaction": "Scorpion Cell",
+      "origin": "Western Sahara; lived in solitude and mastered psychic abilities independently through intense meditation.",
+      "official_profile": "Africa's greatest assassin and Rashidi's right-hand man, spoken of only in whispers. Introduced to Yuri when the Scorpion Cell joined Epsilon, Malver obeys Yuri's proselytes while warning that betraying the Scorpion Cell forfeits their lives. Having mastered telekinesis down to the molecular level, he manifests a psychokinetic blade capable of slicing through thick armor, dampens enemies' cognitive abilities (reducing armor and firepower), and wears a man-portable Chimera Core granting permanent stealth. Assassinated Premier Romanov in Moscow (The Conqueror), fought in Divergence, and later led surviving Scorpion Cell rebels into hiding after Rashidi's fall (Survivors, 1985).",
+      "source_urls": [
+        "https://mentalomega.com/index.php?page=epsilon_infantry",
+        "https://moapyr.fandom.com/wiki/Malver"
+      ]
+    },
+    {
+      "id": "rashidi",
+      "name": "Rashidi",
+      "title": "Leader of the Scorpion Cell",
+      "subfaction": "Scorpion Cell",
+      "lore": "Charismatic founder and leader of the Scorpion Cell, as well as a master engineer and biochemist responsible for inventing several early Epsilon war machines and anti-mind-control neurotoxins. Allied with Yuri during the Third Great War (Scrapyard, Landlocked) and was rescued by PsiCorps from Latin Confederation custody at Guantanamo Bay (Killing Fields), prompting his full support in Singularity. During the Mental Omega War, Rashidi grew wary of Yuri's true goals and secretly made a pact with Chinese scientist Dr. Yunru—trading the final stolen MIDAS warhead for advanced technology (including EMP-like weaponry for Scourges) and stockpiling neurotoxins. Exposed by Libra's subconscious mind-reading in Kashmir (Machinehead/Blood Rage), Rashidi was targeted and crushed beneath his palace in Bissau during Operation: Obsidian Sands (1984).",
+      "source_urls": [
+        "https://mentalomega.com/index.php?page=epsilon_info",
+        "https://moapyr.fandom.com/wiki/Rashidi"
+      ]
+    }
+  ],
+  "coop_missions": [
+    {
+      "code": "COOP-E01",
+      "internal_map": "MapsMO\\Cooperative\\coop_elies",
+      "title": "Television Lies",
+      "date": "January 13, 1977",
+      "phase": "Prologue (Allied Occupation of Russia)",
+      "location": "Leninsk Cosmodrome, Kazakhstan",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": null,
+        "campaign_next": "Retaliation (COOP-E02)",
+        "global_prev": "Archetype (Soviet Special Op)",
+        "global_concurrent": null,
+        "global_next": "Peacekeeper (Epsilon 01, March 7, 1982)"
+      },
+      "official_description_and_briefing": "The Allied occupation intends to launch the first Russian television satellite into space as a gesture of goodwill. Yuri orders his psychic troops to covertly infiltrate the launch facility without killing enemy combat units (imprisoning soldiers in cages instead) and smuggle mind-control/surveillance hardware onto the rocket via an Engineer before launch—establishing Yuri's ability to manipulate public opinion and force Allied withdrawal.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Television_Lies",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E02",
+      "internal_map": "MapsMO\\Cooperative\\coop_eretal",
+      "title": "Retaliation",
+      "date": "1982",
+      "phase": "Act I — Third Great War",
+      "location": "Tiaret, Algeria",
+      "subfaction": "Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Television Lies (COOP-E01)",
+        "campaign_next": "Rainmaker (COOP-E03)",
+        "global_prev": "Scrapyard (Epsilon 03) / Human Shield (Epsilon 05) era",
+        "global_concurrent": null,
+        "global_next": "Landlocked (Epsilon 06)"
+      },
+      "official_description_and_briefing": "Following an attack on an embassy in Egypt and pursuing American forces, Rashidi must relocate his prototype MCV work while rapidly harvesting local resources in Algeria. Rashidi: 'Because of their pursuit, I must continue my work on this MCV elsewhere. We still need to gather the resources from this area, quickly.' Scorpion Cell commanders destroy the American pursuers to prove to Yuri they can handle operations independently.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Retaliation",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E03",
+      "internal_map": "MapsMO\\Cooperative\\coop_erain",
+      "title": "Rainmaker",
+      "date": "1982",
+      "phase": "Act I — Third Great War",
+      "location": "Allenbach, Germany",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Retaliation (COOP-E02)",
+        "campaign_next": "Brain Reset (COOP-E04)",
+        "global_prev": null,
+        "global_concurrent": "Thunder God (Soviet Co-Op 06)",
+        "global_next": null
+      },
+      "official_description_and_briefing": "Supporting Russian operations in Europe while main forces push into Sweden and Chinese forces distract the Allies elsewhere, Yuri dispatches two proselytes to Germany to sabotage a Euro Alliance weapon project. The Euros are developing Weather Crystals capable of forming clouds and harnessing nature; Epsilon must locate and destroy all four Weather Crystals to stall development of the Weather Controller.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Rainmaker",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E04",
+      "internal_map": "MapsMO\\Cooperative\\coop_epain",
+      "title": "Brain Reset",
+      "date": "1982",
+      "phase": "Act I — Third Great War",
+      "location": "Primorsky Krai, Russia",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Rainmaker (COOP-E03)",
+        "campaign_next": "Rush Tactics (COOP-E05)",
+        "global_prev": "Focus Shift (Epsilon 10)",
+        "global_concurrent": "Dragonstorm (Soviet 12)",
+        "global_next": null
+      },
+      "official_description_and_briefing": "A massive Chinese onslaught backed by Pacific Front troops threatens to overrun Russian border camps in Primorsky Krai. PsiCorps agents inside a Soviet Palace hack into the Soviet Weapons Protocol to purge all data on Yuri's mind-control and cloning technology and block High Command orders regarding Yuri, while co-op commanders hold the line until the hack completes.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Brain_Reset",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E05",
+      "internal_map": "MapsMO\\Cooperative\\coop_erush",
+      "title": "Rush Tactics",
+      "date": "1982",
+      "phase": "Act I — Third Great War (Late Act I)",
+      "location": "Gangwon, South Korea",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Brain Reset (COOP-E04)",
+        "campaign_next": "The Cardinal (COOP-E06)",
+        "global_prev": "Singularity (Epsilon 11)",
+        "global_concurrent": null,
+        "global_next": "Digital Demon (Allied Special Op)"
+      },
+      "official_description_and_briefing": "Following the outbreak of war on the Korean Peninsula triggered in Singularity, the Pacific Front attempts to deploy early Hailstorm artillery units on the frontlines to end the conflict swiftly. Using captured Pacific Front outposts, Epsilon commanders must intercept and destroy the Hailstorms before Northeast Asia spirals out of control.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Rush_Tactics",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E06",
+      "internal_map": "MapsMO\\Cooperative\\coop_ecard",
+      "title": "The Cardinal",
+      "date": "1984",
+      "phase": "Act II — Mental Omega War",
+      "location": "Rome, Italy",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Rush Tactics (COOP-E05)",
+        "campaign_next": "Mind Over Matter (COOP-E07)",
+        "global_prev": "Memory Dealer (Epsilon 15)",
+        "global_concurrent": null,
+        "global_next": "Puppet Master (Allied 14)"
+      },
+      "official_description_and_briefing": "Seeking to provoke the Allied forces and the troublesome U.S. Commander hiding inside the London Fortress into action, Yuri orders a Psychic Amplifier constructed at St. Peter's Basilica in Rome. Because Rome is patrolled and controlled by Russian forces, an Epsilon strike force must clear and subvert the city to Yuri's command first so construction can proceed.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/The_Cardinal",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E07",
+      "internal_map": "MapsMO\\Cooperative\\coop_emind",
+      "title": "Mind Over Matter",
+      "date": "1984",
+      "phase": "Act II — Mental Omega War",
+      "location": "Detroit, Michigan, U.S.A.",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "The Cardinal (COOP-E06)",
+        "campaign_next": "Monochromatic (COOP-E08)",
+        "global_prev": "Firewalking (Soviet 16)",
+        "global_concurrent": null,
+        "global_next": "Monochromatic (COOP-E08)"
+      },
+      "official_description_and_briefing": "After the Soviets capture a working Psychic Amplifier, Epsilon relies on Psychic Beacons deployed across the United States to negate its effects. Two Beacons come under assault—one in Boston (captured by Allied rebels) and one in Detroit. Before retaking Boston, Epsilon commanders in Detroit must repel the Latin Confederation's assault and destroy two Soviet outposts equipped with Iron Curtain devices.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Mind_Over_Matter",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E08",
+      "internal_map": "MapsMO\\Cooperative\\coop_emono",
+      "title": "Monochromatic",
+      "replaces": "Monochrome (removed in v3.3.5)",
+      "date": "1984",
+      "phase": "Act II — Mental Omega War",
+      "location": "Boston, Massachusetts, U.S.A.",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Mind Over Matter (COOP-E07)",
+        "campaign_next": "Metaphor (COOP-E09)",
+        "global_prev": "Mind Over Matter (COOP-E07) / Godsend (Epsilon 17) aftermath",
+        "global_concurrent": null,
+        "global_next": null
+      },
+      "official_description_and_briefing": "Following the stabilization of Detroit, American remnants in Boston acquire advanced equipment data from the Allied flying fortress (Paradox Engine) and capture a Psychic Beacon, turning it against Epsilon and threatening a Psychic Dominator prototype. Epsilon forces must bring down the compromised Psychic Beacon and defend the Psychic Dominator prototype against continuous Allied chronoshift assaults.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Monochromatic",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E09",
+      "internal_map": "MapsMO\\Cooperative\\coop_ecor",
+      "title": "Metaphor",
+      "replaces": "Cornered (removed in v3.3.5)",
+      "date": "1984",
+      "phase": "Act II — Mental Omega War",
+      "location": "Leyte Gulf, Philippines",
+      "subfaction": "Epsilon Headquarters / PsiCorps",
+      "chronology": {
+        "campaign_prev": "Monochromatic (COOP-E08)",
+        "campaign_next": "Research Stroke (COOP-E10)",
+        "global_prev": "Juggernaut (Soviet 17)",
+        "global_concurrent": null,
+        "global_next": "Dance of Blood (Epsilon 19)"
+      },
+      "official_description_and_briefing": "Despite Epsilon's failure to stop Soviet-Chinese negotiations (which nonetheless collapsed), China still controls most of the Far East. With the Chinese navy in the Philippine Sea sailing east, Rahn and Epsilon forces infiltrate a newly established Chinese base at Leyte Gulf to tap into an Atomheart connected to a larger Chinese information network and gather intel on their new developments.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Metaphor",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E10",
+      "internal_map": "MapsMO\\Cooperative\\coop_estroke",
+      "title": "Research Stroke",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War",
+      "location": "Guangzhou, China",
+      "subfaction": "Epsilon Headquarters / PsiCorps",
+      "chronology": {
+        "campaign_prev": "Metaphor (COOP-E09)",
+        "campaign_next": "Neuromancers (COOP-E11)",
+        "global_prev": "Blood Rage (ERAGE) / Foehn Origins outbreak",
+        "global_concurrent": "Split Seconds (ESPLIT)",
+        "global_next": null
+      },
+      "official_description_and_briefing": "Taking advantage of China's internal rebellion (sparked by Yunru and the Foehn Revolt), Epsilon launches an assault on the Chinese mainland at Guangzhou. Rahn and Epsilon naval/amphibious forces must bypass guarding Harbingers and destroy Chinese research facilities, K.I. Assemblies, and Industrial Plants supplied by Kanegawa Industries to cripple China's technological development.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Research_Stroke",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E11",
+      "internal_map": "MapsMO\\Cooperative\\coop_enecro",
+      "title": "Neuromancers",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War",
+      "location": "Giza Governorate, Egypt",
+      "subfaction": "PsiCorps / Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "Research Stroke (COOP-E10)",
+        "campaign_next": "Backbitten (COOP-E12)",
+        "global_prev": "Obsidian Sands (Epsilon 21)",
+        "global_concurrent": "Survivors (ESURV) era",
+        "global_next": null
+      },
+      "official_description_and_briefing": "After Rashidi's betrayal and the Scorpion Cell turning against Yuri, Epsilon discovers that the anti-mind-control neurotoxin first uncovered in Bissau is being mass-produced at facilities in Giza Governorate, Egypt. Designed explicitly to block mind control by affecting the brain, the Neurotoxin Plants and Pandora Hubs manufacturing it must be destroyed.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Neuromancers",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    },
+    {
+      "code": "COOP-E12",
+      "internal_map": "MapsMO\\Cooperative\\coop_ejeal",
+      "title": "Backbitten",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War (Late Act II)",
+      "location": "Ascension Island, Atlantic Ocean",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Neuromancers (COOP-E11)",
+        "campaign_next": null,
+        "global_prev": null,
+        "global_concurrent": "Relentless (Allied 21)",
+        "global_next": "Unthinkable (Epsilon 22)"
+      },
+      "official_description_and_briefing": "The Allies deploy a Supercharged Paradox Battery (the power source for the Paradox Engine) on Ascension Island, protected by Lightning Rods that both charge the Battery and sustain a Force Shield around it. PsiCorps launches an amphibious surprise assault—backed by a nuclear missile—to destroy the Paradox Battery and cripple the Allies' flying fortress.",
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Backbitten",
+        "https://moapyr.fandom.com/wiki/Epsilon_Army/Missions/Cooperative"
+      ]
+    }
+  ],
+  "act1_missions": [
+    {
+      "number": 1,
+      "code": "EPEACE",
+      "scenario": "EPEACE.MAP",
+      "title": "Peacekeeper",
+      "date": "March 7, 1982",
+      "location": "Vandenberg Air Force Base, California, U.S.A.",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": null,
+        "campaign_next": "Accelerant",
+        "global_prev": "Television Lies (COOP-E01, 1977)",
+        "global_next": "Red Dawn Rising (Allied 01) / Bleed Red (Soviet 01)"
+      },
+      "briefing_summary": "Hours before Premier Romanov initiates the Third Great War, Yuri deploys a small PsiCorps infiltration team to Vandenberg AFB to disable and destroy the U.S. Peacekeeper ICBM silo compound so America cannot retaliate against Soviet Russia.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Peacekeeper", "https://mentalomega.com/story"]
+    },
+    {
+      "number": 2,
+      "code": "EACCEL",
+      "scenario": "EACCEL.MAP",
+      "title": "Accelerant",
+      "date": "1982",
+      "location": "Verecke Pass, Ukraine",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Peacekeeper",
+        "campaign_next": "Scrapyard",
+        "global_next": "Eagle Fly Free (Allied 02)"
+      },
+      "briefing_summary": "PsiCorps subverts a heavily fortified Allied choke point at the Verecke Pass to allow Russian heavy tank divisions to pour into Western Europe.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Accelerant"]
+    },
+    {
+      "number": 3,
+      "code": "ESCRAP",
+      "scenario": "ESCRAP.MAP",
+      "title": "Scrapyard",
+      "date": "1982",
+      "location": "Cairo Suburb, Egypt",
+      "subfaction": "PsiCorps / Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Accelerant",
+        "campaign_next": "Shipwrecked"
+      },
+      "briefing_summary": "Yuri sends PsiCorps to Egypt with a 'borrowed' Russian Stalin's Fist mobile war factory prototype to meet Rashidi and the Scorpion Cell, trading reverse-engineering cooperation while driving American forces out of Cairo.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Scrapyard"]
+    },
+    {
+      "number": 4,
+      "code": "ESHIP",
+      "scenario": "ESHIP.MAP",
+      "title": "Shipwrecked",
+      "date": "1982",
+      "location": "The Bahamas",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Scrapyard",
+        "campaign_next": "Human Shield",
+        "global_prev": "Heaven and Hell (Allied 04)",
+        "global_next": "Bad Apple (Allied 05)"
+      },
+      "briefing_summary": "A small PsiCorps team infiltrates an Allied naval base in the Bahamas, captures a Construction Yard from within, and destroys the Enterprise Aircraft Carrier fleet to cripple the U.S. Caribbean Fleet.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Shipwrecked"]
+    },
+    {
+      "number": 5,
+      "code": "EHUMAN",
+      "scenario": "EHUMAN.MAP",
+      "title": "Human Shield",
+      "date": "1982",
+      "location": "Primorsk, Leningrad Oblast, Russia",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Shipwrecked",
+        "campaign_next": "Landlocked"
+      },
+      "briefing_summary": "With Russia restricting R&D access due to suspected tech theft, PsiCorps infiltrates Primorsk to steal older Soviet weapon designs (such as Lasher Tank data) and frame the Allies for the raid.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Human_Shield"]
+    },
+    {
+      "number": 6,
+      "code": "ELAND",
+      "scenario": "ELAND.MAP",
+      "title": "Landlocked",
+      "date": "1982",
+      "location": "Todgha Gorge, Morocco",
+      "subfaction": "PsiCorps / Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Human Shield",
+        "campaign_next": "Think Different",
+        "global_prev": "Retaliation (COOP-E02)"
+      },
+      "briefing_summary": "Allied forces storm a Scorpion Cell bunker in Morocco and seize the prototype MCV built for PsiCorps. Epsilon must destroy the captured MCV to keep PsiCorps' covert involvement concealed.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Landlocked"]
+    },
+    {
+      "number": 7,
+      "code": "ETHINK",
+      "scenario": "ETHINK.MAP",
+      "title": "Think Different",
+      "date": "1982",
+      "location": "Kagoshima, Japan",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Landlocked",
+        "campaign_next": "Warranty Void"
+      },
+      "briefing_summary": "In exchange for supplying China with a Psychic Beacon to pacify internal rebels, Yuri secures passage into Japan and sends PsiCorps to infiltrate a Kanegawa Industries complex in Kagoshima, stealing stealth/Shadow Tank data and intel.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Think_Different"]
+    },
+    {
+      "number": 8,
+      "code": "ELORD",
+      "scenario": "ELORD.MAP",
+      "title": "Warranty Void",
+      "date": "1982",
+      "location": "Xizang, China",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Think Different",
+        "campaign_next": "Killing Fields"
+      },
+      "briefing_summary": "With the Allies nearly defeated, Yuri seeks to set the Comintern ablaze by turning the Chinese Psychic Beacon against its masters, freeing imprisoned separatists and embedded Scorpion Cell fighters in Xizang.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Warranty_Void"]
+    },
+    {
+      "number": 9,
+      "code": "EFIELDS",
+      "scenario": "EFIELDS.MAP",
+      "title": "Killing Fields",
+      "date": "1982",
+      "location": "Guantanamo Bay, Cuba",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Warranty Void",
+        "campaign_next": "Focus Shift",
+        "global_prev": "Sunlight (Allied 12) / The Lunatic (Soviet 10)",
+        "global_next": "Unshakeable (Soviet 11)"
+      },
+      "briefing_summary": "After Soviets (Volkov and Chitzkoi) uncover the Xizang Psychic Beacon and trace Rashidi's Mantis Tank to capture him, Rashidi is held in Latin Confederation-occupied Guantanamo Bay. While Yuri hides his trail, PsiCorps infiltrates the prison camp, recruits POWs, and extracts Rashidi by cargo plane.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Killing_Fields"]
+    },
+    {
+      "number": 10,
+      "code": "EFOCUS",
+      "scenario": "EFOCUS.MAP",
+      "title": "Focus Shift",
+      "date": "1982",
+      "location": "Kemerovo Oblast, Russia",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Killing Fields",
+        "campaign_next": "Singularity",
+        "global_prev": "Unshakeable (Soviet 11)",
+        "global_next": "Brain Reset (COOP-E04) / Dragonstorm (Soviet 12)"
+      },
+      "briefing_summary": "Forced to flee the Kremlin amid rising Soviet suspicion—and knowing China seeks to lead the Comintern after the Kagoshima/Xizang revelations—Yuri attempts to regain Romanov's favor by escorting the remaining Topol-M MIDAS launchers through an underground tunnel in Kemerovo Oblast, though Soviet trust collapses.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Focus_Shift"]
+    },
+    {
+      "number": 11,
+      "code": "ESING",
+      "scenario": "ESING.MAP",
+      "title": "Singularity",
+      "date": "1982",
+      "location": "Korean Demilitarized Zone, Korea",
+      "subfaction": "Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Focus Shift",
+        "campaign_next": "Moonlight",
+        "global_prev": "Dragonstorm (Soviet 12)",
+        "global_next": "Rush Tactics (COOP-E05)"
+      },
+      "briefing_summary": "To shatter the secret alliance between the PRC and the Pacific Front, the Scorpion Cell—now backed by a grateful Rashidi and his assassin Malver—infiltrates the Korean DMZ to ignite a full-scale war between North and South Korea.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Singularity"]
+    },
+    {
+      "number": 12,
+      "code": "EMOON",
+      "scenario": "EMOON.MAP",
+      "title": "Moonlight",
+      "date": "1982 (Act One Finale)",
+      "location": "Leninsk Cosmodrome, Kazakhstan",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Singularity",
+        "campaign_next": "The Conqueror (Act II opener)",
+        "global_next": "Taciturn (ETACI, 1983)"
+      },
+      "briefing_summary": "Having abandoned shadow manipulation, PsiCorps capitalizes on diverted Soviet forces to seize the Leninsk Cosmodrome and secure rocket/spaceflight capabilities—enabling Yuri's off-world Moon fortress and formally inaugurating the independent Epsilon Army.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Moonlight"]
+    }
+  ],
+  "special_operations": [
+    {
+      "code": "ETACI",
+      "scenario": "ETACI.MAP",
+      "title": "Taciturn",
+      "date": "1983",
+      "phase": "Interbellum / Post-Third Great War Stalemate",
+      "location": "Altayskiy Krai, Russia",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": null,
+        "campaign_next": "Fallen Ashes (EASHES)",
+        "global_prev": "Moonlight (Epsilon 12, 1982)",
+        "global_next": "The Conqueror (Epsilon 13, Sept 1, 1984)"
+      },
+      "official_briefing": "A Chinese agent inside Russia discovers the Soviets possess no additional MIDAS warheads after the Allied raid on Sakhalin Island. To prevent a premature Chinese invasion before Yuri is ready, Yuri orders an Epsilon Adept to maintain the facade and assassinate the agent before he reports back.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Taciturn"]
+    },
+    {
+      "code": "EASHES",
+      "scenario": "EASHES.MAP",
+      "title": "Fallen Ashes",
+      "date": "September 1, 1984",
+      "phase": "Act II — Mental Omega War (Outbreak)",
+      "location": "Casablanca, Morocco",
+      "subfaction": "Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Taciturn (ETACI)",
+        "campaign_next": "Blood Rage (ERAGE)",
+        "global_concurrent": "The Conqueror (Epsilon 13) & The Raven (Soviet 13)"
+      },
+      "official_briefing": "Simultaneous with Yuri's re-emergence in Moscow, the Scorpion Cell launches a preemptive assault on Casablanca—the Latin Confederation's African expeditionary HQ—to sever their communications with Spain and preempt a Soviet takeover of Africa.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Fallen_Ashes"]
+    },
+    {
+      "code": "ERAGE",
+      "scenario": "ERAGE.MAP",
+      "title": "Blood Rage",
+      "date": "1984",
+      "phase": "Act II — Mental Omega War",
+      "location": "Kashmir",
+      "subfaction": "Scorpion Cell / Epsilon Army",
+      "chronology": {
+        "campaign_prev": "Fallen Ashes (EASHES)",
+        "campaign_next": "Split Seconds (ESPLIT)",
+        "global_prev": "Machinehead (Epsilon 20)",
+        "global_next": "Nobody Home (Foehn 01) / Obsidian Sands (Epsilon 21) / Split Seconds (ESPLIT)"
+      },
+      "official_briefing": "During the Kashmir clash in Machinehead, Chinese forces immobilized Libra's suppressor, sending her into an indiscriminate rampage. With local forces decimated by a MIDAS detonation, nearby Scorpion Cell/Epsilon troops must capture an operational Drakuv and Soviet tranquilizers from a Field Bureau, chemically sedate Libra alive, and escort her back to Yuri.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Blood_Rage"]
+    },
+    {
+      "code": "ESPLIT",
+      "scenario": "ESPLIT.MAP",
+      "title": "Split Seconds",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War",
+      "location": "Shizuoka, Japan",
+      "subfaction": "PsiCorps / Epsilon Army",
+      "chronology": {
+        "campaign_prev": "Blood Rage (ERAGE)",
+        "campaign_next": "Nightcrawler (ENIGHT)",
+        "global_prev": "Blood Rage (ERAGE)",
+        "global_concurrent": "Research Stroke (COOP-E10)"
+      },
+      "official_briefing": "With Libra's mind-scan exposing Rashidi's betrayal (sending her to Bissau) and China weakened by Yunru's rebellion, Epsilon moves against East Asia. Because China reasserted control over Japan after South Korea's fall, a Kanegawa Industries complex in Shizuoka is rapidly developing new weapons for Beijing; Epsilon strikes to eliminate the prototypes.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Split_Seconds"]
+    },
+    {
+      "code": "ENIGHT",
+      "scenario": "ENIGHT.MAP",
+      "title": "Nightcrawler",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War",
+      "location": "Maniema, Zaire (Democratic Republic of the Congo)",
+      "subfaction": "Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "Split Seconds (ESPLIT)",
+        "campaign_next": "Survivors (ESURV)",
+        "global_prev": "Obsidian Sands (Epsilon 21) aftermath",
+        "global_next": "Survivors (ESURV)"
+      },
+      "official_briefing": "Rashidi is dead beneath his Bissau palace, yet Scorpion Cell remnants refuse to submit while Allied attacks along West Africa disrupt Psychic Amplifier construction in Bissau. Rahn is deployed to Maniema, Zaire, to reactivate an alternate Psychic Amplifier and force Africa under Yuri's control.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Nightcrawler"]
+    },
+    {
+      "code": "ESURV",
+      "scenario": "ESURV.MAP",
+      "title": "Survivors",
+      "date": "1985",
+      "phase": "Act II — Mental Omega War",
+      "location": "Sabha, Libya",
+      "subfaction": "Scorpion Cell (Dissident Remnants)",
+      "chronology": {
+        "campaign_prev": "Nightcrawler (ENIGHT)",
+        "campaign_next": null,
+        "global_prev": "Nightcrawler (ENIGHT)",
+        "global_concurrent": "Neuromancers (COOP-E11) era"
+      },
+      "official_briefing": "Following Yuri's activation of an African Psychic Amplifier, surviving non-mind-controlled Scorpion Cell fighters led by Malver (who hid after the fall of Bissau) raid a captured neurotoxin facility in Sabha, Libya—fighting both PsiCorps and Allied Paradox Engine forces to reclaim Rashidi's anti-mind-control neurotoxin.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Survivors"]
+    }
+  ],
+  "act2_missions": [
+    {
+      "number": 13,
+      "code": "EDILEMMA",
+      "scenario": "EDILEMMA.MAP",
+      "title": "The Conqueror",
+      "date": "September 1, 1984",
+      "location": "Moscow, Russia",
+      "subfaction": "PsiCorps / Scorpion Cell (Malver)",
+      "chronology": {
+        "campaign_prev": "Moonlight (Epsilon 12)",
+        "campaign_next": "Huehuecoyotl",
+        "global_prev": "Taciturn (ETACI, 1983)",
+        "global_concurrent": "The Raven (Soviet 13) & Fallen Ashes (EASHES)"
+      },
+      "briefing_summary": "Two years after Moonlight, during Moscow's second annual Victory Parade, Yuri emerges from hiding to expose the Soviets' MIDAS bluff. Using new Shadow Tanks and Malver, Epsilon pierces Moscow's defenses, assassinates Premier Romanov, seizes Topol-M platforms, and places the Kremlin under a Psychic Beacon.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/The_Conqueror"]
+    },
+    {
+      "number": 14,
+      "code": "EHUEHUE",
+      "scenario": "EHUEHUE.MAP",
+      "title": "Huehuecoyotl",
+      "date": "1984",
+      "location": "Zaragoza, Spain",
+      "subfaction": "Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "The Conqueror",
+        "campaign_next": "Memory Dealer"
+      },
+      "briefing_summary": "With Romanov dead and the Comintern splintering, Epsilon moves to reclaim a Cloning Vats facility still operated by the Latin Confederation in Zaragoza, deploying infiltrators, a horde of Brutes, and Rahn.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Huehuecoyotl"]
+    },
+    {
+      "number": 15,
+      "code": "EBREED",
+      "scenario": "EBREED.MAP",
+      "title": "Memory Dealer",
+      "date": "1984",
+      "location": "Bran, Romania",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Huehuecoyotl",
+        "campaign_next": "Divergence",
+        "global_next": "The Cardinal (COOP-E06)"
+      },
+      "briefing_summary": "Freed Russian troops sabotage a Psychic Beacon and capture a PsiCorps Pandora Hub in Bran, Romania, destroying nearly all prototypes of Yuri's new artificial brain—the Mastermind. Epsilon must use the sole surviving prototype to retake the hub and resume production.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Memory_Dealer"]
+    },
+    {
+      "number": 16,
+      "code": "EDIVER",
+      "scenario": "EDIVER.MAP",
+      "title": "Divergence",
+      "date": "1984",
+      "location": "Bodensee, Germany",
+      "subfaction": "Epsilon Headquarters / Scorpion Cell",
+      "chronology": {
+        "campaign_prev": "Memory Dealer",
+        "campaign_next": "Godsend"
+      },
+      "briefing_summary": "Using intelligence from Japan's K.I. facilities regarding secret underground substructures beneath the destroyed SteinsTech Lab at Black Forest/Bodensee, Yuri sends Rahn and Malver to secure the original (limited) Allied Chronosphere before Soviet forces claim it.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Divergence"]
+    },
+    {
+      "number": 17,
+      "code": "EGODSEND",
+      "scenario": "EGODSEND.MAP",
+      "title": "Godsend",
+      "date": "1984",
+      "location": "London Fortress, United Kingdom",
+      "subfaction": "Epsilon Headquarters / PsiCorps",
+      "chronology": {
+        "campaign_prev": "Divergence",
+        "campaign_next": "Lizard Brain",
+        "global_concurrent": "Ghost Hunt (Allied 16)"
+      },
+      "briefing_summary": "Using the captured original Chronosphere, the Proselyte teleports Epsilon's newest marvel—the Aerial Fortress Irkalla—directly into the heart of London Fortress, breaching the Allies' unfallen bastion after two years while naval and aerial fleets besiege the coast.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Godsend"]
+    },
+    {
+      "number": 18,
+      "code": "ELIZARD",
+      "scenario": "ELIZARD.MAP",
+      "title": "Lizard Brain",
+      "date": "1984 (several days after Godsend)",
+      "location": "Todra Valley (Todgha Gorge), Morocco",
+      "subfaction": "Scorpion Cell / Epsilon Army",
+      "chronology": {
+        "campaign_prev": "Godsend",
+        "campaign_next": "Dance of Blood",
+        "global_prev": "Bottleneck (Allied 17)",
+        "global_next": "Hysteria (Allied 18)"
+      },
+      "briefing_summary": "After the Paradox Engine escapes London Fortress and the Allies raid Epsilon's Atlantic bases using a rebuilt Chronosphere and Chrono Legions, Rashidi's Moroccan R&D base comes under threat; the Proselyte must escort vital prototypes—including Yuri's own research—into underground tunnels.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Lizard_Brain"]
+    },
+    {
+      "number": 19,
+      "code": "EBLOOD",
+      "scenario": "EBLOOD.MAP",
+      "title": "Dance of Blood",
+      "date": "1984",
+      "location": "Totoya Island, Fiji, South Pacific",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Lizard Brain",
+        "campaign_next": "Machinehead",
+        "global_prev": "Metaphor (COOP-E09)",
+        "global_next": "Power Hunger (Soviet 19)"
+      },
+      "briefing_summary": "Forced by the Paradox Engine and stiff Chinese resistance to deploy his ultimate Moon-born ace card early, Yuri dispatches a lunar shuttle carrying Libra ('The Creation') to Totoya Island, where PsiCorps must defend the landing zone against an intercepting Chinese fleet.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Dance_of_Blood"]
+    },
+    {
+      "number": 20,
+      "code": "EHEAD",
+      "scenario": "EHEAD.MAP",
+      "title": "Machinehead",
+      "date": "1984",
+      "location": "Kashmir",
+      "subfaction": "PsiCorps",
+      "chronology": {
+        "campaign_prev": "Dance of Blood",
+        "campaign_next": "Obsidian Sands",
+        "global_prev": "Thread of Dread (Soviet 20)",
+        "global_next": "Blood Rage (ERAGE)"
+      },
+      "briefing_summary": "After defying Yuri in Singapore, Chinese forces (including Dr. Yunru) lure PsiCorps into a trap in Kashmir and target Libra. Before her suppressor malfunctions and sends her berserk (leading directly into Blood Rage), Libra subconsciously reads the minds of Yunru's companions, uncovering Rashidi's secret pact.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Machinehead"]
+    },
+    {
+      "number": 21,
+      "code": "ESANDS",
+      "scenario": "ESANDS.MAP",
+      "title": "Obsidian Sands",
+      "date": "1984",
+      "location": "Bissau, Guinea-Bissau (Ruins of an African palace)",
+      "subfaction": "PsiCorps / Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "Machinehead",
+        "campaign_next": "Unthinkable",
+        "global_prev": "Blood Rage (ERAGE)",
+        "global_next": "Neuromancers (COOP-E11)"
+      },
+      "briefing_summary": "Having learned through Libra's mind-read that Rashidi traded the stolen final MIDAS warhead to Yunru in exchange for advanced tech, Yuri deploys Libra and Epsilon forces directly to Bissau to annihilate Rashidi and his loyalists beneath the ruins of his African palace.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Obsidian_Sands"]
+    },
+    {
+      "number": 22,
+      "code": "ETOTAL",
+      "scenario": "ETOTAL.MAP",
+      "title": "Unthinkable",
+      "date": "1985 (several weeks after Obsidian Sands)",
+      "location": "Pensacola Mountains, Antarctica",
+      "subfaction": "Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "Obsidian Sands",
+        "campaign_next": "Reality Check",
+        "global_prev": "Parasomnia (Allied Special Op, early phase)",
+        "global_concurrent": "Earthrise (Soviet 22)"
+      },
+      "briefing_summary": "Having traced Epsilon's Antarctic headquarters via captured bases, the Allies make landfall with the Paradox Engine through ice melted by the Mental Omega Device's psychic energy. While Yuri prepares the endgame, the Proselyte defends the Headquarters perimeter.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Unthinkable"]
+    },
+    {
+      "number": 23,
+      "code": "EREALITY",
+      "scenario": "EREALITY.MAP",
+      "title": "Reality Check",
+      "date": "1985",
+      "location": "Epsilon Headquarters, Antarctica",
+      "subfaction": "PsiCorps / Epsilon Headquarters",
+      "chronology": {
+        "campaign_prev": "Unthinkable",
+        "campaign_next": "Babel",
+        "global_prev": "Parasomnia (Allied Special Op, later phase)",
+        "global_concurrent": "Withershins (Allied 23, early phase), Fatal Impact (Soviet 23), Death's Hand (Soviet 24 — Yuri slain)"
+      },
+      "briefing_summary": "As the Allies push toward Yuri's Tower, Libra—traumatized into a near-death reaction by the Soviet attack on Rio's cloning facilities (Exist to Exit)—hunts down and eliminates her cloned Sisters in a maze, hears Yuri's telepathic truth (RCKVID), acquires a Chrono Backpack, and fights past Norio toward the Tower.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Reality_Check"]
+    },
+    {
+      "number": 24,
+      "code": "EMIGDAL",
+      "scenario": "EMIGDAL.MAP",
+      "title": "Babel",
+      "date": "1985 (Act Two Finale)",
+      "location": "Epsilon Headquarters, Antarctica",
+      "subfaction": "Epsilon Army (All wings)",
+      "chronology": {
+        "campaign_prev": "Reality Check",
+        "campaign_next": null,
+        "global_prev": "Withershins (Allied 23), Death's Hand (Soviet 24)",
+        "global_concurrent": "Hamartia (Allied 24), Vanishing Point (Foehn 05)",
+        "global_next": "The Remnant (Foehn 06)"
+      },
+      "briefing_summary": "Opening with Yuri's posthumous message confirming his death in Moscow, the Proselyte and Rahn hold off the Paradox Engine's final assault while guiding the matured Libra into the Mental Omega Device (Yuri's Tower). Despite the Paradox Engine crashing into the tower, the device activates (EPSEND), uniting the world under 'one mind' as the Proselyte ascends as Supreme Leader.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Babel"]
+    }
+  ],
+  "key_cutscenes_and_transcripts": {
+    "RCKVID": {
+      "mission": "Reality Check (Epsilon 23)",
+      "speaker": "Yuri (telepathic message to Libra)",
+      "context": "Delivered across the opening briefing and mid-mission revelation after Libra eliminates her cloned Sisters.",
+      "verbatim_excerpts": {
+        "opening": "Listen well. When the Soviet Union was new, there were those of us that Stalin turned to for our particular skills. We were trained to submit minds to our will, but unexpectedly the Soviets suffered a complete defeat before we were ready. We needed time and the Allies gained control over it. Now, even though time remains our greatest foe, my vision is almost complete...",
+        "climax_revelation": "...only one path forward. The attack in Rio has thrown you into a death experience early, causing your violent reaction. Acting on instinct, in rage you found and eliminated the source of your pain: your Sisters. The device attached to your spine was made to channel their thoughts and powers, and protect you. Now that they are all gone, you realized the truth: they were the source of your very existence. Yes, their fear no longer disturbs you, and with the Proselyte's aid, you've mastered your powers. But this isn't what you were looking for. I have plunged the world into war to find its psychics. I created you, to connect them all as one. Yet, it was different to what I have seen. Afraid of repeating mistakes, I have made some of my own. Against all odds, we have completed our network of Psychic Beacons and Amplifiers across the globe. And the Tower... Babel rebuilt, will merge the minds of the world, revealing all its secrets to us. You are the proof it is possible, and the key to this hivemind. Use my device to make it a reality. You can end this conflict, and with the knowledge of the world, discover the truth of our existence. — Yuri"
+      },
+      "source_urls": ["https://moapyr.fandom.com/wiki/Reality_Check"]
+    },
+    "BABEL_OPENING": {
+      "mission": "Babel (Epsilon 24)",
+      "speaker": "Yuri (pre-recorded posthumous message to The Proselyte)",
+      "verbatim_text": "If you've received this message, it means I'm dead. To carry my psychic legacy, you must know the truth and this is the only truth I can give you now. Decades ago, I whispered words of persuasion as an Adviser to Stalin, fueling his drive for world domination, while in the conquered nations my own PsiCorps searched for more of us, those gifted with terrific powers. Having lost grasp on the world, I've been forced back into hiding by the Allies until their influence has weakened and a puppet premier has been appointed. I managed to make my way back into the Kremlin and continued my search, gathering subjects from all around the world. Our powers kept growing, but eventually I realized it was all futile; with all my knowledge I could not understand the reason why we came to be. For years I've worked persistently to further my research and my own capabilities, but my mind was not enough - I couldn't learn the truth alone. Then, the impossible happened, and I understood. With the minds of the entire world to command, and all of its knowledge to conquer, I would be able to. The technology works, Libra is a living proof of that - the prototype hivemind I created from and by connecting the psychics I managed to find, channeling and reinforcing their powers. That's why for every psychic killed, she lives through a death, which turned her unstable. But death is inevitable and the hivemind must learn to suffer through it. With her experiences, she will make the foundation of this psychic network and once the Mental Omega Device is activated, Libra will learn and speak all the words of the world - if she can handle them, that is.",
+      "source_urls": ["https://moapyr.fandom.com/wiki/Babel"]
+    },
+    "EPSEND": {
+      "mission": "Babel (Epsilon 24 Epilogue / Finale)",
+      "context": "Triggered upon Libra entering the Mental Omega Device (Yuri's Tower) while the Paradox Engine crashes into the Tower.",
+      "canonical_events": [
+        "Libra interfaces with the Mental Omega Device, unleashing its global psychic wave across Earth before falling into exhausted rest.",
+        "Although the Allied Paradox Engine crashes into the Tower and partially impairs its reach (leaving isolated pockets such as Point Hope / Foehn sanctuaries shielded by the Golden Wind), nearly all of humanity is brought under 'one mind'.",
+        "The Allies, Soviet Union, China, and Latin Confederation collapse as independent nations and free will are extinguished.",
+        "Visual aftermath depicts Epsilon monuments (including a Statue of Yuri erected over the ruins of the Statue of Liberty).",
+        "The PsiCorps Proselyte ascends as Supreme Leader of the Epsilon Empire, ruling from Antarctica to fulfill Yuri's quest to understand the origin of psychics, directly setting up Foehn Origins Mission 06: The Remnant."
+      ],
+      "source_urls": [
+        "https://moapyr.fandom.com/wiki/Babel",
+        "https://moapyr.fandom.com/wiki/Mental_Omega_Device",
+        "https://moapyr.fandom.com/wiki/The_Remnant"
+      ]
+    }
+  }
+}

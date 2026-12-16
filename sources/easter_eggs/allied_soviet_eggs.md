@@ -1,0 +1,2079 @@
+# Mental Omega 3.3.6 同盟国与苏联战役全86章彩蛋与隐藏触发器总览
+
+> 生成时间：2026-12-16T05:30:23.074Z  
+> 数据来源：`D:\Mental Omega\expandmo95..99.mix`、`MapsMO\Cooperative\*.map`、`sources/maps_raw/{allied,soviet}/*.json`、`sources/missions/*.json`、`sources/mission_arsenals/{allied,soviet}/*.json`、`sources/csf/*.json` 及 `moapyr.fandom.com` 官方维基交叉核验。
+
+## 全局统计摘要
+
+- 覆盖章节总数：**86**（盟军 **43** 章 + 苏联 **43** 章）
+- 含官方 `CoreDestroyed` 彩蛋音效的章节：**83** / 86（另 `SARMS` 含无音效“天启原型车(MAMU)”隐藏支线，`ALLEND`/`SOVEND` 为结局过场）
+- 累计 `CoreDestroyed` 彩蛋触发点：**172** 处
+- 维基交叉核验章节数：**85** / 86
+
+> **小说化使用原则（Canon-Safe）**：所有彩蛋均须服务于战场质感、人物性格或冷幽默调剂，**绝不改变既定正史胜负、角色生死（如鲍里斯之死、西格弗里德留守、卡维利退休等）与战争走向**。破坏性/极度超现实恶搞彩蛋（如JOJO压路机、动物园献祭召唤暴龙、SLA超人解谜副本）建议采用**克制写意/侧写隐喻/战地传闻**方式融入。
+
+## 一、同盟国联军篇（Allied Nations — 43章）
+
+### 01. AREDDAWN — 赤色黎明（Red Dawn Rising）
+- **章节文件**：`chapters/01_allied/01_AREDDAWN.md` | **分类**：`Act1` | **地图**：`AREDDAWN.MAP`（`expandmo97.mix`）
+- **统计**：触发器 184 个 | 主彩蛋触发器 12 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁五角大楼及盟军基地周围全部13面美国国旗后，五角大楼旁会出现4座老兵光棱塔（因距离无法充能连接），联络官调侃“超炫酷的欧洲实验型防御塔”（[OTHER]Anachronism / Anachronism 2）；占领/进入左下角特定建筑还有Bonus Mansion Crate。地图上亦放置了卡维利将军(CARV)。
+- **地图编辑器精确触发点**：
+  - `[01000107]` **[OTHER]Paradrop in advance - H** — 条件: Elapsed time(0,60)；部队: Reinforcements[8xE1,6xGGI]
+  - `[01000183]` **[OTHER]HINT Bulldog** — 条件: Elapsed time(0,180)
+    - CSF `MISSION:RISINGBB`：EN "Bulldog can switch to a target painter to make its enemies more vulnerable." / ZH "斗牛犬坦克可以将主炮切换为目标锁定器使敌军单位变得更脆弱。"
+  - `[01000187]` **[OTHER]Pentagon Must Not Be Destroyed** — 条件: Elapsed time(0,50)
+    - CSF `MISSION:RISINGR`：EN "Commander, the Pentagon is our base of operations. It must NOT be destroyed!" / ZH "指挥官， 五角大楼是我们的行动基地。 一定不能让它被摧毁 ！"
+    - CSF `MISSION:RISINGRR`：EN "HINT - Engineers can fix buildings. Use them to repair the Pentagon if needed." / ZH "提示 - 工程师可以维修建筑， 如有必要的话可以让他们修复五角大楼。"
+  - `[01000245]` **[OTHER]Anachronism** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAUSFGL)
+  - `[01000255]` **[OTHER]Anachronism 2** — 条件: Elapsed time(0,3)
+    - CSF `mission:risingzz`：EN "Nice. Now we have room for these super-duper-experimental turrets from Europe." / ZH "很好， 现在我们有足够空间来召唤这些炫酷的欧洲实验型防御塔了。"
+  - `[01000306]` **[OTHER]Hospital** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:RISINGZX`：EN "HINT - Capturing the Tech Hospital will allow your troops to regain health over time." / ZH "提示 - 占领科技医院可以使你的步兵获得额外治疗。"
+  - `[01000609]` **[OTHER]Delete Medium Hard Abrams** — 条件: Elapsed time(0,0)；部队: Delete Easy Abrams[9xABRM]
+  - `[01000616]` **[OTHER]HINT Garrison Buildings** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:RISINGW`：EN "HINT - Garrison the buildings near the shores to fire at the enemies as they land." / ZH "提示 - 进驻海岸的平民建筑物以在敌军登陆时发动攻击。"
+  - `[01000637]` **[OTHER]Bonus Mansion Crate** — 条件: Elapsed time(0,0) + Tech/Unit exists (Ares)(2,1,CAWASH09)；箱子: Money (3000)@JB
+  - `[01000639]` **[OTHER]HINT Aeroblaze** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:RISINGY`：EN "The Aeroblaze is our heavy anti-air, and can switch to a long-range "sniping mode"." / ZH "天火坦克是我们的重型防空单位， 它们还可以将武器切换为射程更远的“远程模式”。"
+  - `[01000653]` **[OTHER]Repair Bridge** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:RISINGXD`：EN "Looks like the bridges have collapsed. You'll have to get Engineers for repairs." / ZH "看来这座桥被毁了。 你需要派遣工程师去修复它。"
+  - `[01000657]` **[OTHER]Machine Shop** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:RISINGZY`：EN "HINT - Capturing the Tech Machine Shop will allow your units to acquire repairs." / ZH "提示 - 占领科技机械车间可以使你的单位获得额外修复。"
+- **特殊配置/客串单位与地标**：`CARV`(卡维利将军, Europeans House, ×1)；`CAPOWR`(科技发电厂, Neutral House, ×2, 绑定:[BASE]Power Plant trigger)；`GAPILE`(盟军兵营, Europeans House, ×1, 绑定:[OTHER]Give Barracks)；`GACNST`(盟军建造场, Europeans House, ×1, 绑定:[BASE]Enable Patriots 1)；`GAPILE`(盟军兵营, Europeans House, ×1, 绑定:[OTHER]Give Barracks 2nd - E)
+- **局部规则覆写（Notable Overrides）**：`CAUSFGL`, `CAWASH09`, `CAWASH14`, `ETNK`, `FV`, `GACNST`, `GAPILE`, `NAWEAP`, `PROPA`, `SCAR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：可写“拆旗清障腾出射界”：五角大楼外围旗杆在炮火与工兵清障中悉数倒下后，欧联提前空运/测试的四座早期光棱实验塔（彼此尚无法串联充能）在草坪边缘紧急上线，通信官用略带荒诞的冷幽默缓解首都保卫战的窒息感；同时让退休却坚持坐镇指挥的卡维利将军在镜头一角露面。
+
+### 02. AEAGLESFLY — 鹰击长空（Eagle Fly Free）
+- **章节文件**：`chapters/01_allied/02_AEAGLESFLY.md` | **分类**：`Act1` | **地图**：`AEAGLESFLY.MAP`（`expandmo97.mix`）
+- **统计**：触发器 120 个 | 主彩蛋触发器 24 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 地图左下角篝火旁有3名精英守卫大兵([SURVIVORS]Survivors 2，致敬RA2《Eagle Dawn》)；2) 中右方被拒马、岩石和科技炮台掩体困住的精英艾布拉姆斯坦克([SURVIVORS]Survivors Secret)，需派工程师进入招募。
+- **地图编辑器精确触发点**：
+  - `[01000034]` **[OTHER]/Tesla Reactors Detected** — 条件: Elapsed time(0,82)
+    - CSF `MISSION:AEF17`：EN "We have located the enemy Tesla Reactors powering the Tesla Coils." / ZH "我们已经定位了为磁暴线圈供电的磁能反应炉。"
+    - CSF `MISSION:AEF35`：EN "Agent Tanya will help the Spies get to the Tesla Reactors. Do not lose her." / ZH "特工谭雅会协助间谍们渗透磁能反应炉。 不要让她牺牲。"
+  - `[01000056]` **[OTHER]/BridgeHuts** — 条件: Elapsed time(0,80)
+    - CSF `MISSION:AEF12`：EN "We're almost done fixing this bridge. Send an Engineer into a Bridge Repair Hut." / ZH "派一名工程师进入桥梁维修小屋， 我们就能很快修好这座桥。"
+  - `[01000064]` **[OTHER]/Tesla Coils Must Power Down** — 条件: Elapsed time(0,92)
+    - CSF `MISSION:AEF15`：EN "The only way we can get past the Soviet Tesla Coils with a limited force" / ZH "在部队有限的情况下， 我们唯一能够通过苏联磁暴线圈的方法"
+    - CSF `MISSION:AEF16`：EN "is to attack when a Spy shuts their power grid down for a minute and a half." / ZH "就是在间谍切断敌军电力的时候进攻。 断电会持续一分三十秒。"
+  - `[01000108]` **[OTHER]/Money Crates** — 条件: Elapsed time(0,60)；箱子: Money (3000)@DH, Money (3000)@DI, Money (3000)@DV
+    - CSF `MISSION:AEF13`：EN "We've managed to find some resources hidden deep in the Academy." / ZH "我们找到了藏在学院地下的物资。"
+  - `[01000115]` **[OTHER]/AirforceHQ Exists2** — 条件: Elapsed time(0,12)；部队: 12 Rocketeers[12xJUMPJET]
+    - CSF `MISSION:AEF34`：EN "The Rocketeers will assist you. These aerial soldiers can deal with troops fast." / ZH "火箭飞行兵会为你提供支援， 这些空中战士可以轻而易举地消灭敌方的步兵。"
+  - `[01000122]` **[OTHER]/WarFac Exists2** — 条件: Elapsed time(0,20)；部队: 4 Bulldogs[6xETNK]
+  - `[01000124]` **[OTHER]/RefExists 2** — 条件: Elapsed time(0,15)；部队: Allied Engineer[1xCMIN]
+  - `[01000126]` **[OTHER]/Tanya Dies After Chapel** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,TANY)
+    - CSF `MISSION:AEF14`：EN "Tanya has been incapacitated. We'll try to recover her from the battlefield." / ZH "谭雅失去作战能力了。 我们会让她从战场上撤离。"
+  - `[01000166]` **[OTHER]/Abrams** — 条件: Elapsed time(0,600)；部队: Abrams[2xABRM,2xETNK]
+  - `[01000168]` **[OTHER]/Do not get Tanya killed** — 条件: Elapsed time(0,117)
+    - CSF `MISSION:AEF02`：EN "We need our air force back to counter the Soviet invasion from Latin America." / ZH "我们需要夺回空军， 以应对来自拉丁美洲的苏联入侵。"
+    - CSF `MISSION:AEF03`：EN "The Air Force Academy Chapel and all of its resources must be recaptured." / ZH "必须重新占领空军学院礼拜堂并夺回里面的所有物资。"
+  - `[01000196]` **[OTHER]/Early Para** — 条件: Elapsed time(0,124)；部队: Para Strike Early[6xE2,2xFLAKT]
+  - `[01000202]` **[OTHER]/Early Rhino** — 条件: Elapsed time(0,275)；部队: Rhino Early[2xHTNK]
+  - `[01000207]` **[OTHER]/Early Ivan** — 条件: Elapsed time(0,401)；部队: Early Ivan[1xIVAN,2xSHK]
+  - `[01000221]` **[OTHER]/Barrel Dead** — 条件: Destroyed by anything(0,0)；关联对象: CARRELS(USSR House@67,131)
+  - `[01000253]` **[OTHER]/Abrams EM** — 条件: Elapsed time(0,300)；部队: Abrams[2xABRM,2xETNK]
+  - `[01000280]` **[OTHER]/Backdoor** — 条件: Elapsed time(0,300) + Tech/Unit exists (Ares)(2,1,TANY)
+    - CSF `MISSION:AEF25`：EN "HINT - Get Tanya into a Stallion and use her to attack the Soviet base from behind." / ZH "提示 - 让谭雅进入千里马运输直升机， 并从苏联基地后方进行偷袭。"
+  - `[01000295]` **[OTHER]/No Stormchilds Explain** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:AEF29`：EN "As we feared, the Soviets looted all plans and elements from the Stormchild" / ZH "正如我们所惧怕的那样， 苏联从风暴之子战机的装配线上夺走了"
+    - CSF `MISSION:AEF30`：EN "assembly line. Perhaps they're kept in the primary Soviet base in this area." / ZH "所有的计划和配件。 也许它们被存放在区域内的苏联主要基地里。"
+  - `[01000297]` **[SURVIVORS]Survivors 2** — `[CoreDestroyed]`；条件: Ares/EMP/Owner event(0,0)；关联对象: GGI(Pacific House@109,178), GGI(Pacific House@111,177), GGI(Pacific House@111,179)
+  - `[01000303]` **[OTHER]Sell Tesla Reactors Do** — 条件: Elapsed time(0,10)；关联对象: NAPOWR(USSR House@22,108), NAPOWR(USSR House@22,106), NAPOWR(USSR House@17,106), NAPOWR(USSR House@17,108)
+    - CSF `MISSION:AEF31`：EN "The Soviets have realized what we're doing. The Tesla Reactors are gone." / ZH "苏联发现了我们的行动， 并拆除了磁能反应炉。"
+  - `[01000305]` **[OTHER]/Tanya No Lose Anymore** — 条件: Elapsed time(0,15) + Tech/Unit exists (Ares)(2,1,TANY)
+    - CSF `MISSION:AEF32`：EN "We've got the Chapel. This mission will no longer end in failure if Tanya falls." / ZH "我们夺取了礼拜堂。 现在谭雅被击倒将不再会导致任务失败。"
+  - *（其余 4 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`GAWEAP`(盟军战争工厂, USSR House, ×1, 绑定:[OTHER]/WFac Dead)
+- **局部规则覆写（Notable Overrides）**：`NAWEAP`, `SCAR`, `TANY`
+- **小说可用文学化切入点（Canon-Safe Hook）**：适合穿插为谭雅突袭空军学院时的侧翼搜救微场景：寒风中围着篝火取暖、冻得瑟瑟发抖却仍死守哨位的三名守卫大兵归队；以及在岩石与铁丝网后抢修出一辆被遗弃的艾布拉姆斯坦克，补充地面突击火力而不改变主线结局。
+
+### 03. AROADTRIP — 旅途之路（Road Trippin'）
+- **章节文件**：`chapters/01_allied/03_AROADTRIP.md` | **分类**：`Act1` | **地图**：`AROADTRIP.MAP`（`expandmo97.mix`）
+- **统计**：触发器 83 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：派工程师修复边境受损的“欢迎来到德克萨斯”路牌，触发[OTHER]/The Wall Yes：周围凭空升起一圈混凝土科技墙并刷出资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000016]` **[OTHER]/The Wall No** — 条件: Entered by(0,4)
+    - CSF `MISSION:ROT23`：EN "WARNING - They got through! We should have built that reinforced border after all." / ZH "警告 - 他们过来了 ！ 也许我们真的应该在边界上修一座强化墙的..."
+  - `[01000019]` **[OTHER]/The Wall Yes** — `[CoreDestroyed]`；条件: Entered by(0,0)；箱子: Money (3000)@CP；关联对象: CAWTXS(Europeans House@102,87)
+  - `[01000038]` **[OTHER]/Repair IFVs** — 条件: Elapsed time(0,22)；部队: Engi Garrison 15[1xENGINEER,1xFV]; Engi Garrison 16[1xENGINEER,1xFV]
+  - `[01000056]` **[OTHER]/Bonus Landing Zone** — 条件: Elapsed time(0,110)；部队: New Zone Drop[3xE1,1xGGI]
+    - CSF `MISSION:ROT08`：EN "Commander, an additional landing zone has been prepared." / ZH "指挥官， 一个额外的扩展跑道已经准备完毕。"
+  - `[01000172]` **[OTHER]/Bonus Landing Zone 2** — 条件: Elapsed time(0,350)
+    - CSF `MISSION:ROT09`：EN "Commander, another landing zone has been prepared." / ZH "指挥官， 又有一个额外的扩展跑道准备好了。"
+  - `[01000198]` **[OTHER]/Kirovs Left The Area** — 条件: Ares/EMP/Owner event(0,3)
+    - CSF `MISSION:ROT21`：EN "Kirov Airships have left the area - MISSION FAILED" / ZH "基洛夫飞艇离开了这片区域 - 任务失败"
+  - `[01000204]` **[OTHER]/2x5 GGIs** — 条件: Elapsed time(0,25)；部队: 5 GGI 1[8xGGI]; 5 GGI 2[8xGGI]
+  - `[01000220]` **[OTHER]/Self Jaguar** — 条件: Tech/Unit exists (Ares)(2,1,JTNK) + Elapsed time(0,85)；部队: SelfJaguar[1xJTNK]
+- **特殊配置/客串单位与地标**：`GACNST`(盟军建造场, Europeans House, ×1, 绑定:[OTHER]/Sell Euro ConYard)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `CALGHT01`, `ENGINEER`, `GACNST`, `JUMPJET`
+- **小说可用文学化切入点（Canon-Safe Hook）**：公路逃亡途中的黑色幽默插曲：莫拉莱斯阻击战的紧张转场里，一名较真的美国工兵顺手修好了弹痕累累的“Welcome to Texas”州界牌，还用随车预制板加固了一圈路障，结果真在路牌后的补给箱里翻出了应急军费。
+
+### 04. COOP-A01 — 流浪车手（Low Rider）
+- **章节文件**：`chapters/01_allied/04_COOP-A01.md` | **分类**：`CoOp` | **地图**：`coop_ala.map`（`MapsMO\Cooperative\coop_ala.map`）
+- **统计**：触发器 62 个 | 主彩蛋触发器 4 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：地图隐藏好莱坞动作影星阿诺(ARND)、史泰龙(STLN)、克林特-西木(CLNT)为敌方阵营作战（MISSION:ALA07：“好莱坞的动作英雄们居然在为敌人而战！”）；南部还有带摄影车(DOLY)的恐龙电影片场与暴龙(DNOA)，触发[CRATES]/Egg Text（MISSION:ALA12：“看来拉丁同盟也非常热衷于恐龙题材的电影？！”）。
+- **地图编辑器精确触发点**：
+  - `[01000027]` **[CRATES]/Egg P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)
+  - `[01000154]` **[CRATES]/Egg P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)
+  - `[01000202]` **[OTHER]/Reveal Action Heroes** — 条件: Elapsed time(0,72)
+    - CSF `MISSION:ALA07`：EN "Hollywood's action heroes are fighting for the enemy! Do they think this is a movie!?" / ZH "好莱坞的动作英雄们居然在为敌人而战 ！ 他们以为这是在拍电影吗？ ！"
+  - `[01000206]` **[OTHER]/White Phosphorus** — 条件: Elapsed time(0,215)
+    - CSF `MISSION:ALA10`：EN "Be careful. The Soviets are using dangerous white phosphorus against our forces!" / ZH "当心， 苏联正在使用危险的白磷来对付我军部队。"
+- **特殊配置/客串单位与地标**：`ARND`(法兰克福特, Neutral, ×1, 绑定:[SETUP]/P3 Change Timed)；`STLN`(史泰龙, Neutral, ×1, 绑定:[SETUP]/P4 Change Timed)；`DNOA`(暴龙, Neutral, ×1)；`CLNT`(克林特-西木, Neutral, ×1, 绑定:[SETUP]/P4 Change Timed)；`DOLY`(摄影车, Neutral, ×2)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`FBOAT`(渔船, Neutral, ×1)；`CAWASH17`(自然历史博物馆, Neutral, ×1)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[SETUP]/P3 Change)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[SETUP]/P2 Change)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[SETUP]/P4 Change)；`CAUSFGL`(美国旗帜, Neutral, ×1, 绑定:[SETUP]/P1 Change)
+- **局部规则覆写（Notable Overrides）**：`ARND`, `CAWASH17`, `CLNT`, `DNOA`, `JTNK`, `MORALES`, `NAHAND`, `NAWEAP`, `STLN`, `TANY`, `UnitedStates`
+- **小说可用文学化切入点（Canon-Safe Hook）**：极佳的战地荒诞感素材：美墨边境工业区混乱交火中，盟军侦察兵在废弃制片厂外墙看到摄制轨道车与恐龙道具模型（甚至被拉丁同盟军征用充当路障），无线电里吐槽拉丁民兵“把好莱坞B级片搬上了真战场”，保留写实基调的同时暗藏双料致敬。
+
+### 05. AHEAVENHELL — 天堂与地狱（Heaven and Hell）
+- **章节文件**：`chapters/01_allied/05_AHEAVENHELL.md` | **分类**：`Act1` | **地图**：`AHEAVENHELL.MAP`（`expandmo97.mix`）
+- **统计**：触发器 173 个 | 主彩蛋触发器 9 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：清除左上角海军基地入口的水雷并派遣单位进入，触发[EGG]Reinforcements（1艘气垫船+2辆斗牛犬+1辆艾布拉姆斯）及[EGG]Crate / Crate 2资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000063]` **[Other]/Aegis Introduction** — 条件: Build specific unit type(0,26) + Elapsed time(0,10)
+    - CSF `MISSION:HNH28`：EN "The Aegis Cruiser is our anti-air naval unit. Use it to eliminate Soviet air threats." / ZH "神盾巡洋舰是我们的对空海军单位， 利用它们来抵抗苏联的空军。"
+  - `[01000179]` **[EGG]Crate 2** — `[CoreDestroyed]`；条件: Entered by(0,0)；箱子: Money (3000)@FN；关联对象: CAWHEE(Neutral House@64,165)
+  - `[01000181]` **[EGG]Reinforcements** — `[CoreDestroyed]`；条件: Entered by(0,0)；部队: Egg Reinforce[1xLCRF,2xETNK,1xABRM]
+  - `[01000196]` **[Other]/Power Turbine Introduction A** — 条件: Building exists(0,5) + Building exists(0,0)
+    - CSF `MISSION:HNH29`：EN "HINT - Power Turbines are upgrades that increase the efficiency of Power Plants." / ZH "提示 - 动力涡轮升级可以提升发电厂的发电效率。"
+  - `[01000259]` **[EGG]Crate** — `[CoreDestroyed]`；条件: Entered by(0,0)；箱子: Money (3000)@DC
+  - `[01000296]` **[Other]/Power Turbine Introduction B** — 条件: Building exists(0,7) + Building exists(0,0)
+    - CSF `MISSION:HNH29`：EN "HINT - Power Turbines are upgrades that increase the efficiency of Power Plants." / ZH "提示 - 动力涡轮升级可以提升发电厂的发电效率。"
+  - `[01000390]` **[Other]/Bulldoges Much Bulldoges** — 条件: Elapsed time(0,15)；部队: Bulldogs 145[2xETNK,1xABRM]; Bulldogs 147[2xETNK,1xABRM]; Bulldog 149[2xETNK,1xABRM]
+  - `[01000392]` **[Other]/Allied War Fac Exists -> Bulldog Reinforcement** — 条件: Building exists(0,4)
+  - `[01000522]` **[Other]/Delete Desolators in EM** — 条件: Elapsed time(0,4)；部队: Delete Desolator[1xDESO]
+- **特殊配置/客串单位与地标**：`ROLLER`(蒸汽压路机, Neutral House, ×1)；`CAOILD`(科技钻油井, USSR House, ×4, 绑定:[Setup]Tech structure Easy)；`NACNST`(苏联建造场, Warehouse House, ×1, 绑定:[Production]CY Change Owner to Latin)
+- **局部规则覆写（Notable Overrides）**：`BGGY`, `CAMISC0X`, `CIVSTM`, `GHOST`, `HTK`, `HTNK`, `HumveeGun`, `JTNK`, `MOTOR`, `NAWEAP`, `TANY`, `TanyaLaserWH`
+- **小说可用文学化切入点（Canon-Safe Hook）**：可写为诺福克/沿岸扫雷行动的战术红利：盟军工兵排雷艇冒死清开水雷阵后，意外接应了一支被封锁在盲区湾口、无线电失联已久的陆战装甲小队（两辆斗牛犬与一辆艾布拉姆斯），为苦战中的登陆部队提供合理增援。
+
+### 06. COOP-A02 — 光辉岁月（Good Old Times）
+- **章节文件**：`chapters/01_allied/06_COOP-A02.md` | **分类**：`CoOp` | **地图**：`coop_asarin.map`（`MapsMO\Cooperative\coop_asarin.map`）
+- **统计**：触发器 74 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：收集地图上的特定升级箱触发[CRATE]/Egg（MISSION:ASARIN13：“从工具箱中获得的升级设备同样可以作用在战鹰直升机上”），强化谭雅与战鹰直升机渗透苏军领地时的战力。
+- **地图编辑器精确触发点**：
+  - `[01000038]` **[OTHER]/Warning** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:ASARIN02`：EN "Be warned Commanders, This single Warhawk and Agent Tanya are essential to" / ZH "小心了指挥官们， 谭雅和战鹰直升机对这次任务的成败"
+    - CSF `MISSION:ASARIN03`：EN "this mission's success. We don't know what the Soviets are hiding in their lands." / ZH "至关重要。 我们不知道苏联在他们自家领地上都安排了什么“惊喜”。"
+  - `[01000044]` **[OTHER]/Already Testing** — 条件: Elapsed time(0,50)
+    - CSF `MISSION:ASARIN04`：EN "Looks like these houses are empty, but enemy soldiers might still hide in the others." / ZH "看起来这些房屋都空了， 但是敌人可能会藏匿在其他房屋里。"
+  - `[01000046]` **[OTHER]/Railgun IFV** — 条件: Elapsed time(0,90)
+    - CSF `MISSION:ASARIN05`：EN "We've equipped this IFV with our newest portable laser. Use Tanya to operate it." / ZH "这辆步兵战车装备了我们的第一具移动式激光炮， 谭雅可以进入战车并操纵它。"
+  - `[01000056]` **[OTHER]/Jamming Over** — 条件: Elapsed time(0,605) + Tech/Unit exists (Ares)(2,1,COMA)；部队: 27 Scout[2xHTK,6xFLAMER]
+    - CSF `MISSION:ASARIN07`：EN "WARNING - Warhawk is no longer invisible on the enemy radar!" / ZH "警告 - 战鹰直升机不能够在敌方雷达上隐形了 ！"
+  - `[01000078]` **[OTHER]/Reveal** — 条件: Elapsed time(0,120)
+    - CSF `MISSION:ASARIN08`：EN "We've received some intel on Soviet defensive installations in the area." / ZH "我们获得了苏联在这片区域防御部署的一些情报。"
+  - `[01000085]` **[OTHER]/Ivan Dead Result** — 条件: Elapsed time(0,5)；部队: Dog Assault[18xDOG]；关联对象: CABARR01(Neutral@69,131)
+  - `[01000097]` **[OTHER]/Spotlight Results** — 条件: Elapsed time(0,5)；部队: 27 Scout[2xHTK,6xFLAMER]; Dog Assault[18xDOG]; Dog Assault[18xDOG]
+    - CSF `MISSION:ASARIN09`：EN "You've been spotted! Enemy forces are approaching your team!" / ZH "你们被发现了 ！ 敌军部队正在接近 ！"
+  - `[01000220]` **[CRATE]/Egg** — `[CoreDestroyed]`；条件: Local is set(0,4) + Local is set(0,5) + Local is set(0,6) + Local is set(0,7) + Local is set(0,8) + Local is set(0,9)；部队: Warhawk Buff[1xNCHF]
+    - CSF `MISSION:ASARIN13`：EN "The equipment from the crates has enhanced the Warhawk as well." / ZH "从工具箱中获得的升级设备同样可以作用在战鹰直升机上。"
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral, ×8)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`NAHAND`(苏联兵营, Neutral, ×2, 绑定:[SETUP]/P4 Change)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[SETUP]/P4 Change)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[SETUP]/P3 Change)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[SETUP]/P3 Change)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[SETUP]/P4 Change Later)；`CAOILD`(科技钻油井, Neutral, ×4, 绑定:[SETUP]/P3 Change)
+- **局部规则覆写（Notable Overrides）**：`DMCV`, `DUMMYDUMMY`, `NACNST`, `NAHAND`, `NAWEAP`, `TANY`
+- **小说可用文学化切入点（Canon-Safe Hook）**：可写为战前/敌后空降补给细节：战鹰直升机（Warhawk）与装载便携激光炮的步兵战车（FV）在敌后低空掠过，后勤空投的隐蔽补给箱里的模块居然直接适配了战鹰火控系统，让谭雅的孤军渗透多了一线底气。
+
+### 07. ABADAPPLE — 坏苹果（Bad Apple）
+- **章节文件**：`chapters/01_allied/07_ABADAPPLE.md` | **分类**：`Act1` | **地图**：`ABADAPPLE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 189 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：清理地图中上方的反登陆拒马与2艘台风潜艇后派单位抵达该滩头，触发Player wants an egg：空降4名海豹突击队、2辆斗牛犬和2名镇暴步兵。
+- **地图编辑器精确触发点**：
+  - `[01000286]` **Player wants an egg** — `[CoreDestroyed]`；条件: Entered by(0,0)；部队: Tank Reinforcements[4xGHOST,2xETNK2,2xRIOT]
+- **特殊配置/客串单位与地标**：`CRUISE`(游轮, Neutral House, ×1)；`RDROLLER`(压路机, Neutral House, ×1)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 96)；`GAPILE`(盟军兵营, FriendlyUS House, ×1, 绑定:Reclaimed Barracks)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 91)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 144)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 92)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 93)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 94)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Capture 95)；`CAPOWR`(科技发电厂, Headquaters House, ×1, 绑定:Destroy Power 1)；`CAORAN`(圆顶教堂, Neutral House, ×1)
+- **局部规则覆写（Notable Overrides）**：`AudioVisual`, `CAOILD`, `CAPOWR`, `DUMMYDUMMY`, `GAPILE`, `GAWEAP`, `NACNST`, `NAHAND`, `NAWEAP`, `PsychicBeaconSpecial`, `SCAR`, `YASPOT`, `EVA_BuildingOnLine`
+- **小说可用文学化切入点（Canon-Safe Hook）**：自然融入纽约反攻登陆战：原定作为佯攻或备用滩头的北部栈桥被工兵与驱逐舰硬生生撕开后，后方司令部果断将预备空降连（海豹与镇暴部队）投送至此，形成意料之外的侧翼钳形攻势。
+
+### 08. ABMIND — 美丽心灵（Beautiful Mind）
+- **章节文件**：`chapters/01_allied/08_ABMIND.md` | **分类**：`Act1` | **地图**：`ABMIND.MAP`（`expandmo97.mix`）
+- **统计**：触发器 112 个 | 主彩蛋触发器 29 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 修复芝加哥水塔([OTHER]/Water Healing)获装甲与资金箱；2) 修复西尔斯/威利斯大厦([OTHER]/Willis Actually)获资金箱；3) 摧毁草地/陆地上的异常船只([OTHER]/Grassy Boats)获资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000035]` **[OTHER]/BeaconTimerUp** — 条件: Elapsed time(0,584)
+    - CSF `MISSION:BMIND10`：EN "We have lost control of our task force - MISSION FAILED" / ZH "我们失去了对我军的控制 - 任务失败"
+  - `[01000041]` **[OTHER]/We have miscalculated!** — 条件: Elapsed time(0,110)
+    - CSF `MISSION:BMIND09`：EN "WARNING - We have miscalculated." / ZH "警告 - 我们的计算失误了。"
+  - `[01000046]` **[OTHER]/Secondary obj achieved speech** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:OBJC`：EN "Objective complete." / ZH "目标完成"
+  - `[01000052]` **[OTHER]/Warhawks Arrive & Secret Lab Hint** — 条件: Building exists(0,5) + Building exists(0,4)
+  - `[01000059]` **[OTHER]/Warhawks Arrive & Secret Lab Hint 2** — 条件: Elapsed time(0,12)；部队: Warhawk 22[2xCOMA]; Warhawk 23[2xCOMA]
+  - `[01000094]` **[OTHER]/AmplifierTimeUp** — 条件: Elapsed time(0,3750)
+    - CSF `MISSION:BMIND11`：EN "We have lost control of the entirety of Chicago - MISSION FAILED" / ZH "我们失去了对整个芝加哥的控制 - 任务失败"
+  - `[01000096]` **[OTHER]/We have miscalculated again!** — 条件: Elapsed time(0,400)
+    - CSF `MISSION:BMIND08`：EN "WARNING - It appears we have miscalculated again." / ZH "警告 - 我们的计算好像又失误了。"
+  - `[01000167]` **[OTHER]/Abrams** — 条件: Elapsed time(0,315)；部队: Abrams[4xABRM,2xAERO]; Paradrop For Player[4xENFO,4xGHOST,4xRIOT]
+  - `[01000182]` **[OTHER]/Introduce Siege Cadre** — 条件: Building exists(0,2) + Building exists(0,7) + Elapsed time(0,60)
+    - CSF `MISSION:BMIND15`：EN "Our newest Siege Cadres can use light prism rifles against infantry and structures." / ZH "我们最新式的兵种： 光棱攻城兵可以使用光棱步枪来攻击敌人的步兵和建筑物。"
+  - `[01000193]` **[OTHER]/Introduce Drop Control** — 条件: Elapsed time(0,20) + Building exists(0,5) + Building exists(0,0) + Building exists(0,95)
+    - CSF `MISSION:BMIND16`：EN "HINT - Upgrade the Air Force Command HQ with Drop Control to access Paradrops." / ZH "提示 - 给空军指挥部升级空降控制站可以获得空降部队的权限。"
+  - `[01000203]` **[OTHER]/Iron Curtain** — 条件: Elapsed time(0,45)
+    - CSF `MISSION:BMIND17`：EN "A Soviet Iron Curtain is protecting the Psychic Amplifier. You must destroy it first." / ZH "苏联利用铁幕装置来保护心灵控制增幅器。 先把它摧毁。"
+  - `[01000236]` **[OTHER]/Reinfo for Base Exp 2** — 条件: Elapsed time(0,30)；部队: LCRF Abrams[1xLCRF,2xABRM]
+  - `[01000294]` **[OTHER]/Resource Zone 2** — 条件: Elapsed time(0,360) + Credits check(0,2500)
+    - CSF `MISSION:BMIND12`：EN "Commander, you might want to expand to gain access to resources in the city." / ZH "指挥官， 你可以在城市里扩张并控制有资源的区域。"
+  - `[01000300]` **[OTHER]/Brutal Teams** — 条件: Elapsed time(0,0)；部队: Garrison 124[3xFLAKT,3xE2]
+  - `[01000309]` **[OTHER]/Grassy Boats** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,BOAT)；箱子: Money (3000)@DX, Money (3000)@FB
+  - `[01000323]` **[OTHER]Reinforcements Naval 1EM** — 条件: Elapsed time(0,120)；部队: Reinfo 132[1xLCRF,6xGGI,4xENFO,2xGHOST]; Reinfo 134[1xLCRF,1xABRM,1xAERO]; Reinfo 136[1xLCRF,6xGGI,4xENFO,2xGHOST]
+  - `[01000327]` **[OTHER]Opening Hint** — 条件: Elapsed time(0,25)
+    - CSF `MISSION:BMIND14`：EN "HINT - It might be possible to create an opening to the Soviet base at this location." / ZH "提示 - 可以在这里创造一条通往苏联基地的道路。"
+  - `[01000360]` **[OTHER]/Repair Secret Lab** — 条件: Entered by(0,0)；关联对象: CASLAB(Special House@95,185)
+  - `[01000362]` **[OTHER]/Willis Actually** — `[CoreDestroyed]`；条件: Building exists(0,486)；箱子: Money (3000)@FC；关联对象: CACHIG05(Neutral House@60,75)
+  - `[01000364]` **[OTHER]/Water Healing** — `[CoreDestroyed]`；条件: Entered by(0,0)；箱子: Armor Upgrade@EK, Money (3000)@EL；关联对象: CACHIG06(PsiCorps House@95,119)
+  - *（其余 9 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`CAORAN`(圆顶教堂, Neutral House, ×1)；`CAAIRP`(科技机场, Pacific House, ×1, 绑定:[OTHER]/Airfield Change House)
+- **局部规则覆写（Notable Overrides）**：`AudioVisual`, `JTNK`, `MOTOR`, `NAPSYA`, `SCAR`, `StratoSpecial`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：芝加哥巷战的真实地标质感：在心灵信标笼罩的摩天楼阴影下，盟军部队依托破损的芝加哥水塔与威利斯大厦（Sears/Willis Tower）底层建立临时野战修械所；而在内河/公园干涸岸边搁浅的游艇残骸也成了搜刮战争物资的掩体。
+
+### 09. COOP-A03 — 集体战争（Impersonal War）
+- **章节文件**：`chapters/01_allied/09_COOP-A03.md` | **分类**：`CoOp` | **地图**：`coop_apwar.map`（`MapsMO\Cooperative\coop_apwar.map`）
+- **统计**：触发器 44 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：双方玩家单位抵达地图特定隐藏区域触发[EGG]/P1与[EGG]/P2，获得2个资金补给箱。
+- **地图编辑器精确触发点**：
+  - `[01000139]` **[OTHER]/Shipyard** — 条件: Elapsed time(0,1200)
+    - CSF `MISSION:PWAR07`：EN "Allied Naval Shipyard is now available for construction." / ZH "盟军海军船坞建造权限已开放。"
+  - `[01000157]` **[OTHER]/Reinfo 1** — 条件: Elapsed time(0,300)；部队: Ghost Reinfo[3xGHOST]
+    - CSF `MISSION:P1F`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+  - `[01000161]` **[OTHER]/Reinfo 2** — 条件: Elapsed time(0,360)；部队: GIGGI Reinfo[3xSNIPE]
+    - CSF `MISSION:P2F`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000166]` **[OTHER]/Reinfo Battleship** — 条件: Elapsed time(0,502)；部队: Battleship[1xHCRUIS]
+    - CSF `MISSION:PWAR08`：EN "A Trident has arrived to aid you. Its range and firepower puts old Cruisers to shame." / ZH "一艘三叉戟战列舰前来支援你的行动， 它的射程和火力远超过去的老式巡洋舰。"
+  - `[01000171]` **[OTHER]/Reinfo 2 Rocketeers** — 条件: Elapsed time(0,120)；部队: 8 Rocketeers[8xJUMPJET]
+    - CSF `MISSION:P2F`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000173]` **[OTHER]Expansion Hint** — 条件: Elapsed time(0,80)
+    - CSF `MISSION:PWAR09`：EN "HINT - We have located two possible locations for base expansion." / ZH "提示 - 我们定位了两个可能的扩张基地的位置。"
+  - `[01000193]` **[EGG]/P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)；箱子: Money (3000)@CT, Money (3000)@CU
+  - `[01000195]` **[EGG]/P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)；箱子: Money (3000)@CT, Money (3000)@CU
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×4, 绑定:[SETUP]/P1 Change)；`COW`(奶牛, Neutral, ×6)；`FBOAT`(渔船, Neutral, ×2)；`CRUISE`(游轮, Neutral, ×1)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[SETUP]/P3 Change)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[SETUP]/P2 Change)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[SETUP]/P2 Change)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[SETUP]/P1 Change)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[SETUP]/P2 Change)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[SETUP]/P3 Change)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[SETUP]/P4 Change)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[SETUP]/P1 Change)
+- **局部规则覆写（Notable Overrides）**：`DMCV`, `ReinfoPadSpecial`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：可写为东欧前线侦察班在废墟牧场边缘（地图角落仍有几头受惊的奶牛与废弃渔船）发现一处未被战火波及的秘密补给窖，为双线推进的欧联与美国分队补充弹药经费。
+
+### 10. COOP-A04 — 执法者（Enforcers）
+- **章节文件**：`chapters/01_allied/10_COOP-A04.md` | **分类**：`CoOp` | **地图**：`coop_aenfo.map`（`MapsMO\Cooperative\coop_aenfo.map`）
+- **统计**：触发器 87 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：占领/进入地图中部的直升机碉堡(CAHBNK @104,76)触发[EGG]/Capture，奖励2个资金箱；地图中亦藏有被苏军/心灵军团收编的中立心灵专家(YURI)与路边蒸汽压路机。
+- **地图编辑器精确触发点**：
+  - `[01000185]` **[Other]Lasher Tank Presence Text** — 条件: Elapsed time(0,30)
+    - CSF `mission:aenfo:sltnk`：EN "The Soviets here are using main battle tanks other than the three we're aware of." / ZH "有趣， 这里的苏军使用的主战坦克并不是我们熟知的那三种苏联坦克。"
+  - `[01000187]` **[Other]Driller Warning** — 条件: Global is clear(0,0)
+    - CSF `mission:aenfo:dril`：EN "Watch out! It seems the Soviets here are using a type of a subterranean transport!" / ZH "当心 ！ 看来这里的苏军部队正在使用一种地下运输工具 ！"
+  - `[01000217]` **[EGG]/Capture** — `[CoreDestroyed]`；条件: Entered by(0,-1)；箱子: Money (3000)@DS, Money (3000)@DT；关联对象: CAHBNK(Neutral@104,76)
+  - `[RPCOOP012]` **[OTHER]/MCV kill Player 1** — 条件: Elapsed time(0,0)；部队: P1 MCV Kill[1xDMCV]
+  - `[RPCOOP014]` **[OTHER]/MCV kill Player 2** — 条件: Elapsed time(0,0)；部队: P2 MCV Kill[1xDMCV]
+  - `[RPCOOP016]` **[OTHER]/MCV kill Player 3** — 条件: Elapsed time(0,0)；部队: P3 MCV Kill[1xDMCV]
+  - `[RPCOOP018]` **[OTHER]/MCV kill Player 4** — 条件: Elapsed time(0,0)；部队: P4 MCV Kill[1xDMCV]
+- **特殊配置/客串单位与地标**：`YURI`(心灵专家, Neutral, ×5, 绑定:[CHANGE]/To Player 4)；`YURI`(心灵专家, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`PTRUCK`(皮卡货车, Neutral, ×1, 绑定:[CHANGE]/To Player 4)；`ROLLER`(蒸汽压路机, Neutral, ×2)；`RDROLLER`(压路机, Neutral, ×2)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Buildings]Convert)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Buildings]Convert)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[CHANGE]/To Player 3)；`NACNST`(苏联建造场, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`NACNST`(苏联建造场, Neutral, ×1, 绑定:[CHANGE]/To Player 4)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[Obj]3 P4C Check)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[Obj]3 P3B Check)
+- **局部规则覆写（Notable Overrides）**：`CAHBNK`, `GACNST`, `GAWEAP`, `NACNST`, `SCAR`, `YURI`, `UnitedStates`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在执法者部队清剿苏军地下钻地运输车(DRIL)与未知新型坦克的隙间，一支先锋小队控制了荒废的中立直升机停机坪碉堡，利用残留油料与补给箱维持空中掩护。
+
+### 11. AHAMMERFALL — 重锤出击（Hammer to Fall）
+- **章节文件**：`chapters/01_allied/11_AHAMMERFALL.md` | **分类**：`Act1` | **地图**：`AHAMMERFALL.MAP`（`expandmo97.mix`）
+- **统计**：触发器 115 个 | 主彩蛋触发器 4 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁中立冰淇淋车(CREAM @62,22)触发[Crate]/Ice Cream开图箱；2) 触发[OTHER]/Cows 1A/1B/2解放3头奶牛，广播mission:htf17“漂亮，你解放了这些奶牛。奶牛帝国就要崛起了！”，奶牛归玩家控制（带自爆特性）。
+- **地图编辑器精确触发点**：
+  - `[01000071]` **[Crate]/Ice Cream** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；箱子: Reveal Map@EH；关联对象: CREAM(Neutral House@62,22)
+  - `[01000323]` **[OTHER]/Cows 1B** — 条件: All attached destroyed(0,0)；关联对象: CAMISC0X(USSR House@68,40)
+  - `[01000325]` **[OTHER]/Cows 1A** — 条件: Entered by(0,0)
+  - `[01000327]` **[OTHER]/Cows 2** — `[CoreDestroyed]`；条件: Tech/Unit exists (Ares)(2,1,COW)；关联对象: COW(Neutral House@70,35), COW(Neutral House@70,36), COW(Neutral House@69,35)
+    - CSF `mission:htf17`：EN "Good job, you've set the cows free. The cow empire rises." / ZH "漂亮， 你解放了这些奶牛。 奶牛帝国就要崛起了 ！"
+- **特殊配置/客串单位与地标**：`GBEAR`(灰熊, Neutral House, ×7)；`COW`(奶牛, Neutral House, ×3, 绑定:[OTHER]/Cows 2)；`CREAM`(冰淇淋车, Neutral House, ×1, 绑定:[Crate]/Ice Cream)
+- **局部规则覆写（Notable Overrides）**：`CAOILD`, `COW`, `CREAM`, `DUMMYDUMMY`, `NACLON`, `NACNST`, `NAHAND`, `NAWEAP`, `TANY`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：堪称MO最著名梗之一：在潜入苏联控制区、避开探照灯与军犬的重重危机中，可写谭雅或侦察兵踢开牲畜栅栏门放跑被苏军征用当“警戒生物”的奶牛群，随军频道里有人半开玩笑地冒出一句“奶牛帝国要崛起了”，在剑拔弩张的谍战中制造一秒松弛。
+
+### 12. AWRONGSIDE — 危机边缘（Wrong Side）
+- **章节文件**：`chapters/01_allied/12_AWRONGSIDE.md` | **分类**：`Act1` | **地图**：`AWRONGSIDE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 96 个 | 主彩蛋触发器 4 个（`CoreDestroyed` ×4）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：4个独立彩蛋：1) Happy Birthday：帐篷旁招募4名守卫大兵(MISSION:ICBMD)；2) Free Grizzlies：解救2辆被困灰熊坦克；3) Ghost Person：抵达MIDAS核爆试爆区获工程师与2个资金箱；4) Crates Secret：秘密山谷获装甲/火力/医疗箱。敌阵中亦有2辆老式猛犸坦克(MAMU)。
+- **地图编辑器精确触发点**：
+  - `[01000055]` **Happy Birthday** — `[CoreDestroyed]`；条件: Entered by(0,1)；部队: Four Rockets[4xGGI]
+    - CSF `MISSION:ICBMD`：EN "Additional Guardian G.I.s have joined the team and are ready to go." / ZH "额外的守卫大兵已经加入了我们。"
+  - `[01000131]` **Free Grizzlies** — `[CoreDestroyed]`；条件: Entered by(0,1)；关联对象: MTNK(Neutral House@151,130), MTNK(Neutral House@153,129)
+  - `[01000143]` **Ghost Person** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@DX, Money (3000)@DY；部队: Bonus Engi[1xENGINEER]
+  - `[01000210]` **Crates Secret** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Armor Upgrade@CF, Firepower Upgrade@CG, Heal Base@CH
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral House, ×10)；`MAMU`(猛犸坦克, USSR House, ×1, 绑定:[EASY]/Destroy)；`MAMU`(猛犸坦克, USSR House, ×1)；`CAMSC15`(火炬, Neutral House, ×2, 绑定:Ghost Torch)；`CAMSC15`(火炬, Neutral House, ×1, 绑定:Happy Torch)
+- **局部规则覆写（Notable Overrides）**：`CAMSC15`, `CrateRules`, `NAWEAP`
+- **小说可用文学化切入点（Canon-Safe Hook）**：墨西哥边境的险境群像：盟军突击队在MIDAS冲击波烤焦的边缘地带找到一名幸存工兵与未爆弹药箱，又在拒马后重启了两辆熄火的灰熊坦克，把所有残存战斗力拼凑起来冲破苏联防线。
+
+### 13. COOP-A05 — 战争科学（Technologic）
+- **章节文件**：`chapters/01_allied/13_COOP-A05.md` | **分类**：`CoOp` | **地图**：`coop_atech.map`（`MapsMO\Cooperative\coop_atech.map`）
+- **统计**：触发器 115 个 | 主彩蛋触发器 4 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：按剧情救援首批囚犯后继续探索左上角角落，触发[2]Found Rest of Prisoners（mission:techno30），救出被遗忘的3名狙击手与3名海豹突击队；另有摧毁医院引发平民工程师暴动的[OTHER]Hospital Destroyed。
+- **地图编辑器精确触发点**：
+  - `[01000162]` **[OTHER]Hidden Crate** — 条件: Elapsed time(0,0)；箱子: Speed Upgrade@BP, Speed Upgrade@ES
+  - `[01000298]` **[2]Found Rest of Prisoners - P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)；部队: A - Sniper and SEALs[3xSNIPE,3xGHOST]
+    - CSF `mission:techno30`：EN "The Navy SEALs and other Snipers have been found." / ZH "海豹突击队和狙击手已被找到。"
+  - `[01000299]` **[OTHER]Hospital Destroyed** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CATHOSP)；部队: Mad Civilians 154[1xCIVB,2xCIVC,1xCIVA,2xCTECH]
+    - CSF `mission:techno11`：EN "CIVILIAN: "They destroyed our hospital!"" / ZH "市民： “他们摧毁了我们的医院 ！”"
+  - `[01000309]` **[2]Found Rest of Prisoners - P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)；部队: A - Sniper and SEALs[3xSNIPE,3xGHOST]
+    - CSF `mission:techno30`：EN "The Navy SEALs and other Snipers have been found." / ZH "海豹突击队和狙击手已被找到。"
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral, ×8)；`FBOAT`(渔船, Neutral, ×1)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[HOUSE]For AI 2)；`NAWEAP`(苏联战争工厂, Neutral, ×2, 绑定:[HOUSE]For AI 2)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[HOUSE]For AI 2)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[HOUSE]For AI 1)；`NAWEAP`(苏联战争工厂, Neutral, ×2, 绑定:[HOUSE]For AI 1)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[HOUSE]For AI 1)
+- **局部规则覆写（Notable Overrides）**：`AMCV`, `DMCV`, `NACNST`, `TANY`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在护送盟军科技囚徒撤离之际，双人编队没有仓促撤退，而是清查了西北角一处隐蔽牢房，成功把失联的最后三名海豹与三名狙击手一并带出火线。
+
+### 14. COOP-A06 — 进击的飞车（Attack on Buggy）
+- **章节文件**：`chapters/01_allied/14_COOP-A06.md` | **分类**：`CoOp` | **地图**：`coop_abuggy.map`（`MapsMO\Cooperative\coop_abuggy.map`）
+- **统计**：触发器 272 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：占领中部直升机碉堡(CAHBNK @73,111)触发[Egg]Capture获得2个资金箱；另P2后期获太阵玄武战斗要塞(BFRT)支援（MISSION:ATRACK:TORTOISE）。
+- **地图编辑器精确触发点**：
+  - `[01000748]` **[Egg]Capture** — `[CoreDestroyed]`；条件: Entered by(0,-1)；箱子: Money (3000)@ER, Money (3000)@ES；关联对象: CAHBNK(Neutral@73,111)
+  - `[RPCOOP012]` **[OTHER]/MCV kill Player 1 1** — 条件: Elapsed time(0,0)；部队: P1 MCV Kill[1xDMCV]
+  - `[RPCOOP014]` **[OTHER]/MCV kill Player 2 1** — 条件: Elapsed time(0,0)；部队: P2 MCV Kill[1xDMCV]
+  - `[RPCOOP016]` **[OTHER]/MCV kill Player 3 1** — 条件: Elapsed time(0,0)；部队: P3 MCV Kill[1xDMCV]
+  - `[RPCOOP018]` **[OTHER]/MCV kill Player 4 1** — 条件: Elapsed time(0,0)；部队: P4 MCV Kill[1xDMCV]
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral, ×5)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`CAPOWR`(科技发电厂, Special, ×1, 绑定:[DEFENCES]EA enter PP 1)；`CAPOWR`(科技发电厂, Special, ×1, 绑定:[DEFENCES]EA enter PP 2)；`CAOILD`(科技钻油井, Neutral, ×3, 绑定:[HARD]/Give C Tech Buildings)；`CAPOWR`(科技发电厂, Special, ×1, 绑定:[DEFENCES]EA enter PP 3 )；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`NAHAND`(苏联兵营, Neutral, ×2, 绑定:[CHANGE]/To Player 3)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[HARD]/Give D Tech Buildings)；`NAHAND`(苏联兵营, Neutral, ×2, 绑定:[CHANGE]/To Player 4)；`CAKANE03`(雷达球, Neutral, ×1, 绑定:[Radar]P1 radar activate)；`CAKANE03`(雷达球, Neutral, ×1, 绑定:[Radar]P2 radar activate)
+- **局部规则覆写（Notable Overrides）**：`BGGY`, `CAHBNK`, `CAKANE03`, `CrateRules`, `DUMMYDUMMY`, `MORALES`
+- **小说可用文学化切入点（Canon-Safe Hook）**：拦截苏联自爆吉普车狂潮的戈壁公路战中，前锋抢占了一座废弃直升机掩体，将其中储存的军费箱分发给守桥的玄武要塞车组。
+
+### 15. AZEROSIGNAL — 零信号（Zero Signal）
+- **章节文件**：`chapters/01_allied/15_AZEROSIGNAL.md` | **分类**：`Act1` | **地图**：`AZEROSIGNAL.MAP`（`expandmo97.mix`）
+- **统计**：触发器 119 个 | 主彩蛋触发器 16 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：熄灭/摧毁特定火炬(CAMSC15)触发[OTHER]/Torch the Torch，点燃3座石火堆(CAMSC14)并刷出2个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000035]` **[OTHER]/Relay Stations** — 条件: Elapsed time(0,115)
+    - CSF `MISSION:RADIO09`：EN "The three captured Radar Domes are located at these positions." / ZH "我们定位了三个被占领的雷达球所在的位置。"
+  - `[01000049]` **[OTHER]/Warning Scud** — 条件: Tech/Unit exists (Ares)(2,2,V3)
+    - CSF `MISSION:RADIO10`：EN "WARNING - The Russian army has deployed Scud Launchers!" / ZH "警告 - 苏俄军队已经部署了飞毛腿导弹发射车 ！"
+  - `[01000097]` **[OTHER]/Low Resources** — 条件: Credits check(0,1500) + Tech/Unit exists (Ares)(2,1,NAREFN)
+    - CSF `MISSION:RADIO17`：EN "We are low on resources. You should try to capture one of the Soviet Ore Refineries." / ZH "我们资源不足， 你应该尝试去占领一座苏联矿石精炼厂。"
+  - `[01000151]` **[OTHER]/Bridge Surprise** — 条件: Entered by(0,1)；部队: Ivan vs Bridge[1xIVAN]
+  - `[01000157]` **[OTHER]/Base Detected** — 条件: Elapsed time(0,750)
+    - CSF `MISSION:RADIO24`：EN "HINT - Recapture the Ore Refinery and Air Force Command at this position." / ZH "提示 - 你可以占领这里的矿石精炼厂和空军指挥部。"
+  - `[01000169]` **[OTHER]Siegfried Bubble** — 条件: Elapsed time(0,200) + Tech/Unit exists (Ares)(2,1,SIEG)
+    - CSF `MISSION:RADIO27`：EN "HINT - Siegfried's Chrono Bubble can temporarily protect him and his allies from damage." / ZH "提示 - 西格弗里德的超时空冻结可以暂时保护他和周边的盟友不受伤害。"
+  - `[01000216]` **[OTHER]/Pararhino** — 条件: Repeating elapsed / Ares timer(0,500) + Building exists(0,38)；部队: Pararhino[3xHTNK]
+  - `[01000219]` **[OTHER]/Pararhino 2** — 条件: Repeating elapsed / Ares timer(0,500) + Building exists(0,38)；部队: Pararhino[3xHTNK]
+  - `[01000224]` **[OTHER]/Parainf** — 条件: Repeating elapsed / Ares timer(0,460) + Building exists(0,38)；部队: Paratroops[5xE2,3xFLAKT,2xSHK,2xFLAMER]
+  - `[01000226]` **[OTHER]/Parainf2** — 条件: Repeating elapsed / Ares timer(0,460) + Building exists(0,38)；部队: Paratroops[5xE2,3xFLAKT,2xSHK,2xFLAMER]
+  - `[01000231]` **[OTHER]Mirage Speech** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:RADIO28`：EN "Mirage Tank is an European tank destroyer. It disguises itself as a tree when immobile." / ZH "幻影坦克是欧洲联盟的反坦克载具。 当它静止不动时它会伪装成一棵树。"
+  - `[01000235]` **[OTHER]Siege IFV 1** — 条件: Elapsed time(0,1)；部队: Siege IFV[1xENFO,1xAMC]
+  - `[01000237]` **[OTHER]Siege IFV 2** — 条件: Elapsed time(0,1)；部队: Siege IFV 2[1xENFO,1xAMC]
+  - `[01000239]` **[OTHER]Siege IFV 3** — 条件: Elapsed time(0,1)；部队: Siege IFV 3[1xENFO,1xAMC]
+  - `[01000241]` **[OTHER]Siege IFV 4** — 条件: Elapsed time(0,1)；部队: Siege IFV 4[1xENFO,1xAMC]
+  - `[01000330]` **[OTHER]/Torch the Torch** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAMSC15)；箱子: Money (3000)@DI, Money (3000)@DJ
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral House, ×9)；`GHOST`(海豹突击队, Guild1 House, ×1, 绑定:[OTHER]/Prisoners)；`CAOILD`(科技钻油井, Pacific House, ×1, 绑定:[OTHER]/Give Tech Buildings H)
+- **局部规则覆写（Notable Overrides）**：`CAMSC15`, `CHITZ`, `SIEG`, `VOLKOV`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：夜色下的山谷破袭战中，部队在清除哨所照明火炬时意外触发旧营地的信号火盆与应急军需储备，成为黑暗中转瞬即逝的坐标点缀。
+
+### 16. AGARDENER — 园丁（The Gardener）
+- **章节文件**：`chapters/01_allied/16_AGARDENER.md` | **分类**：`Act1` | **地图**：`AGARDENER.MAP`（`expandmo97.mix`）
+- **统计**：触发器 104 个 | 主彩蛋触发器 17 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图西南角被EMP水雷包围的中立/中国籍渔船(FBOAT @140,187)触发[OTHER] Fisher Boat（Wiki记载奖励一次性劫持者支援技能）。
+- **地图编辑器精确触发点**：
+  - `[01000052]` **[OTHER]/Powerup Crates EM** — 条件: Elapsed time(0,0)；箱子: Heal Base@S, Firepower Upgrade@CO, Heal Base@T, Heal Base@U, Armor Upgrade@DO, Heal Base@BX
+  - `[01000056]` **[OTHER]/About the Soldier** — 条件: Elapsed time(0,35)
+    - CSF `MISSION:KANE27`：EN "SCIENTIST: "A soldier loyal to us is hiding in the U.S. camp. He could help us."" / ZH "科学家： “一名守卫大兵正藏在曾经的美军军营里。 他也许可以帮助我们。”"
+  - `[01000090]` **[OTHER]/Evil Dog Attack** — 条件: Elapsed time(0,3)；部队: Evil Dog Attack[4xDOG]
+    - CSF `MISSION:KANE10`：EN "WARNING - DOGS!" / ZH "警告 - 军犬来袭 ！ ！"
+  - `[01000108]` **[OTHER]/Nuwa M** — 条件: Elapsed time(0,660)；部队: Nuwa Cannon 1[1xEMPR]
+    - CSF `MISSION:KANE13`：EN "WARNING - The Chinese monster tank Nuwa is in the area. Avoid at all costs!" / ZH "警告 - 一辆中国的超级坦克， 女娲加农炮已经进入了这片区域。 一定要躲开它 ！"
+  - `[01000113]` **[OTHER]/Random Soviet Plane** — 条件: Repeating elapsed / Ares timer(0,470)；部队: Random Soviet Plane[1xPDPLANE3]
+  - `[01000118]` **[OTHER]/Random Soviet Fox 2** — 条件: Repeating elapsed / Ares timer(0,510)；部队: Random Soviet Fox[1xFOX]
+  - `[01000152]` **[OTHER]/Random Soviet Fox 1** — 条件: Repeating elapsed / Ares timer(0,600)；部队: Random Soviet Fox 2[1xFOX]
+  - `[01000158]` **[OTHER]/Random Soviet Fly** — 条件: Repeating elapsed / Ares timer(0,400) + Build specific infantry type(0,1)；部队: Random Dragonfly[1xEDRN]
+  - `[01000164]` **[OTHER]/About the Soldier 2** — 条件: Elapsed time(0,25)
+    - CSF `MISSION:KANE09`：EN "HINT - Try entering the outpost from behind when a Chrono Miner passes the gate." / ZH "提示 - 利用超时空采矿车从闸门出入的时候进入前哨站。"
+  - `[01000170]` **[OTHER]/Powerup Crates H** — 条件: Elapsed time(0,0)；箱子: Armor Upgrade@DO, Firepower Upgrade@CO
+  - `[01000194]` **[OTHER]Abut Evac Site** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:KANE20`：EN "The position of the evac site will be given to you once all Scientists are found." / ZH "一旦所有的科学家都被救出， 我们就会给你撤离点的位置。"
+  - `[01000218]` **[OTHER]/Powerup Crates E** — 条件: Elapsed time(0,0)；箱子: Armor Upgrade@DS, Firepower Upgrade@DT, Heal Base@DU
+  - `[01000255]` **[OTHER]/Nuwa H** — 条件: Elapsed time(0,115)；部队: Nuwa Cannon 1[1xEMPR]; Nuwa Guard[1xEMPR]; Nuwa Guard[1xEMPR]
+    - CSF `MISSION:KANE13`：EN "WARNING - The Chinese monster tank Nuwa is in the area. Avoid at all costs!" / ZH "警告 - 一辆中国的超级坦克， 女娲加农炮已经进入了这片区域。 一定要躲开它 ！"
+  - `[01000257]` **[OTHER]/Kennel Destroyed -> No Evil Dog** — 条件: Destroyed by anything (all)(0,0)；关联对象: KENNL(Chinese House@79,93)
+  - `[01000276]` **[OTHER] Fisher Boat** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；关联对象: FBOAT(Chinese House@140,187)
+  - `[01000280]` **[OTHER]/Scientist IFV** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:KANE23`：EN "HINT - Each of the K.I. Scientists can use a unique weapon inside the Tsurugi." / ZH "提示 - 每一名科学家都可以在长剑原型机里组装一种新式武器。"
+  - `[01000288]` **[OTHER]/Engineer** — 条件: Entered by(0,2)；关联对象: ENGINEER(Guild1 House@99,165)
+    - CSF `MISSION:KANE24`：EN "The captive Engineer says a Satellite Hack Center is nearby. Try to capture it." / ZH "被囚禁的工程师说这附近有一座科技卫星入侵中心， 占领它。"
+- **特殊配置/客串单位与地标**：`FBOAT`(渔船, Chinese House, ×1, 绑定:[OTHER] Fisher Boat)
+- **局部规则覆写（Notable Overrides）**：`CARV`, `EINS`, `FBOAT`, `GAPILE`, `NAHAND`, `PRES`, `SSRV`, `TENGU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：太平洋防线清剿战的一个小插曲：一艘卡在EMP水雷阵中的改装渔船里藏着劫持者遗留的便携电子入侵器材，侦察组将其起获后用于瘫痪后续敌方装甲纵队。
+
+### 17. APANIC — 险象环生（Panic Cycle）
+- **章节文件**：`chapters/01_allied/17_APANIC.md` | **分类**：`Act1` | **地图**：`APANIC.MAP`（`expandmo97.mix`）
+- **统计**：触发器 113 个 | 主彩蛋触发器 15 个（`CoreDestroyed` ×4）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：在地图四角寻找并点击（选中）4辆隐藏的Guild1幻影坦克(MGTK)，触发[OTHER]/Mega Mirage 1..4归为己用。
+- **地图编辑器精确触发点**：
+  - `[01000059]` **[OTHER]/Siegfried dies again** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,SIEG)；部队: US Siegfried[1xSIEG]
+    - CSF `MISSION:PANIC10`：EN "Siegfried will definitely not go down so easily. You'll meet him at the base." / ZH "西格弗里德肯定不会就这样轻易地倒下， 你会在基地再见到他。"
+  - `[01000197]` **[OTHER]/Siegfried No way** — 条件: Elapsed time(0,45)；部队: Siegfried Flash[1xSIEG]
+  - `[01000258]` **[OTHER]/Apocalypse E** — 条件: Elapsed time(0,1200)；部队: Apocalypse[2xMAMM,3xHTNK]
+    - CSF `MISSION:PANIC21`：EN "WARNING - Soviet Apocalypse Tanks, on the roll! Be careful, Commander." / ZH "警告 - 天启坦克已经进入战场 ！ 当心了， 指挥官。"
+  - `[01000260]` **[OTHER]/Ore Purifier** — 条件: Build specific building type(0,11)
+    - CSF `MISSION:PANIC24`：EN "The Ore Purifier can improve your income from ore mining by a large percent." / ZH "矿石提纯器可以大幅提升你通过采集矿石所获得的收入。"
+  - `[01000271]` **[OTHER]/Force Shield 2** — 条件: Elapsed time(0,15)
+    - CSF `MISSION:PANIC29`：EN "Use the Force Shield to protect the most important buildings when necessary." / ZH "如果有必要的话， 使用力场护盾保护你最重要的建筑。"
+  - `[01000320]` **[OTHER]/Prism Tank 2** — 条件: Building exists(0,13) + Building exists(0,9) + Building exists(0,4) + Elapsed time(0,5)
+    - CSF `MISSION:PANIC23`：EN "SteinsTech sends blueprints of their new siege and anti-infantry unit, the Prism Tank." / ZH "命运科技给我们发送了最新的反步兵兼攻城单位 - 光棱坦克的蓝图。"
+  - `[01000322]` **[OTHER]/European Defense** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:PANIC22`：EN "Prism Towers can link together to increase the firepower of the currently active beam." / ZH "光棱塔可以互相连接射出威力强劲的光线， 即使再强大的坦克也承受不住这一击。"
+  - `[01000328]` **[OTHER]/Gap Generator** — 条件: Build specific building type(0,26)
+    - CSF `MISSION:PANIC25`：EN "The Gap Generator can cover your presence from enemy radars." / ZH "黑幕产生器可以将你的部队从敌军的雷达上隐藏起来。"
+  - `[01000339]` **[OTHER]/Apocalypse M** — 条件: Elapsed time(0,900)；部队: Apocalypse[2xMAMM,3xHTNK]
+    - CSF `MISSION:PANIC21`：EN "WARNING - Soviet Apocalypse Tanks, on the roll! Be careful, Commander." / ZH "警告 - 天启坦克已经进入战场 ！ 当心了， 指挥官。"
+  - `[01000341]` **[OTHER]/Apocalypse H** — 条件: Elapsed time(0,600)；部队: Apocalypse[2xMAMM,3xHTNK]
+    - CSF `MISSION:PANIC21`：EN "WARNING - Soviet Apocalypse Tanks, on the roll! Be careful, Commander." / ZH "警告 - 天启坦克已经进入战场 ！ 当心了， 指挥官。"
+  - `[01000365]` **[OTHER]/Zephyrobot 2** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:PANIC26`：EN "Use the Zephyrobot to allow your Zephyr Artilleries to fire at extremely long ranges." / ZH "使用西风定位机器人可以使西风火炮从超远距离外开火。"
+    - CSF `MISSION:PANIC27`：EN "Place one on the battlefield, then order your Zephyrs to fire at it from any distance." / ZH "将西风机器人部署在战场上， 命令你的西风火炮从任意方位进行打击。"
+  - `[01000373]` **[OTHER]/Mega Mirage 1** — `[CoreDestroyed]`；条件: Selected by player(0,0)；关联对象: MGTK(Guild1 House@119,133)
+  - `[01000375]` **[OTHER]/Mega Mirage 2** — `[CoreDestroyed]`；条件: Selected by player(0,0)；关联对象: MGTK(Guild1 House@111,204)
+  - `[01000377]` **[OTHER]/Mega Mirage 3** — `[CoreDestroyed]`；条件: Selected by player(0,0)；关联对象: MGTK(Guild1 House@149,74)
+  - `[01000379]` **[OTHER]/Mega Mirage 4** — `[CoreDestroyed]`；条件: Selected by player(0,0)；关联对象: MGTK(Guild1 House@133,192)
+- **特殊配置/客串单位与地标**：`SIEG`(西格弗里德, Pacific House, ×1)；`GHOST`(海豹突击队, Pacific House, ×1, 绑定:[CAMP1]/ChangeHouse)；`FBOAT`(渔船, Neutral House, ×1)；`ROLLER`(蒸汽压路机, Neutral House, ×1)
+- **局部规则覆写（Notable Overrides）**：`CHITZ`, `GAPILE`, `NACLON`, `SIEG`, `SSRV`, `VOLKOV`, `YUNRU`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：伦敦雾夜与泰晤士河畔的绝佳呼应：西格弗里德带队在林荫与废墟间穿行时，发现四辆因通讯中断而“拟态成行道树”休眠多时的欧联幻影坦克，重新激活后悄然加入阵线。
+
+### 18. COOP-A07 — 铁血前线（Blut Royale）
+- **章节文件**：`chapters/01_allied/18_COOP-A07.md` | **分类**：`CoOp` | **地图**：`coop_ablut.map`（`MapsMO\Cooperative\coop_ablut.map`）
+- **统计**：触发器 72 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：派单位进入城堡区域触发[CRATES]/Castle P1 & P2，获得老兵升级箱；若西格弗里德或谭雅被击倒会有各自的撤离台词（西格弗里德瞬移撤离、谭雅被幽默质疑“你们应该知道我们救回了她吧？”）。
+- **地图编辑器精确触发点**：
+  - `[01000129]` **[OTHER]/Siegfried Dies** — 条件: Destroyed by anything(0,0)
+    - CSF `MISSION:ABLUT12`：EN "Siegfried managed to teleport himself away in time." / ZH "西格弗里德及时地将自己传送出了战场。"
+  - `[01000131]` **[OTHER]/Tanya Dies** — 条件: Destroyed by anything(0,0)
+    - CSF `MISSION:ABLUT13`：EN "No worries Commanders, we were able to recover Tanya. Were we?" / ZH "不用担心， 指挥官们， 我们是可以救回谭雅的... 你们应该知道的吧？"
+  - `[01000177]` **[CRATES]/Castle P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)；箱子: Veterancy Upgrade@EG
+  - `[01000179]` **[CRATES]/Castle P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)；箱子: Veterancy Upgrade@EG
+  - `[RPCOOP012]` **[OTHER]/MCV kill Player 1** — 条件: Elapsed time(0,0)；部队: P1 MCV Kill[1xDMCV]
+  - `[RPCOOP014]` **[OTHER]/MCV kill Player 2** — 条件: Elapsed time(0,0)；部队: P2 MCV Kill[1xDMCV]
+  - `[RPCOOP016]` **[OTHER]/MCV kill Player 3** — 条件: Elapsed time(0,0)；部队: P3 MCV Kill[1xDMCV]
+  - `[RPCOOP018]` **[OTHER]/MCV kill Player 4** — 条件: Elapsed time(0,0)；部队: P4 MCV Kill[1xDMCV]
+- **特殊配置/客串单位与地标**：`CRUISE`(游轮, Neutral, ×1)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[CHANGE]/To Player 1)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[CHANGE]/To Player 2)；`CAMORR06`(里克酒馆, Neutral, ×1)；`CAOILD`(科技钻油井, Neutral, ×1, 绑定:[CHANGE]/To Player 1 Derrick)；`CAOILD`(科技钻油井, Neutral, ×1, 绑定:[CHANGE]/To Player 2 Derrick)
+- **局部规则覆写（Notable Overrides）**：`CAOILD`, `SIEG`, `TANY`
+- **小说可用文学化切入点（Canon-Safe Hook）**：欧洲古堡防线反击战中，先头部队绕入古堡内庭时发现一箱遗落的欧联精锐整备器材；战地通讯官在无线电里打趣谭雅与西格弗里德各自保命的绝活。
+
+### 19. COOP-A08 — 疯狂巨兽（Mad Monster）
+- **章节文件**：`chapters/01_allied/19_COOP-A08.md` | **分类**：`CoOp` | **地图**：`coop_amonster.map`（`MapsMO\Cooperative\coop_amonster.map`）
+- **统计**：触发器 104 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×4）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：地图上下两处秘密区域分别触发[EGG]/Top P1/P2 与 [EGG]/Bottom P1/P2（使用Ares触发），伴随Super Apocalypse(SMAMM)与隐藏海豹/间谍彩蛋。
+- **地图编辑器精确触发点**：
+  - `[01000036]` **[OTHER]/Reveal Bridgehead Scud** — 条件: Entered by(0,-1) + Elapsed time(0,10)；部队: Scud[1xV3]
+  - `[01000045]` **[OTHER]/Reveal Allied Base** — 条件: Entered by(0,-1)
+    - CSF `MISSION:AMONSTER01`：EN "There are Allied troops held prisoner here in this ruined base. Take out the guards." / ZH "这座被摧毁的基地里关押着一些盟军部队， 消灭守卫来解救他们。"
+  - `[01000062]` **[OTHER]/Spy 1 Change House** — 条件: Entered by(0,-1)；关联对象: SPY(Neutral@143,280)
+    - CSF `MISSION:AMONSTER02`：EN "Spy Ein has been found." / ZH "间谍艾恩已被找到。"
+  - `[01000064]` **[OTHER]/Spy 2 Change House** — 条件: Entered by(0,-1)；关联对象: SPY(Neutral@144,278)
+    - CSF `MISSION:AMONSTER03`：EN "Spy Zwei has been found." / ZH "间谍茨威已被找到。"
+  - `[01000129]` **[OTHER]/Mines Warning** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:AMONSTER18`：EN "WARNING - Mines surround the Soviet bases, but the spies will not trigger them." / ZH "警告 - 这些苏联基地的入口布满了地雷， 不过间谍不会触发它们。"
+    - CSF `MISSION:AMONSTER19`：EN "The Super Apocalypse Tanks are immune to EMP, use this to your advantage." / ZH "这些超级天启坦克对电磁脉冲免疫， 让这个优势为你所用。"
+  - `[01000177]` **[OTHER]/Radar Domes Hint** — 条件: Elapsed time(0,360)
+    - CSF `MISSION:AMONSTER20`：EN "HINT - If you capture the old Radar Domes, we'll connect you to a Spy Sat." / ZH "提示 - 如果你能找到并占领老式雷达球， 我们便可以将间谍卫星连接起来。"
+  - `[01000180]` **[OTHER]/Secret Lab Hint** — 条件: Entered by(0,-1)
+    - CSF `MISSION:AMONSTER22`：EN "HINT - This Secret Lab provides access to our Navy SEALs." / ZH "提示 - 这座秘密科技实验室会提供海豹突击队的训练权限。"
+  - `[01000202]` **[OTHER]/Drones Warning** — 条件: Elapsed time(0,25)
+    - CSF `MISSION:AMONSTER23`：EN "WARNING - Terror Drones are guarding entrances to the bases. Take them out first." / ZH "警告 - 恐怖机器人防守着每个入口， 优先解决掉它们。"
+  - `[01000237]` **[OTHER]/No Saboteurs** — 条件: Local is clear(0,5)；部队: P3 No Saboteurs[1xSBTR]; P4 No Saboteurs[1xSBTR]
+  - `[01000286]` **[EGG]/Top P1** — `[CoreDestroyed]`；条件: Ares/EMP/Owner event(0,4475)
+  - `[01000288]` **[EGG]/Top P2** — `[CoreDestroyed]`；条件: Ares/EMP/Owner event(0,4476)
+  - `[01000289]` **[EGG]/Bottom P1** — `[CoreDestroyed]`；条件: Ares/EMP/Owner event(0,4475)
+  - `[01000291]` **[EGG]/Bottom P2** — `[CoreDestroyed]`；条件: Ares/EMP/Owner event(0,4476)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×1, 绑定:[SETUP]P1 Change)；`GHOST`(海豹突击队, Neutral, ×1, 绑定:[SETUP]P2 Change)；`GHOST`(海豹突击队, Neutral, ×2, 绑定:[OBJ1]Prison Patrols Killed P1 Given)；`GHOST`(海豹突击队, Neutral, ×2, 绑定:[OBJ1]Prison Patrols Killed P2 Given)；`COW`(奶牛, Neutral, ×7)；`SMAMM`(Super Apocalypse Tank, Neutral, ×4, 绑定:[SETUP]P1 Change)；`SMAMM`(Super Apocalypse Tank, Neutral, ×4, 绑定:[SETUP]P2 Change)；`MAMM`(天启坦克, Neutral, ×2, 绑定:[SETUP]P3 Change Timed)；`MAMM`(天启坦克, Neutral, ×2, 绑定:[SETUP]P4 Change Timed)；`FBOAT`(渔船, Neutral, ×1)；`RDROLLER`(压路机, Neutral, ×2)；`NAWEAP`(苏联战争工厂, Neutral, ×2, 绑定:[SETUP]P4 Change)
+- **局部规则覆写（Notable Overrides）**：`CHITZ`, `CombatDamage`, `ControllerSpecial`, `DMCV`, `GHOST`, `LIBRA`, `MindControl`, `NACLON`, `NAFTUR`, `SMAMM`, `VOLKOV`, `YAPSYT`
+- **小说可用文学化切入点（Canon-Safe Hook）**：面对免疫EMP的超级天启坦克，欧联与太阵协同侦察组摸清了苏联矿区上下两翼的秘密军械库，配合代号“艾恩(Ein)”与“茨威(Zwei)”的两名隐蔽间谍完成渗入。
+
+### 20. COOP-A09 — 没落之地（Downfall）
+- **章节文件**：`chapters/01_allied/20_COOP-A09.md` | **分类**：`CoOp` | **地图**：`coop_adownfall.map`（`MapsMO\Cooperative\coop_adownfall.map`）
+- **统计**：触发器 162 个 | 主彩蛋触发器 3 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：峡谷中发现3个触发点：[Ob1]Hidden Reinforcements 89_2（增援3xE1+2xMTNK+1xAMC）及[Ob1]Find Canyon2（MISSION:DownFall44：“不过也有一些士兵似乎很容易丧失斗志，他们弃车而逃了”）。
+- **地图编辑器精确触发点**：
+  - `[01000269]` **[Ob1]Hidden Reinforcements 89_2** — `[CoreDestroyed]`；条件: Elapsed time(0,6)；部队: R89-90[3xE1,2xMTNK,1xAMC]
+  - `[01000567]` **[Ob1]Find Canyon2** — `[CoreDestroyed]`；条件: Entered by(0,4475)
+    - CSF `MISSION:DownFall44`：EN "Perphaps it was too easy to break the spirits of some of our people." / ZH "不过也有一些士兵似乎很容易丧失斗志， 他们弃车而逃了。"
+  - `[01000570]` **[Ob1]Find Canyon2 P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)
+    - CSF `MISSION:DownFall44`：EN "Perphaps it was too easy to break the spirits of some of our people." / ZH "不过也有一些士兵似乎很容易丧失斗志， 他们弃车而逃了。"
+- **特殊配置/客串单位与地标**：`BISON`(野牛, Special, ×1)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Setting]Change House-Player1)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Setting]Change House-Player1)；`NAWEAP`(苏联战争工厂, Neutral, ×2, 绑定:[Setting]Change House-Player3)；`NAHAND`(苏联兵营, Neutral, ×2, 绑定:[Setting]Change House-Player3)；`NACNST`(苏联建造场, Neutral, ×1, 绑定:[Setting]Change House-Player3)；`CAOILD`(科技钻油井, Neutral, ×1, 绑定:[Setting]Change House-Player1)；`NAHAND`(苏联兵营, Special, ×1, 绑定:[Setting]Change House-Player4)
+- **局部规则覆写（Notable Overrides）**：`CHITZ`, `SIEG`, `VOLKOV`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在溃败撤退的混乱峡谷里，侦察部队既收拢了一支躲在岩缝里的残存灰熊与步兵小队，也撞见几辆舱门大开、乘员早已弃车逃散的空坦克，真实刻画盟军当时的恐慌士气。
+
+### 21. ASUNLIGHT — 曙光（Sunlight）
+- **章节文件**：`chapters/01_allied/21_ASUNLIGHT.md` | **分类**：`Act1` | **地图**：`ASUNLIGHT.MAP`（`expandmo97.mix`）
+- **统计**：触发器 145 个 | 主彩蛋触发器 15 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：占领地图上特定小屋(CAMSC08)触发[OTHER]The Hutt，获得2个老兵升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000036]` **[OTHER]/Wall the Gladius** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:SUN35`：EN "HINT -  Beware of Crazy Ivans and Borillos. A wall will keep them away from the Gladius." / ZH "提示 - 当心疯狂伊文和破坏神载具。 围墙可以阻止他们靠近短剑防御系统。"
+  - `[01000061]` **[OTHER]/Repair Arty Bunkers** — 条件: Elapsed time(0,70)
+    - CSF `MISSION:SUN07`：EN "Commander, use your Engineers to reactivate these abandoned Artillery Bunkers." / ZH "指挥官， 让你的工程师去重新启动这些废弃的科技重型火炮。"
+  - `[01000073]` **[OTHER]/Thor** — 条件: Elapsed time(0,120)；部队: Thor 1[1xTHOR]; Thor 2[1xTHOR]
+    - CSF `MISSION:SUN08`：EN "The Euro Alliance's Thor teleports drones that focus lightning strikes on enemy objects." / ZH "欧洲联盟的雷神炮艇可以利用它们的引雷无人机制造闪电攻击敌人。"
+    - CSF `MISSION:SUN09`：EN "Its pilots also have the authority to order nearby units to assume defensive positions." / ZH "同时， 它们的飞行员还有权命令附近的单位暂时进入防御状态。"
+  - `[01000082]` **[OTHER]/Charon 2** — 条件: Elapsed time(0,3)
+    - CSF `MISSION:SUN10`：EN "As a token of gratitude for your help in Germany, Siegfried gave us the Charon blueprints." / ZH "作为对你援助德国的感谢， 西格弗里德给了我们冥卫坦克的图纸。"
+    - CSF `MISSION:SUN11`：EN "This vehicle utilizes the most powerful chrono erasure technology with pinpoint accuracy." / ZH "它可以精确地对目标使用最强力的时空抹除技术。"
+  - `[01000201]` **[OTHER]/Iron Curtain** — 条件: Elapsed time(0,369) + Building exists(0,29) + Building exists(0,38)
+    - CSF `NAME:IRONDETECT`：EN "WARNING - Iron Curtain Device has been detected!" / ZH "警报 - 侦测到铁幕装置 ！"
+  - `[01000315]` **[OTHER]/Siegfried Returns To His Home Planet** — 条件: Elapsed time(0,10) + Tech/Unit destroyed/gone (Ares)(2,0,SIEG)
+    - CSF `MISSION:SUN33`：EN "Siegfried has managed to escape. He'll meet you in London when this is all over." / ZH "西格弗里德设法传送出战场了， 等这一切都结束了， 他会在伦敦和你再见。"
+  - `[01000388]` **[OTHER]/Battleships 1** — 条件: Elapsed time(0,543)；部队: Battleship 1[1xHCRUIS]; Battleship 2[1xHCRUIS]
+  - `[01000390]` **[OTHER]/Battleships Announce** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:SUN15`：EN "Two Trident Battleships have arrived." / ZH "两艘三叉戟战列舰到达了。"
+  - `[01000392]` **[OTHER]/Battleships 2** — 条件: Elapsed time(0,345)；部队: Battleship 1[1xHCRUIS]; Battleship 2[1xHCRUIS]
+  - `[01000394]` **[OTHER]The Hutt** — `[CoreDestroyed]`；条件: Owned by house (Ares)(2,1,CAMSC08)；箱子: Veterancy Upgrade@NT, Veterancy Upgrade@NU
+  - `[01000437]` **[OTHER]/Siegfried** — 条件: Elapsed time(0,353)；部队: Siegfried[1xSIEG]
+    - CSF `MISSION:SUN23`：EN "Siegfried was able to safely teleport from the Black Forest in time. He will assist you" / ZH "西格弗里德及时的从黑森林撤了出来， 他会在这场"
+    - CSF `MISSION:SUN24`：EN "in this operation. Unfortunately, Tanya was captured before she could leave Germany." / ZH "战斗中协助你， 不幸的是， 谭雅在离开德国前被苏联抓住了。"
+  - `[01000489]` **[OTHER]/Grand Cannon Hint** — 条件: Tech/Unit exists (Ares)(2,1,GATECH) + Tech/Unit exists (Ares)(2,1,GACNST)
+    - CSF `MISSION:SUN14`：EN "You'll be authorized to build the Grand Cannon. Use it to strengthen your defense line." / ZH "你被授权使用巨炮， 用它来加强你的防御。"
+  - `[01000513]` **[OTHER]/HOWI 1** — 条件: Elapsed time(0,360)；部队: HOWI 153[1xAIHOWI]; HOWI 387[1xAIHOWI]
+  - `[01000515]` **[OTHER]/HOWI 2** — 条件: Elapsed time(0,6)；部队: HOWI 385[1xAIHOWI]; HOWI 388[1xAIHOWI]
+    - CSF `MISSION:SUN36`：EN "A Zephyr team is ready to bombard the Soviets. Use the Zephyrobot to mark the target." / ZH "一支西风火炮小队已经待命。 利用西风定位机器人来为他们确定坐标打击苏联部队。"
+  - `[01000517]` **[OTHER]/HOWI 3** — 条件: Elapsed time(0,6)；部队: HOWI 386[1xAIHOWI]; HOWI 389[1xAIHOWI]
+- **局部规则覆写（Notable Overrides）**：`CAAIRP`, `CAMSC08`, `CHITZ`, `MORALES`, `NACLON`, `SIEG`, `VOLKOV`, `YASPOT`, `YUNRU`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在西班牙/直布罗陀海峡破晓决战的海岸线边，一名盟军士兵敲开荒滩上看似不起眼的守望木屋（The Hutt），竟在里面找到欧联特种部队提前埋设的火控升级包。
+
+### 22. ADEMON — 数码守护神（Digital Demon）
+- **章节文件**：`chapters/01_allied/22_ADEMON.md` | **分类**：`SpecOps` | **地图**：`ADEMON.MAP`（`expandmo97.mix`）
+- **统计**：触发器 271 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：若金川科学家最后进入右上角的金川装配车间(CAKANE05)，且新剑·毁灭装甲(SHINBOT)尚未被毁，可触发[EGG]/02 Give（mission:ademon67/68），临时接管毁灭装甲6分钟，随后叛军切断连接([EGG]/03)。
+- **地图编辑器精确触发点**：
+  - `[01000142]` **[OTHER]/LPF2 Attacked in Advance_Betray** — 条件: Elapsed time(0,20)
+    - CSF `mission:ademon31`：EN "This complex's personnel are traitors! We have no choice, destroy them!" / ZH "这座复合基地里的人员叛变了 ！ 我们别无选择， 消灭他们 ！"
+  - `[01000292]` **[OTHER]/Random Spy Plane Passedby** — 条件: Repeating elapsed / Ares timer(0,400)；部队: Spy Plane 111 Passedby[1xSPYP]
+  - `[01000464]` **[OTHER]/Random Spy Plane Passedby 2** — 条件: Repeating elapsed / Ares timer(0,500)；部队: Spy Plane 115 Passedby[1xSPYP]
+  - `[01000466]` **[OTHER]/Random Cargo Plane Passedby** — 条件: Repeating elapsed / Ares timer(0,300)；部队: Cargo Plane 113 Passedby[1xPDPLANEUS]
+  - `[01000758]` **[EGG]/01** — 条件: Local is set(0,2) + Local is set(0,4)
+  - `[01000760]` **[EGG]/02 Give** — `[CoreDestroyed]`；条件: Elapsed time(0,60) + Tech/Unit exists (Ares)(2,1,SHINBOT)
+    - CSF `mission:ademon67`：EN "Good news. With data from the Assemblies, we took control over the Decimator." / ZH "有个好消息。 通过从车间获得的数据， 我们控制了毁灭装甲。"
+    - CSF `mission:ademon68`：EN "We fear however the Chinese will be able to terminate our connection in 6 minutes." / ZH "不过我们推测中国部队会在六分钟后切断我们的控制权。"
+  - `[01000764]` **[EGG]/03** — 条件: Elapsed time(0,360) + Tech/Unit exists (Ares)(2,1,SHINBOT)
+    - CSF `mission:ademon70`：EN "WARNING - The enemy has brought the Decimator back under its control!" / ZH "警告 - 敌人已经重新获得了毁灭装甲的控制权 ！"
+  - `[01000765]` **[EGG]/Timer on** — 条件: Elapsed time(0,0)；关联对象: CACRSS4(Neutral House@28,76)
+  - `[01000767]` **[EGG]/Timer off** — 条件: Elapsed time(0,0)
+  - `[01000768]` **[EGG]/Hunt** — 条件: Elapsed time(0,1)
+  - `[01000770]` **[EGG]/Kill 1** — 条件: Local is clear(0,2)
+  - `[01000772]` **[EGG]/Kill 2** — 条件: Local is clear(0,4)
+  - `[01000818]` **[OTHER]/Glacial Screen** — 条件: Elapsed time(0,180)；关联对象: CAHHFLG(Neutral House@12,91)
+    - CSF `mission:ademon72`：EN "The Glacial Screen will immobilize your vehicles, while providing heavy armor." / ZH "寒冰屏障可以将我们的装甲部队定在原地， 同时大幅增强它们的防御力。"
+- **特殊配置/客串单位与地标**：`GBEAR`(灰熊, Neutral House, ×27)；`GHOST`(海豹突击队, Traitor1 House, ×1, 绑定:[EASY]/Kill)；`PIG`(猪, Neutral House, ×3)；`AHVYBOT`(未来坦克X-0, Guild3 House, ×1, 绑定:[BASE-B]/6. Disintegrate Assembly B & Immobile Decimator)；`CREAM`(冰淇淋车, Neutral House, ×1)；`FBOAT`(渔船, Neutral House, ×1)；`CAKANE05`(金川装配车间, Guild3 House, ×1, 绑定:[BASE-A]/1. Enter Assembly)；`GAPILE`(盟军兵营, LocalPF2 House, ×1, 绑定:[OTHER]/LPF2 Attacked in Advance PF)；`GAWEAP`(盟军战争工厂, LocalPF2 House, ×1, 绑定:[OTHER]/LPF2 Attacked in Advance PF)；`CAKANE05B`(Kanegawa Assembly, Guild3 House, ×1, 绑定:[BASE-B]/1. Enter Assembly)；`CAKANE01`(金川实验室, LocalPF2 House, ×1, 绑定:[OTHER]/LPF2 Attacked in Advance PF)；`CAKANE04`(金川实验室, LocalPF2 House, ×1, 绑定:[OTHER]/LPF2 Attacked in Advance PF)
+- **局部规则覆写（Notable Overrides）**：`AHVYBOT`, `ARMR`, `BuildingTypes`, `CAAIRP`, `CAKANE05`, `CAKANE05B`, `CAKANE05C`, `CAOILD`, `GAPILE`, `GAWEAP`, `General`, `NACNST`, `NAHAND`, `NAWEAP`, `ReinfoPadSpecial` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：极具戏剧张力的战术高潮插曲：友川纪夫掩护科学家攻入最后一座装配车间时，通过逆向指令流短暂夺取了“新剑·毁灭装甲”的控制权长达数分钟，让这台实验巨兽掉转炮口清理了大批叛军，直到对方强行熔断链路。
+
+### 23. COOP-A10 — 均势（Balance of Power）
+- **章节文件**：`chapters/01_allied/23_COOP-A10.md` | **分类**：`CoOp` | **地图**：`coop_abalance.map`（`MapsMO\Cooperative\coop_abalance.map`）
+- **统计**：触发器 220 个 | 主彩蛋触发器 2 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图上两座特定的中立雕像(CASTAT01 @120,126 与 @120,88)触发[Egg]1与[Egg]2，各自生成资金箱与老兵升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000725]` **[Egg]1** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@IP, Veterancy Upgrade@IR；关联对象: CASTAT01(Neutral@120,126)
+  - `[01000727]` **[Egg]2** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@IQ, Veterancy Upgrade@IS；关联对象: CASTAT01(Neutral@120,88)
+- **特殊配置/客串单位与地标**：`MAMM`(天启坦克, Neutral, ×2, 绑定:[Setting]Change House_Player C)；`PICK`(皮卡货车, Neutral, ×3, 绑定:[Setting]Change House_Player C)；`NAHAND`(苏联兵营, Neutral, ×3, 绑定:[Setting]Change House_Player D)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Setting]Change House_Player A)；`NACNST`(苏联建造场, Neutral, ×1, 绑定:[Ob3]NACNST_ Destroyed)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[Setting]Change House_Player C)；`CASTAT01`(雕塑, Neutral, ×1, 绑定:[Egg]2)；`CASTAT01`(雕塑, Neutral, ×1, 绑定:[Egg]1)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[Setting]Change House_Player C)；`CAOILD`(科技钻油井, Neutral, ×1, 绑定:[Setting]Change House_Player D)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Setting]Change House_Player B)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[Setting]Change House_Player B)
+- **局部规则覆写（Notable Overrides）**：`LIBRA`, `NACNST`, `NAHAND`, `NAWEAP`, `PICK`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在海上均势对峙的岛礁城区里，炮火震碎了两尊中立广场的石雕基座，露出战前紧急封存的加密军费补给箱。
+
+### 24. COOP-A11 — 王牌铁骑（Panzer Ace）
+- **章节文件**：`chapters/01_allied/24_COOP-A11.md` | **分类**：`CoOp` | **地图**：`coop_apanzer.map`（`MapsMO\Cooperative\coop_apanzer.map`）
+- **统计**：触发器 266 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁波尔多战场一尊隐蔽的提基人面像(CATIKI01 @161,168)触发[Egg]Statue，获得装甲与火力升级箱；另有对天启坦克的调侃台词MISSION:panzer46（“这些天启坦克说到底只不过是苏联落后的‘传家宝’而已”）。
+- **地图编辑器精确触发点**：
+  - `[01000834]` **[Egg]Statue** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Armor Upgrade@MQ, Firepower Upgrade@MR；关联对象: CATIKI01(Neutral@161,168)
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral, ×6)；`PIG`(猪, Neutral, ×3)；`SHEEP`(公羊, Neutral, ×3)；`MAMM`(天启坦克, Neutral, ×3, 绑定:[Setting]Change House_Player C)；`MAMM`(天启坦克, Neutral, ×1, 绑定:[Setting]Change House_Player D)；`CREAM`(冰淇淋车, Neutral, ×1)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`NAHAND`(苏联兵营, Neutral, ×3, 绑定:[Setting]Change House_Player C)；`CAOILD`(科技钻油井, Neutral, ×3, 绑定:[Setting]Change House_Player C)；`CAPOWR`(科技发电厂, Neutral, ×2, 绑定:[Setting]Change House_Player C)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[Ob1]B_Destroyed)；`NAWEAP`(苏联战争工厂, Neutral, ×2, 绑定:[Setting]Change House_Player C)
+- **局部规则覆写（Notable Overrides）**：`CAOILD`, `CAPOWR`, `MAMM`, `NAHAND`, `NAWEAP`
+- **小说可用文学化切入点（Canon-Safe Hook）**：波尔多装甲决战期间，盟军坦克手在无线电里嘲笑苏军那批老式天启坦克是“压箱底的传家宝”；炮弹偏飞击碎路边一座莫名其妙的太平洋提基石像时，竟炸出了弹药车遗留的增强装甲套件。
+
+### 25. ASIREN — 美人鱼（The Mermaid）
+- **章节文件**：`chapters/01_allied/25_ASIREN.md` | **分类**：`Act2` | **地图**：`ASIREN.MAP`（`expandmo97.mix`）
+- **统计**：触发器 99 个 | 主彩蛋触发器 6 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 穿越喷火兵封锁线触发[CRATES]/Pyro Gauntlet（2装甲+1火力箱）；2) 谭雅攻击国会大厦附近豪华轿车群中的一辆小车(MALUCH)，它会多次超时空传送至右下角，摧毁后触发[MALUCH]/4 The Revealer得开图箱。
+- **地图编辑器精确触发点**：
+  - `[01000111]` **[CRATES]/Pyro Gauntlet** — `[CoreDestroyed]`；条件: Elapsed time(0,15) + Units leave area(0,4)；箱子: Armor Upgrade@BE, Firepower Upgrade@BD, Armor Upgrade@BF；关联对象: CAMSC14(Neutral House@101,63), CAMSC14(Neutral House@101,61)
+  - `[01000169]` **[OTHER]/First Conscript Gone** — 条件: Destroyed by anything(0,0)；部队: 1 Cons[1xE2]；关联对象: E2(USSR House@117,98), E2(USSR House@117,103), NAGATE_B(USSR House@120,99)
+  - `[01000180]` **[OTHER]/Medic Bunker Text** — 条件: Elapsed time(0,80) + Tech/Unit exists (Ares)(2,1,NAHOSP)
+    - CSF `MISSION:MERMAID22`：EN "HINT - Use this Medic Bunker to restore health of our heroes when needed." / ZH "提示 - 在需要时可以使用这个医疗碉堡来为我们的英雄进行治疗。"
+  - `[01000243]` **[OTHER]/Block Water Path H and Crates** — 条件: Elapsed time(0,0)；箱子: Speed Upgrade@ES, Heal Base@ET
+  - `[01000285]` **[OTHER]/Additional Crates and Shortcut Barrel E** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@ES, Heal Base@ET
+  - `[01000310]` **[MALUCH]/4 The Revealer** — `[CoreDestroyed]`；条件: Destroyed units count(0,5)；箱子: Reveal Map@FP
+- **特殊配置/客串单位与地标**：`TANY`(谭雅, Guild1 House, ×1, 绑定:[PART1]/2.Tanya Changes To Player)；`CASTAT02`(雕塑, Neutral House, ×1, 绑定:[DESTROY]Destruction of Big Buildings)；`CAMORR06`(里克酒馆, Neutral House, ×1, 绑定:[DESTROY]Destruction of Big Buildings)；`CAMSC14`(火堆, Neutral House, ×2, 绑定:[CRATES]/Pyro Gauntlet)；`NAHAND`(苏联兵营, USSR House, ×1, 绑定:[DESTROY]Destruction of Big Buildings)
+- **局部规则覆写（Notable Overrides）**：`AMC`, `CAMORR06`, `CAMSC14`, `TANY`, `TanyaLaser`
+- **小说可用文学化切入点（Canon-Safe Hook）**：华沙劫狱战的精彩电影感镜头：谭雅混入豪华车队旁时，敏锐地盯上一辆装有微型时空信标的波兰菲亚特小车(Maluch)，一路追击将其击毁在维斯瓦河岸角落，顺势缴获了整座华沙防区的电子地图芯片。
+
+### 26. APUPPET — 傀儡师（Puppet Master）
+- **章节文件**：`chapters/01_allied/26_APUPPET.md` | **分类**：`Act2` | **地图**：`APUPPET.MAP`（`expandmo97.mix`）
+- **统计**：触发器 124 个 | 主彩蛋触发器 17 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：派单位进入罗马斗兽场与圣天使堡区域触发[OTHER]/Colosseum与[OTHER]/Castel，各自获得资金补给箱。
+- **地图编辑器精确触发点**：
+  - `[01000055]` **[OTHER]/Colosseum** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@FZ；关联对象: CACOLO(EuroMC House@203,113)
+  - `[01000067]` **[OTHER]/Remember** — 条件: Elapsed time(0,120)
+    - CSF `MISSION:PUP17`：EN "Remember what's at stake. If Yuri manages to construct a Psychic Beacon network" / ZH "牢记我们的处境， 指挥官。 如果尤里成功在欧洲扩张了心灵信标网络"
+    - CSF `MISSION:PUP18`：EN "here in Europe, he will be able to take London without ever setting foot in England." / ZH "并且影响了更多人的话， 他甚至能够在不登上英国的情况下攻下伦敦。"
+  - `[01000085]` **[OTHER]/Tanya Died** — 条件: Elapsed time(0,60) + Tech/Unit destroyed/gone (Ares)(2,0,TANY)
+    - CSF `MISSION:PUP23`：EN "Tanya has been injured. Siegfried had to chronoshift her out from the battlefield." / ZH "谭雅受伤了， 西格弗里德不得不将她传送出战场。"
+  - `[01000112]` **[OTHER]/Akulas** — 条件: Repeating elapsed / Ares timer(0,800) + Tech/Unit exists (Ares)(2,1,NAPSYB2)；部队: Russia vs Beacon[2xAKULA]
+  - `[01000119]` **[OTHER]/Teleport Cash Crates Beacon** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:PUP28`：EN "We're in trouble. Use these emergency supplies to reinforce your army and hurry." / ZH "我们有麻烦了， 用这些紧急补给来支援你的单位并尽快行动 ！"
+  - `[01000133]` **[OTHER]/Robot Tank 2** — 条件: Elapsed time(0,6)
+    - CSF `MISSION:PUP29`：EN "A project long overdue, the new Robot Tank will help you deal with Yuri's mind control." / ZH "一个拖延了很久的项目完成了， 新型的机器人坦克会协助你对抗尤里的心灵控制。"
+  - `[01000137]` **[OTHER]/Robot Tank 3** — 条件: Elapsed time(0,7)；部队: 1 Robot[1xROBO]; 1 Robot[1xROBO]; 1 Robot[1xROBO]; 1 Robot[1xROBO]
+  - `[01000203]` **[OTHER]/Captured Silo** — 条件: Entered by(0,1)
+    - CSF `MISSION:PUP31`：EN "Missiles from low-tech silos can destroy enemy tanks and weaker buildings with ease." / ZH "这种低端科技的导弹发射井仍然能够用导弹摧毁敌军坦克， 并轻易破坏敌军基地。"
+  - `[01000219]` **[OTHER]/Crates for Amplifier + Attack** — 条件: Destroyed by anything (all)(0,0)；箱子: Money (3000)@DD, Money (3000)@DE；部队: Ampi Para 1[3xINIT,3xHARP,2xYURI,2xBRUTE]; Ampi Para 2[3xINIT,3xHARP,2xYURI,2xBRUTE]；关联对象: NAPSYA(PsiCorps House@29,118)
+  - `[01000321]` **[OTHER]/Driller Warning** — 条件: Elapsed time(0,2)
+    - CSF `MISSION:PUP34`：EN "WARNING - Yuri is using subterranean transports to move his troops around!" / ZH "警告 - 尤里正在使用钻地运输车来运输部队接近心灵信标 ！"
+  - `[01000323]` **[OTHER]/Spies** — 条件: Elapsed time(0,60)；部队: Archon SPY[1xAMC,1xSPY]; Archon SPY[1xAMC,1xSPY]; Archon SPY[1xAMC,1xSPY]; Archon SPY[1xAMC,1xSPY]
+    - CSF `MISSION:PUP35`：EN "Commander, we are sending 4 Spies to help you in this operation." / ZH "指挥官， 我们正在派出四名间谍来协助你应对这种紧急情况。"
+    - CSF `MISSION:PUP36`：EN "Thanks to the training, our Spies will not be detected by Yuri's mind control." / ZH "经过训练后， 这些间谍不会被尤里的心灵控制部队侦测到。"
+  - `[01000343]` **[OTHER]/Health Water Crates** — 条件: Elapsed time(0,0)；箱子: Heal Base@FN, Heal Base@FO, Heal Base@FP, Speed Upgrade@FQ, Heal Base@FR
+  - `[01000351]` **[OTHER]/Castel** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@GA；关联对象: CASANT(Guild1 House@55,92)
+  - `[01000369]` **[OTHER]/Siegfried Died** — 条件: Elapsed time(0,60) + Tech/Unit destroyed/gone (Ares)(2,0,SIEG)
+    - CSF `MISSION:PUP24`：EN "Siegfried's Zeitgeist was nearing a complete engine shutdown, he had to warp away." / ZH "西格弗里德的 “时代精神” 引擎快要停止运转了， 他不得不把自己传送走。"
+  - `[01000371]` **[OTHER]/Reinfo Pad** — 条件: Entered by(0,1)；关联对象: CATPAD(Special House@158,99)
+    - CSF `MISSION:PUP43`：EN "HINT - The Tech Reinforcement Pad can deliver additional forces to you." / ZH "提示 - 占领科技增援平台可以获得额外的援军。"
+  - `[01000373]` **[OTHER]/Teleport Cash Crates Do** — 条件: Elapsed time(0,0)；箱子: Money (3000)@AV, Money (3000)@AQ, Money (3000)@AR, Money (3000)@AS, Money (3000)@AT, Money (3000)@AU
+  - `[01000375]` **[OTHER]/Teleport Cash Crates Amplifier** — 条件: Elapsed time(0,40)
+    - CSF `MISSION:PUP44`：EN "We've teleported some supplies to reinforce your army for your final attack." / ZH "我们传送了更多的补给来支援你最后的进攻。"
+- **特殊配置/客串单位与地标**：`YACNST`(厄普西隆建造场, PsiCorps House, ×1, 绑定:[AI]/Clear PsiCorps Base Center)；`CAAIRP`(科技机场, Special House, ×1, 绑定:[MH]/Change to PsiCorps)；`NACLON`(克隆缸, PsiCorps House, ×1, 绑定:[EASY]/Sell)
+- **局部规则覆写（Notable Overrides）**：`CHITZ`, `LIBRA`, `SIEG`, `TANY`, `VOLKOV`, `YAGRND2`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：罗马救主之战中，谭雅与西格弗里德的部队在罗马斗兽场(Colosseum)与圣天使堡(Castel Sant'Angelo)废墟间推进时，从意大利地下抵抗组织事先藏匿在古迹拱廊中的补给箱里获得了战地资金。
+
+### 27. ASTONE — 冷面狂人（Stone Cold Crazy）
+- **章节文件**：`chapters/01_allied/27_ASTONE.md` | **分类**：`Act2` | **地图**：`ASTONE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 158 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：用千里马运输直升机载着步兵登陆两座水池中的孤岛触发[OTHER]/Island Capture 1 & 2，各获1个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000068]` **[OTHER]/Gate Hint** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:STONE03`：EN "HINT - Watch out! Yuri might alter the paths of the trucks with the use of gates." / ZH "注意 - 尤里可能使用闸门来改变卡车的路径 ！"
+  - `[01000195]` **[OTHER]/Sat Hack Center Hint** — 条件: Elapsed time(0,560) + Tech/Unit exists (Ares)(2,1,ENGINEER)
+    - CSF `MISSION:STONE44`：EN "HINT - There's a Satelitte Hack Center in an enemy outpost. If you capture it," / ZH "提示 - 敌军的一座前哨站里有卫星侵入中心。 如果你占领了它，"
+    - CSF `MISSION:STONE45`：EN "It'll be easy to track the movements of Yuri's Kamaz trucks with stolen tech." / ZH "追踪尤里的载有窃取科技的卡玛兹卡车也会变得更容易。"
+  - `[01000240]` **[OTHER]/Artillery Bunker Hint** — 条件: Elapsed time(0,85)
+    - CSF `MISSION:STONE48`：EN "HINT - Capture some power and this Artillery Bunker to clear the enemy outpost." / ZH "提示 - 找到并占领发电厂和这个重型火炮， 用它来肃清敌军的前哨站。"
+  - `[01000281]` **[OTHER]/Bloatick Warning** — 条件: Elapsed time(0,200)
+    - CSF `MISSION:STONE53`：EN "WARNING - Unusual activity underground.  Yuri is using some weird creatures" / ZH "警告 - 侦测到地下有不寻常的活动。 似乎尤里在小型的隧道里藏了"
+    - CSF `MISSION:STONE54`：EN "hiding in tunnels. Destroy those tunnels to reduce their "population" in the area." / ZH "一些奇怪的生物， 摧毁这些巢穴以减少它们在这片区域的 “人口”。"
+  - `[01000314]` **[OTHER]/Stallion Hint 2** — 条件: Elapsed time(0,45)
+    - CSF `MISSION:STONE55`：EN "HINT - Build a Stallion and assemble a quick reaction squad to hunt the trucks." / ZH "提示- 建造一架千里马运输直升机， 并集结一支快速反应小队以应对远离前哨站的卡车。"
+  - `[01000433]` **[OTHER]/Cryoshot 2** — 条件: Elapsed time(0,15)
+    - CSF `MISSION:STONE68`：EN "Thanks to the K.I. efforts, you can now use the Cryoshot to freeze enemy troops." / ZH "多亏了金川工业的努力， 你现在可以使用冰锥来冷冻敌军的步兵了。"
+  - `[01000445]` **[OTHER]/Island Capture 1** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@HJ
+  - `[01000447]` **[OTHER]/Island Capture 2** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@HI
+- **局部规则覆写（Notable Overrides）**：`SIEG`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：雅典卫城/矿区突袭中，一名千里马运输机驾驶员顺道降落两座水塘孤岛侦查，意外捡回盟军空投偏离的物资箱。
+
+### 28. AOBST — 顽疾（Obstinate）
+- **章节文件**：`chapters/01_allied/28_AOBST.md` | **分类**：`SpecOps` | **地图**：`AOBST.MAP`（`expandmo97.mix`）
+- **统计**：触发器 153 个 | 主彩蛋触发器 3 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 清除右下角受困企业号航母(CARRIER @214,137)周围所有敌军触发1-0.1Carrier Cleared 2接管航母；2) 摧毁中央岛屿热狗摊触发1-Stranded得装甲箱；3) 触发1-Secret US增援2名穿美国总统(PRES)皮肤的金川科学家。
+- **地图编辑器精确触发点**：
+  - `[01000353]` **1-0.1Carrier Cleared 2** — `[CoreDestroyed]`；条件: Elapsed time(0,1)；关联对象: CARRIER(Special House@214,137)
+  - `[01000367]` **1-Stranded** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Armor Upgrade@GK；关联对象: CAMSC01(Neutral House@134,104)
+  - `[01000374]` **1-Secret US** — 条件: Any event(0,0)；部队: KI Scientist-78[1xPRES]; KI Scientist-80[1xPRES]
+- **特殊配置/客串单位与地标**：`TANY`(谭雅, UnitedStates House, ×1)；`YURI`(心灵专家, PsiCorps House, ×8, 绑定:0-Easy-Kill)；`YURIPR`(心灵精英, PsiCorps House, ×2, 绑定:0-Easy-Kill)；`GHOST`(海豹突击队, ScorpionCell House, ×1, 绑定:0-Easy-Kill)；`YURI`(心灵专家, ScorpionCell House, ×4, 绑定:0-Easy-Kill)；`CRUISE`(游轮, Neutral House, ×1)；`FBOAT`(渔船, Neutral House, ×2)；`CAPOWR`(科技发电厂, ScorpionCell House, ×2, 绑定:1-0.1Carrier Cleared)；`CAOILD`(科技钻油井, USSR House, ×3, 绑定:1-Bunker-EP)；`CASTAT03`(雕塑, Neutral House, ×1, 绑定:1-Psychic Beacon Boom)
+- **局部规则覆写（Notable Overrides）**：`ENGINEER`, `LIBRA`, `NACLON`, `PRES`, `PROPA`, `SIEG`, `TANY`, `TanyaLaserWH`, `TerrorBombWH`, `UNDER`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：戛纳解围战里既有“扫清港口封锁线接管受困企业号航母”的硬核战场细节，也有“炮火误炸中心岛热狗摊炸出装甲维修包”和“两名衣着考究、酷似政要的神秘美国科学家混在营救名单里”的冷幽默。
+
+### 29. AGHOST — 幽灵狩猎（Ghost Hunt）
+- **章节文件**：`chapters/01_allied/29_AGHOST.md` | **分类**：`Act2` | **地图**：`AGHOST.MAP`（`expandmo97.mix`）
+- **统计**：触发器 124 个 | 主彩蛋触发器 11 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 消灭游荡的幽灵军犬“Boo”([OTHER]/Boo No More)获开图箱；2) 攻击友军触发[OTHER]/Friendly Fire（MISSION:GHOST17：“向友军开炮？指挥官，你没吃错药吧？”并刷出惩罚部队）；3) 发现隐藏的自由狙击手([OTHER]/Freedom Snipers)。
+- **地图编辑器精确触发点**：
+  - `[01000012]` **[OTHER]/Boo** — 条件: Elapsed time(0,0)；部队: Boo Ghost[1xDOG]
+  - `[01000084]` **[OTHER]/Boo No More** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,DOG)；箱子: Reveal Map@GV
+  - `[01000097]` **[OTHER]/Friendly Fire** — `[CoreDestroyed]`；条件: Destroyed by anything (all)(0,0)；箱子: Armor Upgrade@GT；部队: Ghost Penalty[3xYDOG,4xINIT,1xBRUTE]; Gatling to 18[2xYTNK]
+    - CSF `MISSION:GHOST17`：EN "Friendly fire, Commander? Really? " / ZH "向友军开炮？ 指挥官， 你没吃错药吧？"
+  - `[01000111]` **[OTHER]/Mercury Fully Operational** — 条件: Build specific building type(0,12)
+  - `[01000113]` **[OTHER]/Mercury Fully Operational 2** — 条件: Elapsed time(0,8)
+    - CSF `MISSION:GHOST24`：EN "Finally, we've rebuilt the Mercury Uplink. The satellites still work and are back online!" / ZH "我们终于重建了墨丘利卫星系统终端， 联络到了卫星， 它现在已经重新上线了 ！"
+  - `[01000143]` **[OTHER]H-Invader Message** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:GHOST25`：EN "WARNING - There are two Invaders patrolling this area. Avoid at all costs for now." / ZH "警告 - 两架入侵飞碟在这片区域巡逻， 你现在一定要避开它们。"
+  - `[01000304]` **[OTHER]/Cryospear 2** — 条件: Elapsed time(0,8)
+    - CSF `MISSION:GHOST32`：EN "The K.I. continues their work and helped us upgrade the Cryoshot into Cryospear." / ZH "金川工业的科学家致力于继续研发新科技， 并成功地研发出了冰锥的升级版 - 冰枪。"
+  - `[01000378]` **[OTHER]/Freedom Snipers** — 条件: Entered by(0,0)；关联对象: SNIPE(Neutral House@97,39), SNIPE(Neutral House@97,38), SNIPE(Neutral House@97,39)
+  - `[01000380]` **[OTHER]/Freedom Snipers 2** — `[CoreDestroyed]`；条件: Elapsed time(0,5)
+  - `[01000382]` **[OTHER]/Freedom Snipers Kill** — 条件: Count <= / Destroyed (Ares)(2,1,SNIPE)
+  - `[01000384]` **[OTHER]/Latin Units** — 条件: Ares/EMP/Owner event(0,0)
+    - CSF `MISSION:GHOST33`：EN "These look like leftover Latin tanks, probably from their old Morocco garrison." / ZH "这里有一些废弃的拉丁同盟的坦克， 也许是从他们曾经的摩洛哥总部逃出来的。"
+- **特殊配置/客串单位与地标**：`RDROLLER`(压路机, Neutral House, ×1)；`CAMINE`(矿井, Pacific House, ×1, 绑定:[OTHER]/Tunnel Reinfo Kill)；`CAMORR06`(里克酒馆, Neutral House, ×1)；`NACLON`(克隆缸, ScorpionCell House, ×2, 绑定:[EASY-MEDIUM]/Sell)
+- **局部规则覆写（Notable Overrides）**：`GHOST`, `QTNK`, `TANY`, `TRIKE`, `UNDER`, `YAGRND2`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：摩洛哥幽灵猎杀行动中，先遣小队在沙漠遗迹里撞见几名失联已久、自称“自由狙击手”的盟军游骑兵，还处理了一只神出鬼没的军犬“Boo”；而通讯频道里严格警告严禁误伤拉丁或天蝎同盟友军。
+
+### 30. ABOTTLE — 瓶颈（Bottleneck）
+- **章节文件**：`chapters/01_allied/30_ABOTTLE.md` | **分类**：`Act2` | **地图**：`ABOTTLE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 121 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁特殊管道/图腾触发[OTHER]/Weird Pipe（MISSION:BOTTLE37：“看来你更喜欢利用这宝贵的时间和图腾守护神一起玩，是吧？指挥官？”），奖励装甲、火力箱并接管一艘苏军无畏战舰(DRED @44,114)；另有一架死追超时空军团兵直到耗尽燃料坠毁的旋翼飞行兵([OTHER]/Gyro Chaser, BOTTLE39/40)。
+- **地图编辑器精确触发点**：
+  - `[01000009]` **[OTHER]/CLEG Capture** — 条件: Elapsed time(0,10) + Owned by house (Ares)(2,1,CLEG)；部队: CLEG Escape[1xCLEG]
+    - CSF `mission:bottle41`：EN "You need to be more careful. Yuri's mind control troops are everywhere." / ZH "你需要小心对待， 尤里的心灵控制部队遍布了群岛， 无处不在。"
+  - `[01000088]` **[OTHER]/Weird Pipe** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；关联对象: CATIKI07(ScorpionCell House@68,109)
+    - CSF `MISSION:BOTTLE37`：EN "Wasting your valuable time on totem gods, aren't you, Commander?" / ZH "看来你更喜欢利用这宝贵的时间和图腾守护神一起玩， 是吧？ 指挥官？"
+  - `[01000090]` **[OTHER]/Weird Pipe 2** — 条件: Elapsed time(0,0)；箱子: Armor Upgrade@AM, Firepower Upgrade@AL
+  - `[01000112]` **[OTHER]/No Gehenna** — 条件: Elapsed time(0,60) + Tech/Unit destroyed/gone (Ares)(2,0,YAHCR)；箱子: Veterancy Upgrade@CA, Heal Base@DS, Armor Upgrade@DT, Firepower Upgrade@DU
+    - CSF `MISSION:BOTTLE15`：EN "All Gehenna Platforms on the islands have been destroyed." / ZH "所有在群岛上的炼狱平台已被摧毁。"
+  - `[01000150]` **[OTHER]/Odin at 50% Health** — 条件: Half power(0,0)
+    - CSF `MISSION:BOTTLE18`：EN "WARNING - The Paradox Engine health is at 50%! Do something!" / ZH "警告 - 悖论引擎的受损程度已经达到了50% ！ 尽快肃清敌人的威胁 ！"
+  - `[01000179]` **[OTHER]/Change of Plans** — 条件: Elapsed time(0,120)
+    - CSF `MISSION:BOTTLE24`：EN "Change of plans! We cannot afford to keep the Engine here. We will instead try" / ZH "计划改变， 我们无法在这里让悖论引擎停下。 取而代之的， 我们会试图让它在"
+    - CSF `MISSION:BOTTLE25`：EN "to reactivate its weapon on the move. Do not let PsiCorps shoot it down on flyby." / ZH "飞行状态下激活它的武器。 不要让心灵军团击落它。"
+  - `[01000190]` **[OTHER]/Keep Watch** — 条件: Elapsed time(0,30)
+    - CSF `MISSION:BOTTLE27`：EN "The scouting Harrier division will reveal more of enemy positions. Keep watch!" / ZH "鹞式战机连队会侦察并揭示更多敌人的位置， 注意观察 ！"
+  - `[01000210]` **[OTHER]/All Russia To Hunt** — 条件: Ares/EMP/Owner event(0,0)
+    - CSF `MISSION:BOTTLE32`：EN "WARNING - Multiple enemy forces previously on standby are now on the move!" / ZH "警告 - 之前在待命的敌军部队现在开始出动了 ！"
+  - `[01000219]` **[OTHER]/Many Harriers** — 条件: Elapsed time(0,10) + Tech/Unit destroyed/gone (Ares)(2,0,ORCA)
+    - CSF `MISSION:BOTTLE33`：EN "The path is now revealed. Many Harrier pilots died to bring us this information." / ZH "飞行路径已经被显示出来了， 这是鹞式战机驾驶员冒着生命危险得到的信息。"
+  - `[01000333]` **[OTHER]/Weird Pipe 3** — 条件: Elapsed time(0,1)；关联对象: DRED(USSR House@44,114)
+  - `[01000335]` **[OTHER]/Bonus Shipyards Target** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:BOTTLE38`：EN "We've located some Shipyards. Try to engage or wait till the task force arrives." / ZH "我们定位了一些海军船坞。 你可以现在就解决它们， 也可以等主力部队抵达后再行动。"
+  - `[01000340]` **[OTHER]/Gyro Chaser** — 条件: Elapsed time(0,100)；部队: Gyro Hunt[1xGYRO]
+    - CSF `MISSION:BOTTLE39`：EN "This Gyrocopter has figured us out! He will pursue the Legion, watch out for him!" / ZH "这名旋翼飞行兵发现我们了 ！ 他会追击超时空军团的 ！ 务必小心 ！"
+  - `[01000345]` **[OTHER]/Gyro Killer Text** — 条件: Elapsed time(0,5)
+    - CSF `MISSION:BOTTLE40`：EN "Looks like the persistent Gyrocopter has finally run out of fuel. Good riddance." / ZH "看来这名顽固的旋翼飞行兵终于耗光所有燃料了。 这个死心眼， 可算是把他打发走了。"
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps House, ×1, 绑定:[EM]Destroy)；`YURIPR`(心灵精英, PsiCorps House, ×1, 绑定:[EASY]Destroy)；`YURIPR`(心灵精英, USSR House, ×1, 绑定:[EM]Destroy)；`YURIPR`(心灵精英, USSR House, ×6, 绑定:[EASY]Destroy)；`CATIKI07`(雕塑, ScorpionCell House, ×1, 绑定:[OTHER]/Weird Pipe)
+- **局部规则覆写（Notable Overrides）**：`CAPOWR`, `CATIKI07`, `General`, `NCHF`, `STARDUST`, `TemporalShieldWH`
+- **小说可用文学化切入点（Canon-Safe Hook）**：太平洋海战转折点：在悖论引擎濒临险境之际，无线电里插播了一段黑色幽默——一名倔强的厄普西隆旋翼飞行兵死咬超时空军团兵不放，直到燃油彻底耗尽才一头栽进大海；另一侧海上游击队顺手缴获了一艘动力受损的苏军无畏级战舰。
+
+### 31. AHYST — 歇斯底里（Hysteria）
+- **章节文件**：`chapters/01_allied/31_AHYST.md` | **分类**：`Act2` | **地图**：`AHYST.MAP`（`expandmo97.mix`）
+- **统计**：触发器 193 个 | 主彩蛋触发器 15 个（`CoreDestroyed` ×4）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 修复特内里费歌剧院([OTHER]/Opera House)得资金与老兵箱；2) JOJO的奇妙冒险联动大彩蛋([EGG]/1..6)：用超时空军团兵抹除地图顶端“石鬼面”(CATIKI07)获得一次性超时空传送，传送渔船(FBOAT)至右下角月牙岛打捞“只能从内部打开的沉没旧棺材”(MISSION:HYST54)，触发9秒时间静止，选中路边压路机(RDROLLER @96,131)即可“Road Roller Da!”近战砸敌！
+- **地图编辑器精确触发点**：
+  - `[01000132]` **[OTHER]/About Chinese Forces** — 条件: Elapsed time(0,90) + Ares/EMP/Owner event(0,1)
+    - CSF `MISSION:HYST13`：EN "This island was occupied by a Chinese task force from the mainland." / ZH "从欧洲大陆转移出来的中国军队占领了这座岛屿。"
+    - CSF `MISSION:HYST14`：EN "Now, the remainders of their army are under Yuri's control. Be careful." / ZH "现在， 他们的剩余部队已被尤里控制， 当心了。"
+  - `[01000299]` **[OTHER]/Evac Navy** — 条件: Elapsed time(0,2)；部队: Remove Carrier[1xCARRIER]; Remove Carrier[1xCARRIER]; Remove Carrier[1xCARRIER]; Remove Carrier[1xCARRIER]
+  - `[01000371]` **[OTHER]/Opera House** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Money (3000)@FB, Veterancy Upgrade@FC；关联对象: CAOPER(Pacific House@112,72)
+  - `[01000516]` **[OTHER]/Veteran Crates** — 条件: Elapsed time(0,0)；箱子: Veterancy Upgrade@GO, Veterancy Upgrade@GP, Veterancy Upgrade@GQ
+  - `[01000532]` **[EGG]/1.Erase** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CATIKI07)
+  - `[01000534]` **[EGG]/2.Crate** — `[CoreDestroyed]`；条件: Tech/Unit exists (Ares)(2,1,CATOTE01)；箱子: Pod@GZ
+  - `[01000536]` **[EGG]/3.Chronoshift** — 条件: Entered by(0,1)；关联对象: CAEAFLG(Neutral House@28,88)
+  - `[01000538]` **[EGG]/4.Time Freeze** — 条件: Comes near waypoint(0,209)；部队: Fish Boat[1xFBOAT]；关联对象: FBOAT(ScorpionCell House@98,82)
+    - CSF `MISSION:HYST52`：EN "Something's hidden under the water here. This fishing boat will try to pick it up." / ZH "这片水域下似乎藏着什么东西， 这艘渔船会设法将其打捞上来。"
+  - `[01000540]` **[EGG]/5.Time Freeze on** — 条件: Tech/Unit exists (Ares)(2,1,BOBC)；关联对象: CAPFFLG(Neutral House@32,84)
+  - `[01000542]` **[EGG]/5.Time Freeze off** — 条件: Elapsed time(0,9)
+  - `[01000543]` **[EGG]/4.Time Freeze 2** — `[CoreDestroyed]`；条件: Elapsed time(0,20) + Tech/Unit exists (Ares)(2,1,FBOAT)
+    - CSF `MISSION:HYST54`：EN "An old coffin was sunken beneath. It looks like it can only be opened from inside." / ZH "水下有一口老棺材。 看起来这口棺材只能从内部打开..."
+  - `[01000544]` **[EGG]/3.Chronoshift no** — 条件: Superweapon fired(0,4)；关联对象: CAUSFGL(Neutral House@182,111)
+  - `[01000549]` **[EGG]/0.Anim** — 条件: Repeating elapsed / Ares timer(0,100)
+  - `[01000551]` **[EGG]/6.Road Roller Da** — `[CoreDestroyed]`；条件: Selected by player(0,0)；关联对象: RDROLLER(Neutral House@96,131)
+  - `[01000559]` **[OTHER]/Chrono Shutdown 2** — 条件: Elapsed time(0,1080)
+    - CSF `MISSION:HYST58`：EN "The Chronosphere no longer has enough power to provide you reinforcements." / ZH "超时空传送仪的电力已经不足以继续为你提供援军了。"
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps House, ×2, 绑定:[EASY]/Destroy)；`YURIPR`(心灵精英, Pacific House, ×4, 绑定:[OTHER]/To PsiCorps Delayed)；`FBOAT`(渔船, ScorpionCell House, ×1, 绑定:[EGG]/4.Time Freeze)；`RDROLLER`(压路机, Neutral House, ×1, 绑定:[EGG]/6.Road Roller Da)；`NAWEAP`(苏联战争工厂, Neutral House, ×1, 绑定:[AI]Auto Production Confederation)；`NAHAND`(苏联兵营, Neutral House, ×1, 绑定:[AI]Auto Production Confederation)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER]/Change to PsiCorps in Part 2)；`CAOILD`(科技钻油井, Neutral House, ×2, 绑定:[OTHER]/To PsiCorps Delayed)；`CATIKI07`(雕塑, Neutral House, ×1)；`CAUSFGL`(美国旗帜, Neutral House, ×1, 绑定:[EGG]/3.Chronoshift no)
+- **局部规则覆写（Notable Overrides）**：`CATIKI07`, `CAUSFGL`, `Controller`, `FASPOT`, `FBOAT`, `GASNPR`, `LIBRA`, `RDROLLER`, `SIEG`, `YAGRND2`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：作为全作最传奇的流行文化彩蛋，可做极其克制而写意的文化隐喻处理：特内里费海岸的修复后歌剧院里传出空荡回声；码头旁停着一台生锈的黄色重型压路机，而潜艇声呐兵报告海底打捞起一只奇异的密封青铜古棺与火山崖石雕面具，配合悖论引擎“时间静止”的9秒苍白定格画面，为资深读者留下心照不宣的会心一笑。
+
+### 32. ACONV — 殊途同归（Convergence）
+- **章节文件**：`chapters/01_allied/32_ACONV.md` | **分类**：`SpecOps` | **地图**：`ACONV.MAP`（`expandmo97.mix`）
+- **统计**：触发器 364 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁所有渔船(FBOAT)奖励一次性导弹打击([EggEaster]Missile Strike)；2) 摧毁小雕像放出能劫持敌车的公羊(SHEEP @94,169)，再按顺序点击三座大提基像与四角风/水/电石像召唤飓风([EasterEgg]Start 3 Hurricane)。
+- **地图编辑器精确触发点**：
+  - `[01000078]` **[EasterEgg]Sheep** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CATIKI07)；关联对象: SHEEP(Neutral House@94,169)
+  - `[01000410]` **[EasterEgg]Tiki A** — 条件: Selected by player(0,0)；关联对象: CASTON(Neutral House@184,117)
+  - `[01000429]` **[EasterEgg]Tiki B** — 条件: Selected by player(0,0)；关联对象: CATIKI06(Neutral House@45,103)
+  - `[01000436]` **[EasterEgg]Tiki C** — 条件: Selected by player(0,0)；关联对象: CATIKI04(Neutral House@114,76)
+  - `[01000446]` **[EasterEgg]Start 1** — 条件: Selected by player(0,0)；关联对象: CATIKI02(Neutral House@25,143)
+  - `[01000450]` **[EasterEgg]Start 2** — 条件: Selected by player(0,0)；关联对象: CATIKI01(Neutral House@229,111)
+  - `[01000500]` **[EasterEgg]Start 3 Hurricane** — `[CoreDestroyed]`；条件: Selected by player(0,0)；部队: Hurricane[1xMAGNET]；关联对象: CATIKI08(Neutral House@71,77)
+  - `[01001059]` **[EasterEgg]Tike Destroy** — 条件: Any event(0,0)；关联对象: CATIKI07(Neutral House@35,154)
+  - `[01001069]` **[EasterEgg]Siegs Tiki** — 条件: Any event(0,0)
+  - `[01001071]` **[EasterEgg]Norios TIKI** — 条件: Any event(0,0)
+  - `[01001073]` **[Other] Hint Bunker** — 条件: Elapsed time(0,30) + Local is clear(0,3)
+    - CSF `mission:panama68`：EN "HINT - These Artillery Bunkers are set to target ships. They won't fire at our troops." / ZH "提示 - 这些重型火炮的作用是阻击我们的舰艇， 它们不会对我们的陆军部队发起攻击。"
+  - `[01001075]` **[Other] Hint Bunker 2** — 条件: Elapsed time(0,10) + Local is set(0,3)
+    - CSF `mission:panama68`：EN "HINT - These Artillery Bunkers are set to target ships. They won't fire at our troops." / ZH "提示 - 这些重型火炮的作用是阻击我们的舰艇， 它们不会对我们的陆军部队发起攻击。"
+  - `[01001077]` **[EggEaster]Missile Strike** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,FBOAT)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Europeans House, ×3, 绑定:[Setting] Destroy Some Enemy Units E)；`SHEEP`(公羊, Neutral House, ×1, 绑定:[EasterEgg]Sheep)；`YURIPR`(心灵精英, PsiCorps House, ×1, 绑定:[Box]Vehicle Box 4(egg))；`FBOAT`(渔船, Neutral House, ×8)；`CREAM`(冰淇淋车, Neutral House, ×1)；`CAKANE03`(雷达球, Neutral House, ×1, 绑定:[Intro] 10b. Enable Hero Selection)；`CATIKI07`(雕塑, Neutral House, ×1, 绑定:[EasterEgg]Tike Destroy)；`CATIKI07`(雕塑, Neutral House, ×6)；`CATIKI01`(提基人面像, Neutral House, ×1, 绑定:[EasterEgg]Start 2)
+- **局部规则覆写（Notable Overrides）**：`AEROB`, `AHMV2`, `ARMR`, `BEETL`, `BackwarpWH`, `CAGREFGL`, `CAKANE03`, `CAR`, `CASPAFGL`, `CASWFGL`, `CATIKI01`, `CATIKI07`, `Deploy1Special`, `Deploy2Special`, `Deploy3Special` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：巴拿马运河三英雄会师时，可写运河岸边农场的栅栏被流弹震塌，一头脾气暴躁的公羊惊慌乱窜；而海岸线沿线被厄普西隆征用或封锁的几艘渔船被肃清后，盟军炮舰群获得了干净的导弹引导视野。
+
+### 33. ASTORM — 风暴使者（Stormbringer）
+- **章节文件**：`chapters/01_allied/33_ASTORM.md` | **分类**：`Act2` | **地图**：`ASTORM.MAP`（`expandmo97.mix`）
+- **统计**：触发器 253 个 | 主彩蛋触发器 18 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：被心控的苏联海军基地北方小岛有帐篷和油桶，派单位靠近触发[OTHER]/Riot Egg：4名镇暴步兵(RIOT)走出并说“也许我们可以帮得上忙！”(MISSION:STORM46)。
+- **地图编辑器精确触发点**：
+  - `[01000496]` **[OTHER]/Crate 275** — 条件: All attached destroyed(0,0)；箱子: Money (3000)@JP；关联对象: YAGRND(PsiCorps House@172,245)
+  - `[01000506]` **[OTHER]/Crate 276** — 条件: All attached destroyed(0,0)；箱子: Money (3000)@JQ；关联对象: YAGRND(PsiCorps House@247,168)
+  - `[01000666]` **[OTHER]/Siegfried Dies** — 条件: Destroyed by anything (all)(0,0) + Elapsed time(0,10)；关联对象: SIEG(Pacific House@44,77)
+    - CSF `MISSION:STORM01`：EN "Siegfried has warped away to the Paradox Engine. We will continue without him." / ZH "西格弗里德传送回悖论引擎了， 我们得在没有他的情况下完成这个任务。"
+  - `[01000752]` **[OTHER]/Norio Dies** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,ARMR) + Elapsed time(0,80)
+    - CSF `MISSION:STORM02`：EN "Norio was in a certain danger. He had to teleport back to the Paradox Engine." / ZH "友川纪夫遇到了危险 ！ 我们得把他传送回悖论引擎。"
+  - `[01000780]` **[OTHER]/Enable Barracuda 2** — 条件: Elapsed time(0,25) + Building exists(0,5) + Building exists(0,13)
+    - CSF `MISSION:STORM24`：EN "You've witnessed the might of Barracuda on Tenerife, now it's time for you to include" / ZH "你在特内里费岛已经见识过梭鱼轰炸机的厉害了， 现在你"
+    - CSF `MISSION:STORM25`：EN "this powerful aircraft in active production. Use it to sweep enemy bases with ease." / ZH "也能够生产这种强力的飞行器了。 用它来扫荡敌军的基地。"
+  - `[01000858]` **[OTHER]/Riot Egg** — `[CoreDestroyed]`；条件: Entered by(0,2)；部队: Riot Easter Egg[4xRIOT]
+    - CSF `MISSION:STORM46`：EN "RIOT TROOPER: "Perhaps we could be of assistance!"" / ZH "镇暴部队： “也许我们可以帮得上忙 ！”"
+  - `[01000860]` **[OTHER]/Riot Egg no** — 条件: Destroyed by anything(0,0)；关联对象: CAARMY01(Neutral House@132,70)
+  - `[01000862]` **[OTHER]/Prism Introduce 2** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:STORM47`：EN "The Euro Alliance has transferred the blueprint for the Prism Tank to this base." / ZH "欧洲联盟已经把光棱坦克的蓝图传输到这座基地了。"
+  - `[01000881]` **[OTHER]/Zephyr Bombardment** — 条件: Elapsed time(0,0)；部队: Zephyr Bombard 300[1xAIHOWI]; Zephyr Bombard 301[1xAIHOWI]; Zephyr Bombard 302[1xAIHOWI]; Zephyr Bombard 303[1xAIHOWI]; Zephyr Bombard 304[1xAIHOWI]; Zephyr Bombard 305[1xAIHOWI]; Zephyr Bombard 306[1xAIHOWI]; Zephyr Bombard 307[1xAIHOWI]
+  - `[01000883]` **[OTHER]/Zephyr Bombardment 300** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 300[1xAIHOWI]
+  - `[01000885]` **[OTHER]/Zephyr Bombardment 301** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 301[1xAIHOWI]
+  - `[01000887]` **[OTHER]/Zephyr Bombardment 302** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 302[1xAIHOWI]
+  - `[01000889]` **[OTHER]/Zephyr Bombardment 303** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 303[1xAIHOWI]
+  - `[01000891]` **[OTHER]/Zephyr Bombardment 304** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 304[1xAIHOWI]
+  - `[01000893]` **[OTHER]/Zephyr Bombardment 305** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 305[1xAIHOWI]
+  - `[01000895]` **[OTHER]/Zephyr Bombardment 306** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 306[1xAIHOWI]
+  - `[01000897]` **[OTHER]/Zephyr Bombardment 307** — 条件: All attached destroyed(0,0)；部队: Zephyr Bombard 307[1xAIHOWI]
+  - `[01000899]` **[OTHER]/Zephyr Bombardment Text** — 条件: Owned by house (Ares)(2,5,AIHOWI)
+    - CSF `MISSION:STORM48`：EN "Our ally will perform a Zephyr bombardment on a spot marked with your Zephyrobot." / ZH "一旦你部署了西风定位机器人， 我们的盟友也会命令他们的西风火炮进行轰炸。"
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral House, ×17)；`SIEG`(西格弗里德, Pacific House, ×1, 绑定:[OTHER]/Siegfried Dies)；`NACNST`(苏联建造场, Special House, ×1, 绑定:[Ob2]/START5.2/Capture Palace)；`YACNST`(厄普西隆建造场, Special House, ×1, 绑定:[Ob3]/START2 Just go to 3)；`NACNST`(苏联建造场, Latin2 House, ×1, 绑定:[Ob2]/START2.3/Sell LC2)；`NAWEAP`(苏联战争工厂, Special House, ×1, 绑定:[Ob2]/START5.2/Capture Palace)；`CAOILD`(科技钻油井, Special House, ×5, 绑定:[Ob2]/START3.2)；`NAHAND`(苏联兵营, Latin2 House, ×1, 绑定:[Ob2]/START2.3/Sell LC2)；`NAWEAP`(苏联战争工厂, Latin2 House, ×1, 绑定:[Ob2]/START2.3/Sell LC2)；`GAWEAP`(盟军战争工厂, Special House, ×1, 绑定:[Ob2]/START3.2)；`CASTAT08`(雕塑, Neutral House, ×1, 绑定:[Ob2]/START5.2/Capture Palace)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `BEAG`, `CARRIER`, `CASANF16`, `CASTAT08`, `CHITZ`, `CMIN`, `ETNK`, `FV`, `GACNST`, `GASCPF`, `KTNK`, `LIBRA`, `NAWEAP`, `ROBO` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：可作为极自然的正史小插曲：北岛营帐后走出四名衣衫沾满泥污、避过心灵控制波的失散镇暴步兵，敬礼请缨加入西格弗里德与友川的突破队列。
+
+### 34. COOP-A12 — 低温（Hypothermia）
+- **章节文件**：`chapters/01_allied/34_COOP-A12.md` | **分类**：`CoOp` | **地图**：`coop_ahypo.map`（`MapsMO\Cooperative\coop_ahypo.map`）
+- **统计**：触发器 185 个 | 主彩蛋触发器 6 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图下方中立圆顶体育馆/教堂(CAORAN @133,221)触发[Egg] Stadium，奖励装甲、速度、火力与老兵4个升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000010]` **[Other] Kill MCV** — 条件: Any event(0,0)；部队: Kill MCV-A P1[1xAMCV]; Kill MCV-A P2[1xAMCV]; Kill MCV-A P3[1xSMCV]; Kill MCV-A P4[1xPCV]
+  - `[01000510]` **[Other] P1 flag Change** — 条件: Any event(0,0)
+  - `[01000590]` **[Other] P1 flag** — 条件: Elapsed time(0,2)；关联对象: CAAUFLG(Neutral@3,120)
+  - `[01000592]` **[Other] P2 flag** — 条件: Elapsed time(0,3)；关联对象: CAAUFLG(Neutral@4,119)
+  - `[01000598]` **[Other] P2 flag Change** — 条件: Any event(0,0)
+  - `[01000613]` **[Egg] Stadium** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Armor Upgrade@MC, Speed Upgrade@MD, Firepower Upgrade@ME, Veterancy Upgrade@MF；关联对象: CAORAN(Neutral@133,221)
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, Neutral, ×3, 绑定:[Other] P4 Change)；`YURIPR`(心灵精英, Neutral, ×7, 绑定:[Other] P4 Change D)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[Other] P4 Change)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[Other] P3 Change)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[Obj1] Objective 1 Complete - 2 P2)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[Obj2] Airport LC)；`CAPOWR`(科技发电厂, Neutral, ×4, 绑定:[Other] P4 Change)；`CAORAN`(圆顶教堂, Neutral, ×1, 绑定:[Egg] Stadium)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[Obj2] Airport EP)；`NACLON`(克隆缸, Neutral, ×2, 绑定:[Other] P4 Change)；`NACNST`(苏联建造场, Neutral, ×1, 绑定:[Other] P3 Change)；`NAHAND`(苏联兵营, Neutral, ×2, 绑定:[Other] P3 Change)
+- **局部规则覆写（Notable Overrides）**：`AEGIS2`, `AIMORA`, `ARMR`, `CAOILD`, `CARRIER2`, `DEST2`, `GHOST`, `LCRF2`, `LIBRA`, `MORALES`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：极地低温作战中，一座被冰雪半埋的圆顶体育馆在流弹波及下坍塌，暴露出此前被厄普西隆临时征用存储盟军缴获补给箱的地下看台。
+
+### 35. APARA — 偏执狂（Paranoia）
+- **章节文件**：`chapters/01_allied/35_APARA.md` | **分类**：`Act2` | **地图**：`APARA.MAP`（`expandmo97.mix`）
+- **统计**：触发器 134 个 | 主彩蛋触发器 14 个（`CoreDestroyed` ×4）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 隐藏狙击手加入([OTHER]/Secret Sniper, PARA12)；2) 谭雅找到特殊斯特瑞克IFV获得极速激光武器([OTHER]/IFV Change, PARA31)；3) 隐藏CIA特工彩蛋([OTHER]/IMCIA, PARA36：“CIA：‘谭雅特工，我是CIA！’”致敬《蝙蝠侠：黑暗骑士崛起》)；4) 摧毁卡车(TRUCKB @47,112)得隐形箱([OTHER]/Truck Crate)。
+- **地图编辑器精确触发点**：
+  - `[01000024]` **[OTHER]/Be Wary** — 条件: Elapsed time(0,65)
+    - CSF `MISSION:PARA08`：EN "Together, Tanya and Norio cover for each other's weaknesses on ground and in the air." / ZH "谭雅和友川的组合可以分别从地面和空中来弥补对方的弱点。"
+  - `[01000032]` **[OTHER]/Aircraft Warning** — 条件: Elapsed time(0,90)
+    - CSF `MISSION:PARA10`：EN "WARNING - The area is patrolled by enemy aircraft. While Norio can take them out," / ZH "警告 - 这片区域有入侵飞碟和毒蜥在巡逻， 友川纪夫可以击落"
+    - CSF `MISSION:PARA11`：EN "you must be careful so that he isn't targeted by too many Invaders at the same time." / ZH "它们。 但你必须小心， 不要让他同时被多个入侵飞碟攻击。"
+  - `[01000038]` **[OTHER]/Secret Sniper** — `[CoreDestroyed]`；条件: Entered by(0,1)；部队: Sniper[1xSNIPE]
+    - CSF `MISSION:PARA12`：EN "We've found assistance. A Sniper has joined the team." / ZH "我们获得了增援， 一名狙击手加入了我们。"
+  - `[01000040]` **[OTHER]/Secret Sniper 2** — 条件: Elapsed time(0,5)；关联对象: CATENT02(Neutral House@149,138)
+  - `[01000051]` **[OTHER]/Stalker Warning** — 条件: Tech/Unit exists (Ares)(2,1,STALKER)
+    - CSF `MISSION:PARA35`：EN "Beware the Stalkers. They're a new heavily-armored artrocity from Yuri's genetic labs." / ZH "小心梦魇行者， 他们是尤里的基因实验研发出来的重型突变步兵。"
+  - `[01000052]` **[OTHER]/Be Wary 2** — 条件: Elapsed time(0,0)
+    - CSF `MISSION:PARA09`：EN "Be wary of threats hidden with the Epsilon's Chimera Cores. Norio can't detect them." / ZH "当心厄普西隆藏在幻象核心之下的威胁， 友川无法侦测到他们。"
+  - `[01000151]` **[OTHER]/IFV Change** — `[CoreDestroyed]`；条件: Entered by(0,1) + Tech/Unit exists (Ares)(2,1,FV)；关联对象: FV(Special House@110,125)
+    - CSF `MISSION:PARA31`：EN "Tanya found a Stryker IFV. Use it to create a mobile rapid fire laser weapon." / ZH "谭雅找到了一辆斯特瑞克步兵战车， 她可以为其装备一个射速极快的激光武器。"
+  - `[01000172]` **[OTHER]/Amplifier Destroyed Before Silo Is Dead** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,NAPSYA) + Tech/Unit exists (Ares)(2,1,NAMISL)
+    - CSF `MISSION:PARA27`：EN "PsiCorps still has the nukes! The Pacific Front base will be targeted!" / ZH "心灵军团仍然保有核弹 ！ 太平洋阵线的基地会成为它们的目标 ！"
+  - `[01000235]` **[OTHER]/Virus Warning** — 条件: Elapsed time(0,140)
+    - CSF `MISSION:PARA28`：EN "WARNING - Enemy Viruses are hiding on the cliffs. Use Norio to take them out." / ZH "警告 - 敌军的病毒狙击手藏在悬崖上， 让友川去对付她们。"
+  - `[01000247]` **[OTHER]/Not Miscalculated** — 条件: Elapsed time(0,180) + Tech/Unit exists (Ares)(2,1,NAPSYA)
+    - CSF `MISSION:PARA30`：EN "Our calculations are getting better! We believe we have NOT miscalculated this time." / ZH "我们的计算水平提升了 ！ 我们相信这次的倒计时肯定不会出错 ！"
+  - `[01000254]` **[OTHER]/Gehenna Warning** — 条件: Elapsed time(0,255)
+    - CSF `MISSION:PARA32`：EN "WARNING - Dybbuk-Interceptors will keep firing at Norio until he dies if he gets close." / ZH "警告 - 恶灵拦截机侦测到友川后会持续对他开火直到消灭他为止。"
+    - CSF `MISSION:PARA33`：EN "Destroy the Interceptor or its Gehenna Platform as soon as possible if it happens." / ZH "如果这种情况发生， 你得尽快摧毁恶灵拦截机或对应的炼狱防空平台。"
+  - `[01000256]` **[OTHER]/IMCIA** — `[CoreDestroyed]`；条件: Entered by(0,1)；箱子: Reveal Map@IG
+    - CSF `MISSION:PARA36`：EN "CIA: "Agent Tanya, I'm CIA."" / ZH "CIA： “谭雅特工， 我是CIA ！”"
+  - `[01000352]` **[OTHER]/IMCIA2** — 条件: Elapsed time(0,5)；关联对象: CIVP(Neutral House@105,77)
+  - `[01000380]` **[OTHER]/Truck Crate** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Cloak@HL；关联对象: TRUCKB(Neutral House@47,112)
+- **特殊配置/客串单位与地标**：`ALL`(鳄鱼, Neutral House, ×5)
+- **局部规则覆写（Notable Overrides）**：`AHMV`, `ARMR`, `DRIL`, `LIBRA`, `TANY`
+- **小说可用文学化切入点（Canon-Safe Hook）**：莫斯科外围偏执危机中，谭雅意外找到一辆改装过激光炮塔的斯特瑞克步兵战车和一名隐匿在废墟中的盟军狙击手；一名自称中情局联络员的神秘特工(CIVP)通过暗频只留下一句“谭雅特工，我是CIA”和一份局部情报芯片便消失在夜色中。
+
+### 36. AFULL — 金属盛宴（Fullmetal）
+- **章节文件**：`chapters/01_allied/36_AFULL.md` | **分类**：`SpecOps` | **地图**：`AFULL.MAP`（`expandmo97.mix`）
+- **统计**：触发器 146 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：占领散落地图的3座中立雷达球（左下角、中部偏北、右上角）触发[Other] Reveal Map，开启全图视野。
+- **地图编辑器精确触发点**：
+  - `[01000156]` **[Other] Reveal Map** — `[CoreDestroyed]`；条件: Local is set(0,3) + Local is set(0,4) + Local is set(0,5)
+  - `[01000263]` **[Other] Ultra Miner 3** — 条件: Elapsed time(0,8)
+    - CSF `MISSION:AGOLD18`：EN "You must hurry. An Ultra Miner with more storage, armor and speed will assist you." / ZH "你要尽快行动， 我们将这台运载量、速度和装甲上都有所提升的极限采矿车提供给你使用。"
+    - CSF `MISSION:AGOLD19`：EN "It is also amphibious, and has a negation field weapon to protect itself in the field." / ZH "它还拥有两栖特性， 而且安装了反转立场作为自卫的武器。"
+  - `[01000268]` **[Other] Ultra Miner 4** — 条件: Elapsed time(0,9)；部队: Ultra Miner[1xUMIN]
+  - `[01000355]` **[Other] PC Miner** — 条件: Elapsed time(0,450) + Building exists(0,57) + Building exists(0,59)；部队: [Other] PC Miner[1xYMIN]
+  - `[01000362]` **[Other] PC2 Miner** — 条件: Elapsed time(0,540) + Building exists(0,57) + Building exists(0,59)；部队: [Other] PC2 Miner[1xYMIN]
+- **特殊配置/客串单位与地标**：`CASTAT07`(雕塑, Neutral House, ×2, 绑定:[Bloatick] 3-1 Destory)；`NACLON`(克隆缸, SC2 House, ×3, 绑定:[Other] Legacy of SC2)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Setting] Change to PC)；`CAOILD`(科技钻油井, Neutral House, ×4, 绑定:[Setting] Change to PC2)；`CAMORR06`(里克酒馆, Neutral House, ×1)
+- **局部规则覆写（Notable Overrides）**：`CAOILD`, `ETNK`, `FV`, `LIBRA`, `MTNK`, `RMNV`, `ROBO`, `ROBOW`, `SIEG`, `STORM`, `TANY`, `UNDER`, `YAVISNB`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：纯正军事逻辑的隐藏支线：太平洋阵线机械化纵队在主攻之余顺势夺回三座串联的旧式雷达站，恢复了战区全域卫星拼图，使指挥部得以洞察心灵军团的伏兵。
+
+### 37. AGRID — 交通管制（Gridlock）
+- **章节文件**：`chapters/01_allied/37_AGRID.md` | **分类**：`SpecOps` | **地图**：`AGRID.MAP`（`expandmo97.mix`）
+- **统计**：触发器 426 个 | 主彩蛋触发器 19 个（`CoreDestroyed` ×6）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：“四大献祭召唤霸王龙”大彩蛋([FUN] 1..6)：集齐骆驼(CAML)、猪(PIG)、狗(CDOG)、牛(COW)并送往中央四座方尖碑献祭（触发闪电摧毁方尖碑，内部Team名甚至叫ObKill EINS/CARV/RMNV/PENTGENX），召唤霸王龙“Rex”(DNOA)；若Rex死会提示mission:hnh04“为什么你要这么做？”。
+- **地图编辑器精确触发点**：
+  - `[01000030]` **[FUN] Rex is Gone** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,DNOA)
+    - CSF `mission:hnh04`：EN "Why would you do that?" / ZH "为什么你要这么做？"
+  - `[01000038]` **[FUN] 4.1.Acquire Cow** — 条件: Elapsed time(0,0)；部队: Get Cow[1xCOW]
+  - `[01000043]` **[FUN] 4.2.Fourth Sacrifice - Cow** — `[CoreDestroyed]`；条件: Local is set(0,80)
+  - `[01000457]` **2-Napalm Storage Tech** — `[CoreDestroyed]`；条件: Elapsed time(0,40)
+  - `[01000515]` **[Other] MCV Fix** — 条件: Local is set(0,81) + Local is set(0,5)；部队: MCV Fix[1xAMCV]；关联对象: CATOTE01(PsiCorps House@68,50)
+  - `[01000644]` **[FUN] 2.2.Myopia** — 条件: Entered by(0,0)
+  - `[01001177]` **[FUN] 1.First Sacrifice - Camel** — `[CoreDestroyed]`；条件: Owned by house (Ares)(2,2,CASTAT07)；部队: [FUN] First Sacrifice[1xCAML]；关联对象: CASTAT07(Neutral House@95,172), CASTAT07(Neutral House@104,172)
+  - `[01001184]` **[FUN] 2.1.Destroy Platform A** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@KK；关联对象: CAOPLT2(Neutral House@88,39)
+  - `[01001186]` **[FUN] 2.3.Destroy Platform B** — 条件: All attached destroyed(0,0)；关联对象: CAOPLT2(Neutral House@33,106)
+  - `[01001188]` **[FUN] 2.4.Delay** — 条件: Entered by(0,0)
+  - `[01001190]` **[FUN] 2.6.Second Sacrifice - Pig** — `[CoreDestroyed]`；条件: Elapsed time(0,10)；部队: [FUN] Second Sacrifice[1xPIG]；关联对象: SP_CAMISC03(Neutral House@93,51)
+  - `[01001194]` **[FUN] 2.5.Immortal Dumpster** — 条件: All attached destroyed(0,0)
+  - `[01001196]` **[FUN] 3.Third Sacrifice - Dog** — `[CoreDestroyed]`；条件: Chronoshifted / Time(0,0) + Elapsed time(0,10)；部队: [FUN] Third Sacrifice[1xCDOG]
+  - `[01001200]` **[FUN] 5.Sacrifices All Ready** — 条件: Low power(0,16) + Elapsed time(0,5) + Tech/Unit exists (Ares)(2,0,CAMONU1) + Tech/Unit exists (Ares)(2,0,CAMONU2) + Tech/Unit exists (Ares)(2,0,CAMONU3) + Tech/Unit exists (Ares)(2,0,CAMONU4) + Tech/Unit exists (Ares)(2,1,PIG) + Tech/Unit exists (Ares)(2,1,CDOG) + Tech/Unit exists (Ares)(2,1,COW) + Tech/Unit exists (Ares)(2,1,CAML)
+  - `[01001202]` **[FUN] 6.1 Lightning Ob1** — 条件: Elapsed time(0,3)；部队: ObKill1[1xEINS]
+  - `[01001204]` **[FUN] 6.1 Lightning Ob2** — 条件: Elapsed time(0,3)；部队: ObKill2[1xCARV]
+  - `[01001206]` **[FUN] 6.1 Lightning Ob3** — 条件: Elapsed time(0,3)；部队: ObKill3[1xRMNV]
+  - `[01001208]` **[FUN] 6.1 Lightning Ob4** — 条件: Elapsed time(0,3)；部队: ObKill4[1xPENTGENX]
+  - `[01001212]` **[FUN] 6.2 Summon Rex** — 条件: Elapsed time(0,5)；部队: Rex[1xDNOA]
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Special House, ×1)；`CRUISE`(游轮, Neutral House, ×1)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:2-EP Produce Fix PC)；`CASTAT04`(雕塑, Neutral House, ×2, 绑定:2-Cloning Vats Enable)；`NAWEAP`(苏联战争工厂, Neutral House, ×1, 绑定:2-EP Produce Fix LC)；`CASTAT07`(雕塑, Neutral House, ×2, 绑定:[FUN] 1.First Sacrifice - Camel)；`CAOILD`(科技钻油井, Neutral House, ×3, 绑定:1-Neutral Building-PC3)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `ArmorTypes`, `BGGY`, `BURA`, `CAML`, `CARV`, `CASTAT07`, `CDOG`, `COW`, `Controller`, `DNOA`, `DUMMYDUMMY`, `EINS`, `FDRON`, `HKAMAZ1` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：在交通管制的都市死斗边缘，可以写几只从城市动物园与警犬队逃散的动物（警犬、奶牛、甚至一只走失的骆驼）在交火中误闯通电的厄普西隆方尖碑阵列、意外引起放电过载炸毁了一组敌方防御塔，以写实笔法致敬“四牲祭碑”。
+
+### 38. ARELE — 毫不留情（Relentless）
+- **章节文件**：`chapters/01_allied/38_ARELE.md` | **分类**：`Act2` | **地图**：`ARELE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 747 个 | 主彩蛋触发器 2 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：派5个单位或满足特定条件接近/控制旧金山恶魔岛/海岸灯塔(CASANF16)触发[OTHER]/Lighthouse Rock，播放Easter音效。
+- **地图编辑器精确触发点**：
+  - `[01002147]` **[Other]Scourge introduction 2** — 条件: Elapsed time(0,20)
+    - CSF `mission:relent012`：EN "The Cell's Scourge uses EMP rods to damage and immobilize our tanks." / ZH "天蝎组织的天灾突袭兵似乎使用了某种EMP单兵炮筒来攻击并瘫痪我们的坦克。"
+  - `[01002771]` **[OTHER]/Lighthouse Rock** — `[CoreDestroyed]`；条件: Owned by house (Ares)(2,5,CASANF16)
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps House, ×3, 绑定:[AI_ LB]YAPPET Destroyed - Area Clear)；`YURIPR`(心灵精英, PsiCorps House, ×6, 绑定:[/AI_ PsiCorps]Player Enter Mainbase_ 2)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:[AI_ HQ]Give HQ Buildings)；`GAPILE`(盟军兵营, PacificMC House, ×1, 绑定:[Ob1]Beacon Dead_Give to EA)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[AI_ HH]Give HH GACNST)；`YACNST`(厄普西隆建造场, PsiCorps House, ×1, 绑定:[Ob2/3_Base]Change House_PC)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[Setting]Change_House EA3)；`NACLON`(克隆缸, PsiCorps House, ×1, 绑定:[Ob4/5_BRUTE]Cloning Vats A Destroyed)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[AI_ HH]Give 'HH' GACNST)；`CAOILD`(科技钻油井, Neutral House, ×4, 绑定:[AI_ EA3]Take CAOILD H)；`YACNST`(厄普西隆建造场, PsiCorpsA House, ×1, 绑定:[AI_ EA3]EA3 Take YACNST - Destroy it)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[AI_ RU]Give RU GACNST)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `ASSN`, `CARRIER2`, `CASANF16`, `CruiserCannonAE2`, `CruiserCannonB2`, `GACNST`, `GAWEAP`, `GOTTER`, `HCRUIS2`, `LCRF2`, `LIBRA`, `MDUMMY1`, `NACLON`, `ORCA` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：在反攻旧金山的惨烈巷战里，一组超时空侦察兵在海岸礁石上的古旧灯塔(CASANF16)顶部重新校准了无线电中继器，照亮了海湾雾气中的敌军动向。
+
+### 39. AINSOMNIA — 极昼（Insomnia）
+- **章节文件**：`chapters/01_allied/39_AINSOMNIA.md` | **分类**：`Act2` | **地图**：`AINSOMNIA.MAP`（`expandmo97.mix`）
+- **统计**：触发器 382 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 杀死所有中立海豹(SEL)触发[EASTER EGG] Death to all animals（mission:ainsom:abuser：“指挥官，我们认为这些海豹不是尤里的士兵...”）并奖励资金与老兵箱；2) 派工程师修复3艘沉船残骸触发[EASTER EGG] Shipwrecked Reveal（ainsom:shipwreck），三角测距开全图。
+- **地图编辑器精确触发点**：
+  - `[01000476]` **[EASTER EGG] Death to all animals** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,SEL)；箱子: Money (3000)@KS, Veterancy Upgrade@KT
+    - CSF `mission:ainsom:abuser`：EN "Commander, we don't believe those seals to be the soldiers of Yuri.." / ZH "指挥官， 我们认为这些海豹不是尤里的士兵..."
+  - `[01000478]` **[EASTER EGG] Shipwrecked Reveal** — `[CoreDestroyed]`；条件: Local is set(0,13) + Local is set(0,14) + Local is set(0,15)
+    - CSF `mission:ainsom:shipwreck`：EN "We merged the data found in the shipwrecks to triangulate our sensors." / ZH "我们整合了这些舰船残骸中找到的数据， 对战场进行了远距离的三角测距。"
+  - `[01000514]` **[EASTER EGG] Shipwrecked A** — 条件: Entered by(0,-1)；关联对象: CASHIP02(Special House@102,147)
+  - `[01000516]` **[EASTER EGG] Shipwrecked B** — 条件: Entered by(0,-1)；关联对象: CASHIP01(Special House@62,148)
+  - `[01000518]` **[EASTER EGG] Shipwrecked C** — 条件: Entered by(0,-1)；关联对象: CASHIP(Special House@89,35)
+- **特殊配置/客串单位与地标**：`SEL`(海豹, Neutral House, ×8)；`GACNST`(盟军建造场, Special House, ×1, 绑定:[CONVERT] Allies 'PF'  )；`GAPILE`(盟军兵营, Special House, ×1, 绑定:[CONVERT] Allies 'PF'  )；`NACLON`(克隆缸, Headquaters House, ×1, 绑定:[ENEMY CLONE SPAWN] 251 - x disable)；`YACNST`(厄普西隆建造场, Special House, ×1, 绑定:[CONVERT] PC)；`GAWEAP`(盟军战争工厂, Special House, ×1, 绑定:[CONVERT] Allies 'PF'  )；`NACLON`(克隆缸, Headquaters House, ×1, 绑定:[ENEMY CLONE SPAWN] 252 - x disable)；`NACLON`(克隆缸, Headquaters House, ×1, 绑定:[ENEMY CLONE SPAWN] 254 - x disable)；`NACLON`(克隆缸, Headquaters House, ×1, 绑定:[ENEMY CLONE SPAWN] 253 - x diasble)；`YACNST`(厄普西隆建造场, Special House, ×1, 绑定:[CONVERT] SC)；`GAWEAP`(盟军战争工厂, Special House, ×1, 绑定:[CONVERT] Allies 'EA' Post-Mission)；`GAPILE`(盟军兵营, Special House, ×1, 绑定:[CONVERT] Allies 'EA' Post-Mission)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `ASSN`, `CAEAST02`, `CAOILD`, `DUMMYDUMMY`, `ENGINEER`, `GASCEA`, `GASCPF`, `GOTTER`, `LCRF`, `LIBRA`, `LTNK`, `MDUMMY1`, `NACLON`, `NACLON2` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：极昼冰海之战的双线彩蛋：盟军工兵登临三艘搁浅在浮冰间的沉船残骸，拼接其黑匣子声呐数据完成远距离三角测距（开全图）；而在浮冰边缘晒太阳的海豹群惊慌跳入冰水时，海豹突击队员不忘自嘲“它们可不是我们的同行，也不是尤里的兵”。
+
+### 40. ASOMNIA — 永眠（Parasomnia）
+- **章节文件**：`chapters/01_allied/40_ASOMNIA.md` | **分类**：`SpecOps` | **地图**：`ASOMNIA.MAP`（`expandmo97.mix`）
+- **统计**：触发器 499 个 | 主彩蛋触发器 18 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：第二阶段摧毁心灵阅读器后，将4辆两栖载具停入美军基地东南方的4个间歇泉石圈([YZone_Easter]Wave 1..4)，触发短暂时间静止并召唤一艘游轮(CRUISE)；用超时空监狱攻击游轮([YZone_Easter]Target Cruise)可获额外一次时间静止([YZone_Easter]Magic Freeze)。
+- **地图编辑器精确触发点**：
+  - `[01000747]` **[YZone_Easter]Wave 1 Loop** — 条件: Elapsed time(0,1) + Local is set(0,28)
+  - `[01000749]` **[YZone_Easter]Wave 2 Loop** — 条件: Elapsed time(0,1)
+  - `[01000751]` **[YZone_Easter]Wave 3 Loop** — 条件: Elapsed time(0,1)
+  - `[01000753]` **[YZone_Easter]Wave 4 Loop** — 条件: Elapsed time(0,1)
+  - `[01000755]` **[YZone_Easter]Wave 1 In** — 条件: Entered by(0,0)
+  - `[01000757]` **[YZone_Easter]Wave 1 Out** — 条件: Entered by(0,0)
+  - `[01000759]` **[YZone_Easter]Wave 2 In** — 条件: Entered by(0,0)
+  - `[01000761]` **[YZone_Easter]Wave 2 Out** — 条件: Entered by(0,0)
+  - `[01000763]` **[YZone_Easter]Wave 3 In** — 条件: Entered by(0,0)
+  - `[01000765]` **[YZone_Easter]Wave 3 Out** — 条件: Entered by(0,0)
+  - `[01000767]` **[YZone_Easter]Wave 4 In** — 条件: Entered by(0,0)
+  - `[01000769]` **[YZone_Easter]Wave 4 Out** — 条件: Entered by(0,0)
+  - `[01000771]` **[YZone_Easter]All ON** — 条件: Local is set(0,29) + Local is set(0,30) + Local is set(0,31) + Local is set(0,32) + Local is set(0,28)；部队: Magic Freeze[1xNCHF2]；关联对象: FAFILD(Headquaters House@194,167), FAFILD(Headquaters House@191,163), FAFILD(Headquaters House@192,164), FAFILD(Headquaters House@190,162), FAFILD(Headquaters House@192,165)
+  - `[01000773]` **[YZone_Easter]Teleport Cruise** — 条件: Elapsed time(0,2)；部队: Magic Ship[1xCRUISE]
+  - `[01000798]` **[YZone_Easter]Target Cruise** — `[CoreDestroyed]`；条件: Near waypoint / Elapsed scenario time(0,21)
+  - `[01000800]` **[YZone_Easter]Magic Freeze Acquired** — 条件: Elapsed time(0,2)
+  - `[01000802]` **[YZone_Easter]Magic Freeze Activate** — 条件: Superweapon fired(0,67)；关联对象: DUMMYDUMMY(USSR House@225,225)
+  - `[01000806]` **[YZone_Easter]Magic Freeze Fades** — 条件: Elapsed time(0,300)
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, HQOutpost House, ×3, 绑定:[EASY]/Kill)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:[AI Auto Production] Headquarters AI 2)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:[AI Auto Production] Headquarters AI)
+- **局部规则覆写（Notable Overrides）**：`ADUMMY`, `ARMR`, `ASSN`, `BEAG`, `CASHGIVEH`, `CASHGIVEM`, `CRUISE`, `CSIEG`, `CTARGET`, `DRIL2`, `DUMMYDUMMY`, `ENGINEER`, `ETNK`, `FAFILD`, `FVTanyaLaserWH` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：南极冰原地下热泉区出现的诡异时空涟漪：由于悖论引擎多次发动时间静止，南极热泉喷口一带发生了局部时空错位，甚至把一艘失事游轮的残像短暂拖拽至冰海边缘，为工程组揭示了时间静止超载的副作用。
+
+### 41. AWITHER — 逆流而上（Withershins）
+- **章节文件**：`chapters/01_allied/41_AWITHER.md` | **分类**：`Act2` | **地图**：`AWITHER.MAP`（`expandmo97.mix`）
+- **统计**：触发器 1159 个 | 主彩蛋触发器 12 个（`CoreDestroyed` ×5）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 占领地图4座无线电塔且不去拾取作为诱饵的资金箱([Egg]Tower)，奖励额外超时空传送格(awithere4)；2) 观察天剑(YASPAT)有吐槽“校准目标为太空”(awithere1)；3) 发现妥善存放的油桶有吐槽awithere2“他们终于学会如何妥善保管油桶了”。
+- **地图编辑器精确触发点**：
+  - `[01000870]` **[Egg]Spatha** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,YASPAT)
+    - CSF `mission:awithere1`：EN "These towers are clearly based on our Gladius and.. target space. But why?" / ZH "这些装置看起来是基于短剑防御系统设计而成的， 它们所对应的校准目标为... 太空？ 这是为什么？"
+  - `[01001389]` **[Egg]Tower - Capture First Radio** — `[CoreDestroyed]`；条件: Entered by(0,0)；关联对象: CARDIO(Neutral House@47,138)
+    - CSF `mission:awithere3`：EN "This crate could be a trap. Maybe you should ignore it and focus on your task." / ZH "这个箱子很可能是个陷阱。 你最好别管它， 专注完成任务就好。"
+  - `[01001391]` **[Egg]Fail - Player pick the cash** — 条件: Entered by(0,0)
+  - `[01001393]` **[Egg]Fail - Radar Event** — 条件: Elapsed time(0,2)
+  - `[01001395]` **[Egg]Tower - All Switch to Civilian** — 条件: Any event(0,0)
+  - `[01001397]` **[Egg]Tower in 552** — `[CoreDestroyed]`；条件: Entered by(0,0)；关联对象: CARDIO(Special House@215,124)
+  - `[01001399]` **[Egg]Tower in 550** — `[CoreDestroyed]`；条件: Entered by(0,0)；关联对象: CARDIO(Special House@281,252)
+  - `[01001401]` **[Egg]Tower in 551** — `[CoreDestroyed]`；条件: Entered by(0,0)；关联对象: CARDIO(Special House@297,205)
+  - `[01001403]` **[Egg]Tower in 549** — `[CoreDestroyed]`；条件: Entered by(0,0)；关联对象: CARDIO(Special House@89,219)
+  - `[01001405]` **[Egg]Tower - All Captured** — 条件: Local is set(0,54) + Local is set(0,55) + Local is set(0,56) + Local is set(0,57)
+    - CSF `mission:awithere4`：EN "New intel on this area.. that's it - our Chronosphere must work twice as hard!" / ZH "我们掌握了更多有关这片战场的情报。 无须多言了， 我们必须要让超时空传送仪以双倍的效率运作起来 ！"
+  - `[01001856]` **[Egg]Crate** — 条件: Elapsed time(0,0)；箱子: Money (3000)@UH
+  - `[01003018]` **[Egg]Barrel** — 条件: All attached destroyed(0,0)；关联对象: CARRELS(Neutral House@259,204), CARRELS(Neutral House@260,202), CARRELS(Neutral House@259,202), CARRELS(Neutral House@260,204)
+    - CSF `mission:awithere2`：EN "They've finally learned how to store oil barrels properly. Isn't that something." / ZH "咦？ 他们终于学会如何妥善保管油桶了。 这可真是出乎意料呀..."
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, PsiCorps House, ×3, 绑定:[Ob1.c OBJ1b->OBJ1c] Set Map)；`MAMM`(天启坦克, EpsAttack1 House, ×4, 绑定:[Ob2.Timer 800]Active MAMM)；`GOTTER`(空中要塞伊利卡拉, ScorpionCell House, ×1, 绑定:[Ob1.c]Active GOTTER)；`NACLON`(克隆缸, ScorpionCell House, ×1, 绑定:[CloningVats]Spawn in 592 - Destroyed)；`NACLON`(克隆缸, ScorpionCell House, ×1, 绑定:[CloningVats]Spawn in 591 - Destroyed)；`NACLON`(克隆缸, EpsAttack6 House, ×1, 绑定:[CloningVats] Spawn in 294 Destroyed)；`NACLON`(克隆缸, EpsAttack6 House, ×1, 绑定:[CloningVats] Spawn in 295 Destroyed)；`YACNST`(厄普西隆建造场, EpsAttack2 House, ×1, 绑定:[Setting]Give EpA4 YACNST)；`FACNST`(焚风建造场, Neutral House, ×1, 绑定:[AI_ Expansion PF]LC Deploy + 604 destroyed_ 2)；`NACLON`(克隆缸, EpsAttack6 House, ×1, 绑定:[CloningVats] Spawn in 296 Destroyed)；`FACNST`(焚风建造场, Neutral House, ×1, 绑定:[Ob3.Russia]Give Russia Base)；`NACLON`(克隆缸, EpsAttack5 House, ×1, 绑定:[CloningVats] Spawn in 424 Destroyed)
+- **局部规则覆写（Notable Overrides）**：`AIBFRT`, `ARMR`, `ATANY`, `BuildingTypes`, `CACRSSX`, `CAEAST02`, `CAKANE03`, `CAOILD`, `CASTRFAKE`, `Controller`, `ControllerSeizer`, `ENGINEER`, `FACNST`, `GACNST`, `GAPILE` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：极地终战前的精密细节：四座荒废极地科考无线电塔被侦察兵一并接管（军官提醒不要贪图塔下可能是诱饵的物资箱），使超时空传送仪得以双倍功率超负荷运转；工兵还注意到厄普西隆罕见地把油桶规范存放在防爆区（反常的严谨暗示着巨塔已近）。
+
+### 42. AHAMARTIA — 罪与罚（Hamartia）
+- **章节文件**：`chapters/01_allied/42_AHAMARTIA.md` | **分类**：`Act2` | **地图**：`AHAMARTIA.MAP`（`expandmo99.mix`）
+- **统计**：触发器 1952 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 第一阶段炸毁3个拒马发现损坏的时间机器残骸(CATIME02, [Obj2] Unknown Building 2, hamartia177：“西格弗里德：‘它运用了盟军的科技，可我却不认得它...’”)；2) 攻击心灵终结仪100次触发[Egg] MODEV Hit 100 / Reward（hamartia124：“可还行，指挥官，在这终局之战里费了那么大功夫，还是只让它流了一滴血”——致敬《复仇者联盟4》灭霸名台词）；3) 使用超时空传送60次触发[Egg] Barrel Teleport（hamartia190）。
+- **地图编辑器精确触发点**：
+  - `[01004020]` **[Egg] MODEV Hit by Player** — 条件: Near waypoint / Elapsed scenario time(0,0)；部队: MODEV Counter[1xMDUMMY2]；关联对象: MODEV(PsiCorps House@177,218)
+  - `[01004022]` **[Egg] MODEV Hit Reset** — 条件: Elapsed time(0,1)
+  - `[01004024]` **[Egg] MODEV Critical** — 条件: Event#42(0,0)；部队: MODEV Shield[1xBJEEP]
+  - `[01004025]` **[Egg] MODEV Hit 100** — 条件: Tech/Unit exists (Ares)(2,50,MDUMMY2)；部队: MODEV Shield[1xBJEEP]
+  - `[01004027]` **[Egg] Reward** — `[CoreDestroyed]`；条件: Elapsed time(0,0)
+    - CSF `MISSION:hamartia124`：EN "Nice going, Commander. All that for a drop of blood, in the endgame." / ZH "可还行， 指挥官， 在这终局之战里费了那么大功夫， 还是只让它流了一滴血。"
+  - `[01004866]` **[Obj2] Unknown Building** — 条件: Entered by(0,0)
+  - `[01004868]` **[Obj2] Unknown Building 2** — `[CoreDestroyed]`；条件: Discovered by player(0,0)；关联对象: CATIME02(AirforceEps House@351,168)
+    - CSF `MISSION:hamartia177`：EN "SIEGFRIED: "This looks oddly familiar.. like it's Allied tech, but I don't recognize it."" / ZH "西格弗里德： “这个装置让我有种熟悉感... 它运用了盟军的科技， 可我却不认得它...”"
+  - `[01005205]` **[Egg] Barrel Teleport** — `[CoreDestroyed]`；条件: Elapsed time(0,6)
+    - CSF `MISSION:hamartia190`：EN "You're really trying to deploy them all. We've prepared something else then." / ZH "你似乎真的想把所有预备队都部署到战斗中？ 那我们得为你准备个其他玩意了。"
+- **特殊配置/客串单位与地标**：`ASSN`(拉恩, Headquaters House, ×1, 绑定:[Obj4 END0] 09.Proselyte Camera)；`STARDUSTA`(The Paradox Engine, Special House, ×1, 绑定:[Obj4 END0] 01.BattleControlOffline)；`GACNST`(盟军建造场, Special House, ×1, 绑定:[Obj4-MCV] PF)；`CATIME02`(时间机器, AirforceEps House, ×1, 绑定:[Obj2] Unknown Building 2)；`GACNST`(盟军建造场, Special House, ×1, 绑定:[Obj4-MCV] AFW)；`GAPILE`(盟军兵营, AI_US2 House, ×1, 绑定:[Brief] 01.Start)；`GACNST`(盟军建造场, AttackUS House, ×1, 绑定:[Obj4-MCV] US 50%)；`GAWEAP`(盟军战争工厂, AttackUS House, ×2, 绑定:[Brief] 01.Start)；`GACNST`(盟军建造场, Special House, ×1, 绑定:[Obj4-MCV] AI_US)；`GAPILE`(盟军兵营, AttackUS House, ×1, 绑定:[Brief] 01.Start)；`CASTAT04`(雕塑, Neutral House, ×1, 绑定:[Obj4] Special - ChronoSphere 1 - TeamSpecial)；`GAWEAP`(盟军战争工厂, AI_US2 House, ×2, 绑定:[Brief] 01.Start)
+- **局部规则覆写（Notable Overrides）**：`120mmTiger`, `ACOMA`, `ACRYO`, `AIMORA`, `ARMR`, `ASIEG`, `ASSN`, `ASSUBCAR`, `ASTEAM`, `ATANY`, `ATHOR`, `ArmorTypes`, `BFRT`, `BFRTAI01`, `BFRTAI02` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：终局之战极具史诗感与宿命感的三重伏笔：1) 西格弗里德在隧道侧翼发现的那台陌生盟军时空装置残骸（为焚风《时间胶囊》等后日谈埋下种子）；2) 饱和火力轰击心灵终结仪护盾却只在其表面留下一丝微不足道的焦痕（军官苦笑“费了这么大劲，只让它流了一滴血”）；3) 频繁的时空传送过载甚至偶然传送来了几桶燃料。
+
+### 43. ALLEND — 盟军结局（Allied Act Two Epilogue (Aftermath of Hamartia / Chronoshift to Point Hope)）
+- **章节文件**：`chapters/01_allied/43_ALLEND.md` | **分类**：`Ending` | **地图**：`ALLEND.MAP`（`expandmo97.mix`）
+- **统计**：触发器 48 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×0）| 维基核验：⚠️ 过场/无Wiki条目
+- **维基与机制交叉核验**：纯过场尾声章节（无CoreDestroyed彩蛋），但包含西格弗里德牺牲启动旧超时空传送仪送走悖论引擎、以及“阿拉斯加波因特霍普美军自由据点”信号等核心正史桥段。
+- **地图编辑器精确触发点**：
+  - `[01000154]` **22. Siegfried Sacrifice** — 条件: Count <= / Destroyed (Ares)(2,0,SIEG)；部队: 'US' Guard Inf Delete[1xADOG,2xRIOT,2xSNIPE,2xSUPR,4xENFO,3xPENTGENX]
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `AudioVisual`, `GAENGN`, `MODEV`, `NAPOWR`, `SIEG`, `TANY`, `TanyaC4WH`, `TanyaLaserWH`, `TargetPainterSpecial`
+- **小说可用文学化切入点（Canon-Safe Hook）**：无恶搞型彩蛋；可聚焦正史微细节：西格弗里德留下的全部手稿笔记随悖论引擎一同传入阿拉斯加波因特霍普(Point Hope)，而那座在南极被修复的旧式盟军超时空传送仪只够单次传送一件庞然大物，照亮了他选择留下殿后的必然命运。
+
+## 二、苏维埃联盟篇（Soviet Union — 43章）
+
+### 01. SARCHE — 原型（Archetype）
+- **章节文件**：`chapters/02_soviet/01_SARCHE.md` | **分类**：`SpecOps` | **地图**：`SARCHE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 89 个 | 主彩蛋触发器 10 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：探索地图角落发现隐藏的心灵军团特工([OTHER]/Yuris Escape)，触发2名尤里复制人撤离与4名美国大兵伏击，并奖励火力升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000064]` **[OTHER]/Drone Warning** — 条件: Elapsed time(0,70)
+    - CSF `MISSION:ARCHE07`：EN "Leaked intel mentions a prototype robot unit based on Chitzkoi's body frame." / ZH "泄露的情报显示， 这里有一种基于契特卡伊的躯体框架研发出来的原型机器人。"
+    - CSF `MISSION:ARCHE08`：EN "It's lurking. Destroying it might alert the Americans so don't, unless you have to." / ZH "它正在这附近潜伏着， 摧毁它可能会引起美军的警戒， 所以你只能在最危急情况下才能这么做。"
+  - `[01000070]` **[OTHER]/Drone Dead Sniper Penalty 2EM** — 条件: Elapsed time(0,75)；部队: Drone Sniper Penalty EM[4xSNIPE]
+  - `[01000072]` **[OTHER]/Drone Dead Sniper Penalty 3** — 条件: Elapsed time(0,50)
+    - CSF `MISSION:ARCHE09`：EN "We've intercepted a conversation between the pilot of the plane that just flew by" / ZH "我们刚刚截获了飞过这片地区的盟军飞行员与地面部队"
+    - CSF `MISSION:ARCHE10`：EN "and the Allied troops. They're dropping the team of 4 Snipers assigned to this area." / ZH "之间的通话， 他们在这片区域空降了四名狙击手。"
+  - `[01000078]` **[OTHER]/Drone Dead Sniper Penalty 4** — 条件: Elapsed time(0,25)
+    - CSF `MISSION:ARCHE11`：EN "Morales should be able to outrange the Allied Snipers, but Boris should not" / ZH "莫拉莱斯要比一般的盟军狙击手优秀得多， 但鲍里斯不应"
+    - CSF `MISSION:ARCHE12`：EN "engage the team directly. Use the Guard Towers for protection if necessary." / ZH "直接面对狙击手小队， 必要时可以借助守卫塔作战。"
+  - `[01000084]` **[OTHER]/Snipers R Dead** — 条件: Elapsed time(0,5) + Tech/Unit destroyed/gone (Ares)(2,0,SNIPE)
+    - CSF `MISSION:ARCHE23`：EN "All of the Snipers assigned to guard this region have been eliminated." / ZH "被派来守卫这片区域的狙击手都被消灭了。"
+  - `[01000087]` **[OTHER]/Drone Dead Sniper Penalty 2H** — 条件: Elapsed time(0,75)；部队: Drone Sniper Penalty H1[3xSNIPE]; Drone Sniper Penalty H2[1xSNIPE]
+  - `[01000137]` **[OTHER]/Random Yuri 1** — 条件: Repeating elapsed / Ares timer(0,500)；部队: Random Yuri 1[1xYURI]
+  - `[01000141]` **[OTHER]/Random Yuri 2** — 条件: Repeating elapsed / Ares timer(0,580)；部队: Random Yuri 2[1xYURI]
+  - `[01000145]` **[OTHER]/Random Yuri 3** — 条件: Repeating elapsed / Ares timer(0,590)；部队: Random Yuri 3[1xYURI]
+  - `[01000163]` **[OTHER]/Yuris Escape** — `[CoreDestroyed]`；条件: Discovered by player(0,0)；箱子: Firepower Upgrade@ED；部队: 2 Yuris Escape[2xYURI]; 3 GIs[4xE1]；关联对象: YURI(PsiCorps House@126,18), YURI(PsiCorps House@127,17), CAINDU01(Neutral House@124,17)
+- **特殊配置/客串单位与地标**：`YURI`(心灵专家, PsiCorps House, ×2, 绑定:[OTHER]/Yuris Escape)
+- **局部规则覆写（Notable Overrides）**：`AudioVisual`, `BORISWH`, `BORISWHE`, `KAMAZ`, `LIMO`, `MORALES`, `NATEKN`, `SuperSniper`, `SuperSniperE`, `VLADIMIRX`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：1972年乌克兰密林回收沃尔科夫与契特卡伊遗体时，鲍里斯与莫拉莱斯在实验室外围林区撞破了两名企图秘密撤离的陌生心灵特工（早期心灵军团雏形），短暂交火后留下几箱高能穿甲弹药。
+
+### 02. SBLEED — 血色蔓延（Bleed Red）
+- **章节文件**：`chapters/02_soviet/02_SBLEED.md` | **分类**：`Act1` | **地图**：`SBLEED.MAP`（`expandmo97.mix`）
+- **统计**：触发器 177 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁西部与东北角小岛上的两辆白色豪华轿车(LIMOW @52,143 / @104,16)触发Island Egg 1 & 2得资金箱；2) 在666秒时触发Secret Goodie（恶魔数字梗），生成核弹/洲际导弹升级箱(ICBM Missile @KA)。
+- **地图编辑器精确触发点**：
+  - `[01000361]` **[OTHER] Island Egg 1** — `[CoreDestroyed]`；条件: Elapsed time(0,0) + Destroyed by anything(0,0)；箱子: Money (3000)@FY；关联对象: LIMOW(Neutral House@52,143)
+  - `[01000469]` **[BORIS]/Boris Here** — 条件: Elapsed time(0,20)；部队: Boris[1xMORALES]
+    - CSF `MISSION:BLEED14`：EN "This is Boris, the hero of the Motherland. He uses a powerful machine gun" / ZH "这是祖国母亲的英雄， 鲍里斯， 他拥有一把强大的突击步枪。"
+    - CSF `MISSION:BLEED21`：EN "and has an authority to call in airstrikes on enemy positions. He will assist you." / ZH "同时也拥有召唤空袭打击的权限。 他会协助你的行动。"
+  - `[01000471]` **[BORIS]/Boris Dead** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,MORALES)
+    - CSF `MISSION:BLEED24`：EN "Boris has fallen in battle! We must not let his sacrifice be in vain." / ZH "鲍里斯牺牲了 ！ 我们绝不能让他的牺牲就此白费 ！"
+  - `[01000473]` **[BORIS]/Boris Here Text** — 条件: Elapsed time(0,10)
+  - `[01000510]` **[BORIS]/Kill Boris If Still Not Dead** — 条件: Elapsed time(0,10) + Tech/Unit exists (Ares)(2,1,MORALES)；部队: Kill Boris Forced[1xMORALES]
+  - `[01000624]` **Secret Goodie** — `[CoreDestroyed]`；条件: Destroyed by anything (all)(0,0) + Elapsed time(0,666)；箱子: ICBM Missile@KA
+  - `[01000646]` **[BORIS]/Fix Boris House to Russia** — 条件: Elapsed time(0,0)
+  - `[01000648]` **[OTHER] Island Egg 2** — `[CoreDestroyed]`；条件: Elapsed time(0,0) + Destroyed by anything(0,0)；箱子: Money (3000)@KJ；关联对象: LIMOW(Neutral House@104,16)
+- **特殊配置/客串单位与地标**：`RDROLLER`(压路机, Neutral House, ×3)；`ROLLER`(蒸汽压路机, Neutral House, ×2)；`FBOAT`(渔船, Neutral House, ×1)；`LIMOW`(豪华轿车, Neutral House, ×1, 绑定:[OTHER] Island Egg 1)；`LIMOW`(豪华轿车, Neutral House, ×1, 绑定:[OTHER] Island Egg 2)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER] Change House Airport)；`GAPILE`(盟军兵营, UnitedStates House, ×1, 绑定:[Attack]/11.Tanya MH Disable)
+- **局部规则覆写（Notable Overrides）**：`BORISWH`, `BORISWHE`, `CAAIRP`, `CAPOWR`, `COP`, `DLPH`, `ETNK`, `GACNST`, `LIMOW`, `MORALES`, `NAWEAP`
+- **小说可用文学化切入点（Canon-Safe Hook）**：纽约登陆战的冷冽点缀：苏军炮火摧毁了自由岛周边政要逃生用的白色加长豪华轿车；随着全城陷入火海，工兵在曼哈顿地堡里截获了一枚美军未及发射的战术导弹装药箱。
+
+### 03. SGGATE — 金门之战（Golden Gate）
+- **章节文件**：`chapters/02_soviet/03_SGGATE.md` | **分类**：`Act1` | **地图**：`SGGATE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 111 个 | 主彩蛋触发器 25 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 派步兵进驻右上角海滩救生员塔([OTHER]/Lifeguard)得资金箱；2) 摧毁左上角与右下角两栋豪宅([OTHER]/Mansion Crate 1 & 2)各得资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000029]` **[OTHER]/Amphibious Forces Soon** — 条件: Elapsed time(0,160)
+    - CSF `MISSION:GATE04`：EN "Our amphibious strike forces will arrive when the Allied navy is destroyed." / ZH "我们的两栖突击部队会在盟军海军被消灭后到达。"
+  - `[01000034]` **[OTHER]/Civilian Beach Panic** — 条件: Entered by(0,3)；部队: Beach Panic[3xCIVBTM,3xCIVBF,2xCIVBFM]; Bulldog Shore 1[1xETNK]; Bulldog Shore 2[1xETNK]; Bulldog Shore 3[1xETNK]
+  - `[01000036]` **[OTHER]/Civilian Beach Panic Timed** — 条件: Elapsed time(0,65)；部队: Beach Panic[3xCIVBTM,3xCIVBF,2xCIVBFM]; Bulldog Shore 1[1xETNK]; Bulldog Shore 2[1xETNK]; Bulldog Shore 3[1xETNK]
+  - `[01000161]` **[OTHER]/Rocketeer Introduction** — 条件: Entered by(0,3)；部队: Rocketeers[4xJUMPJET]
+  - `[01000187]` **[OTHER]/DESO Introduction** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:GATE24`：EN "Our special troops, Desolators will help you finish the job with their rad cannons." / ZH "我们的特种部队， 辐射工兵会利用他们的单兵辐射炮来解决敌人。"
+  - `[01000189]` **[OTHER]BOROLOLO H** — 条件: Elapsed time(0,90)；部队: Borillo 21[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]; Borillo 19[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]
+    - CSF `MISSION:GATE22`：EN "The Latin Confederation is sending their regards and also support." / ZH "拉丁同盟的部队向你问好， 同时他们也派来了援军。"
+    - CSF `MISSION:GATE23`：EN "Use Pyros and Borillos to make quick work of enemy infantry and buildings." / ZH "使用喷火工兵和破坏神载具来快速解决敌军的步兵和建筑物。"
+  - `[01000208]` **[OTHER]/Tank Reinforcements** — 条件: Elapsed time(0,800)；部队: Amph Trans 2[1xSAPC,2xHTNK,2xSCAR]
+  - `[01000223]` **[OTHER]/Infantry Reinforcements** — 条件: Elapsed time(0,1250)；部队: Amph Trans 1[1xSAPC,6xE2,4xFLAKT,2xSHK]
+  - `[01000233]` **[OTHER]/Ships 1** — 条件: Elapsed time(0,245)
+    - CSF `MISSION:GATE16`：EN "The Allied Naval Shipyards here have been destroyed, but our intel confirms" / ZH "这一带的海军船坞都已被摧毁， 不过情报显示"
+    - CSF `MISSION:GATE17`：EN "more of their Destroyers outside of this area are approaching. Be on your guard." / ZH "周边地区的盟军海军正在接近。 请当心。"
+  - `[01000235]` **[OTHER]/Ships 2** — 条件: Elapsed time(0,132)；部队: Reinforcement Ships[3xDEST]
+  - `[01000241]` **[OTHER]/ParaNorth** — 条件: Half power(0,0)；部队: Para North[4xE1,4xGGI]；关联对象: GAPOWR(UnitedStates House@47,77)
+  - `[01000244]` **[OTHER]/ParaSouth** — 条件: Half power(0,0)；部队: Para South[4xE1,4xGGI]；关联对象: CAPOWR(UnitedStates House@150,126)
+  - `[01000249]` **[OTHER]/KillMiners** — 条件: Owned by house (Ares)(2,1,CMIN) + Elapsed time(0,5)；部队: ChronoMiner[1xCMIN]
+  - `[01000253]` **[OTHER]/Ships 3** — 条件: Elapsed time(0,632)；部队: Reinforcement Ships[3xDEST]
+  - `[01000255]` **[OTHER]/Hint about Power** — 条件: Elapsed time(0,20) + Object enters/exists(0,0)
+    - CSF `MISSION:GATE18`：EN "HINT - Elimination of the Patriots will be easier when the Allies have no power." / ZH "提示 - 当盟军失去电力时， 摧毁爱国者会变得更容易。"
+  - `[01000260]` **[OTHER]/RepDrone All** — 条件: Elapsed time(0,0)；部队: RDron[1xSDRN]
+  - `[01000274]` **[OTHER]Voyagers 2** — 条件: Elapsed time(0,6)
+    - CSF `MISSION:GATE19`：EN "It seems we can produce Allied amphibious transports from this War Factory." / ZH "似乎我们可以在这座战争工厂里生产盟军的两栖运输艇。"
+  - `[01000277]` **[OTHER]/Warhawk 1 MH** — 条件: Elapsed time(0,460)；部队: Reinforcement Warhawk[2xCOMA]
+  - `[01000369]` **[OTHER]BOROLOLO** — 条件: Elapsed time(0,60)；部队: Borillo 23[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]; Borillo 21[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]; Borillo 19[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]; Borillo 17[1xBOREK,3xFLAMER,2xSHK,1xSENGINEER]
+    - CSF `MISSION:GATE22`：EN "The Latin Confederation is sending their regards and also support." / ZH "拉丁同盟的部队向你问好， 同时他们也派来了援军。"
+    - CSF `MISSION:GATE23`：EN "Use Pyros and Borillos to make quick work of enemy infantry and buildings." / ZH "使用喷火工兵和破坏神载具来快速解决敌军的步兵和建筑物。"
+  - `[01000385]` **[OTHER]/RepDrone Easy** — 条件: Elapsed time(0,0)；部队: RDron[1xSDRN]; RDron[1xSDRN]
+  - *（其余 5 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`CREAM`(冰淇淋车, Neutral House, ×1)；`FBOAT`(渔船, Neutral House, ×1)；`GAPILE`(盟军兵营, UnitedStates House, ×1, 绑定:[LCRF]/A.Trans 0 to Bottom Start)；`GAWEAP`(盟军战争工厂, UnitedStates House, ×1, 绑定:[LCRF]/A.Trans 0 to Bottom Start)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER]Change Airport)；`CAWASH13`(建筑物, Neutral House, ×1, 绑定:[OTHER]/Mansion Crate 2)；`GAWEAP`(盟军战争工厂, UnitedStates House, ×1, 绑定:[LCRF]/A.Trans 0 to Top Start)；`GAPILE`(盟军兵营, UnitedStates House, ×1, 绑定:[LCRF]/A.Trans 0 to Top Start)；`CAWASH13`(建筑物, Neutral House, ×1, 绑定:[OTHER]/Mansion Crate 1)；`CAPOWR`(科技发电厂, UnitedStates House, ×1, 绑定:[ATTACK]/PP2 Attacked)；`CAPOWR`(科技发电厂, UnitedStates House, ×1, 绑定:[ATTACK]/PP1 Attacked)；`CAPOWR`(科技发电厂, UnitedStates House, ×1, 绑定:[OTHER]/ParaSouth)
+- **局部规则覆写（Notable Overrides）**：`CAAIRP`, `CAPOWR`, `CAWASH13`, `DLPH`, `ETNK`, `FV`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：旧金山金门登陆战中，一名动员兵抢占海滩木制救生员瞭望塔充当临时炮兵观察哨；城市富人区的两座临海豪宅在巷战中被夷平，露出地下私藏的美元金库。
+
+### 04. COOP-S01 — 针尖麦芒（Needlehead）
+- **章节文件**：`chapters/02_soviet/04_COOP-S01.md` | **分类**：`CoOp` | **地图**：`coop_sneedle.map`（`MapsMO\Cooperative\coop_sneedle.map`）
+- **统计**：触发器 90 个 | 主彩蛋触发器 2 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：西雅图战场上派步兵进驻“Macrosoft”大厦(CASEAT02 @94,75，恶搞Microsoft微软总部)触发Garrison Macrosoft P1/P2，奖励2个资金箱；亦是雷泽诺夫与库可夫中校首次登场。
+- **地图编辑器精确触发点**：
+  - `[01000117]` **Garrison Macrosoft P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)；箱子: Money (3000)@KY, Money (3000)@KZ；关联对象: CASEAT02(Neutral@94,75)
+  - `[01000119]` **Garrison Macrosoft P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)；箱子: Money (3000)@KY, Money (3000)@KZ
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×10, 绑定:GiveUnits_D_New)；`REZNOV`(雷泽诺夫, Neutral, ×1, 绑定:GiveUnits_A)；`KRUKOV`(库可夫, Neutral, ×1, 绑定:GiveUnits_B)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:GiveUnits_D)；`CAUSFGL`(美国旗帜, Neutral, ×2, 绑定:GiveUnits_C)；`CAUSFGL`(美国旗帜, Neutral, ×4, 绑定:GiveUnits_D)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:GiveUnits_A)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:GiveUnits_B)；`CASEAT02`(巨软园区, Neutral, ×1, 绑定:Garrison Macrosoft P1)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:GiveUnits_B)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:GiveUnits_D)
+- **局部规则覆写（Notable Overrides）**：`ETNK`, `GAPILE`, `GAWEAP`, `KRUKOV`, `NAWEAP`, `REZNOV`, `STORM`, `UnitedStates`
+- **小说可用文学化切入点（Canon-Safe Hook）**：极佳的时代背景细节：雷泽诺夫与库可夫率部横扫西雅图市区时，动员兵排进驻了一座玻璃幕墙写着“Macrosoft”的科技巨头总部大楼充当狙击据点，从董事长办公室搜出大笔流动资金。
+
+### 05. SHBD — 生日快乐（Happy Birthday）
+- **章节文件**：`chapters/02_soviet/05_SHBD.md` | **分类**：`Act1` | **地图**：`SHBD.MAP`（`expandmo97.mix`）
+- **统计**：触发器 120 个 | 主彩蛋触发器 16 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：击毁在左上角高架桥下往返行驶的一辆箱式卡车(BTRUCK)触发[OTHER]/Sneaky Die，在桥底生成老兵箱与资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000122]` **[OTHER]/Morales at position** — 条件: Comes near waypoint(0,68)；关联对象: MORALES(USSR House@44,46)
+    - CSF `MISSION:HBD19`：EN "Objective complete. Morales is in position." / ZH "莫拉莱斯已经就位。"
+  - `[01000124]` **[OTHER]/2 Stormchild** — 条件: Tech/Unit exists (Ares)(2,2,STORM)
+    - CSF `MISSION:HBD09`：EN "The Allies have a strong air force in the area. Prepare anti-air weapons." / ZH "当心， 盟军在这片区域有着强大的空军。 你需要准备一些防空武器。"
+  - `[01000130]` **[OTHER]/Second Base Warning** — 条件: Elapsed time(0,90) + Local is set(0,0)
+    - CSF `MISSION:HBD12`：EN "WARNING - The Allies have another airbase in the area nearby. It must be" / ZH "警告 - 盟军在这片区域有另一座空军基地， 必须要"
+    - CSF `MISSION:HBD13`：EN "eliminated so that the President is forced to evacuate to the northern base." / ZH "摧毁它， 这样总统就得被迫从北部的基地撤离。"
+  - `[01000134]` **[OTHER]/Refinery Exists** — 条件: Building exists(0,32)
+    - CSF `MISSION:HBD15`：EN "Remember that harvester pilots are usually not informed about mission details." / ZH "记住， 采矿车驾驶员一般不会被告知任务的细节，"
+    - CSF `MISSION:HBD16`：EN "Keep your War Miners away from the ore fields near the Alamo. Don't alert them." / ZH "你得让你的武装采矿车远离阿拉莫要塞周围的矿区， 不要让他们惊动敌人。"
+  - `[01000136]` **[OTHER]/Airbase 2 Destroyed** — 条件: All attached destroyed(0,0)；关联对象: GAAIRC(UnitedStates House@178,124)
+    - CSF `MISSION:HBD20`：EN "The airbase has been destroyed." / ZH "空军基地已被摧毁。"
+  - `[01000199]` **[OTHER]/Destroy Radar Dome** — 条件: Entered by(0,4)
+    - CSF `MISSION:HBD27`：EN "Destroy the Radar Dome so the Allies can't preemptively alert their forces." / ZH "摧毁雷达球， 这样盟军就无法及时地让部队进行警戒了。"
+  - `[01000203]` **[OTHER]/Radar Dome Not Destroyed** — 条件: Tech/Unit exists (Ares)(2,1,CADOME) + Elapsed time(0,90)；部队: 5 Humvees[5xAHMV]
+  - `[01000216]` **[OTHER]Borilloz E** — 条件: Elapsed time(0,300)；部队: Borillo 1[1xBOREK,3xFLAMER]; Borillo 2[1xBOREK,3xFLAMER]; Borillo 3[1xBOREK,3xFLAMER]; Borillo 4[1xBOREK,3xFLAMER]
+  - `[01000220]` **[OTHER]/Morales Dies No Lose** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,MORALES)
+    - CSF `MISSION:HBD28`：EN "We'll try our best to recover Morales from the battlefield. Continue the mission." / ZH "我们会尽力让莫拉莱斯上校从战场上撤离的， 你要继续执行任务。"
+  - `[01000347]` **[OTHER]/Air Transport** — 条件: Elapsed time(0,60)；部队: Stallion Player[1xSHAD]
+    - CSF `MISSION:HBD31`：EN "We have stolen one of the Allied's Stallions. Use it to transport Morales to the city." / ZH "我们偷取了盟军的一架千里马运输直升机， 用它来把莫拉莱斯运送到城市里。"
+  - `[01000359]` **[OTHER]Borilloz** — 条件: Elapsed time(0,15)；部队: Borillo 1[1xBOREK,3xFLAMER]; Borillo 2[1xBOREK,3xFLAMER]; Borillo 3[1xBOREK,3xFLAMER]; Borillo 4[1xBOREK,3xFLAMER]
+  - `[01000379]` **[OTHER]Revealer** — 条件: Entered by(0,4)
+    - CSF `MISSION:HBD36`：EN "With his incendiary sniper rifle, Morales can kill all infantry in the line of fire." / ZH "借助他特有的热线狙击步枪， 莫拉莱斯可以将处于开火线上的所有士兵全部击杀。"
+    - CSF `MISSION:HBD37`：EN "He can also depilot the basic vehicles, and call in tactical nuke airstrikes." / ZH "他还可以杀死一些基础载具的驾驶员， 同时还有呼叫实验性核空袭的权限。"
+  - `[01000386]` **[OTHER]BURA** — 条件: Elapsed time(0,75)；部队: Buratino 1[1xBURA]; Buratino 2[1xBURA]; Buratino 3[1xBURA]; Buratino 4[1xBURA]
+    - CSF `MISSION:HBD34`：EN "Use the Confederation's Buratinos to break through the Allied defenses." / ZH "用拉丁同盟的布拉提诺火箭车来打破美军的防线。"
+  - `[01000406]` **[OTHER]/Crazy Ivan Introduction** — 条件: Build specific infantry type(0,23)
+    - CSF `MISSION:HBD35`：EN "Use the Crazy Ivans to place explosives on enemy units and structures alike." / ZH "用疯狂伊文来潜入并给敌军的单位和建筑安装炸弹。"
+  - `[01000432]` **[OTHER]/Sneaky Car** — 条件: Elapsed time(0,0)；部队: Sneaky Car[1xBTRUCK]
+  - `[01000434]` **[OTHER]/Sneaky Die** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,BTRUCK)；箱子: Veterancy Upgrade@EM, Money (3000)@EN
+- **特殊配置/客串单位与地标**：`MORALES`(莫拉莱斯, USSR House, ×1, 绑定:[OTHER]/Morales at position)；`GHOST`(海豹突击队, Europeans House, ×3, 绑定:[EM]/Destroy)；`ROLLER`(蒸汽压路机, Neutral House, ×1)；`GAPILE`(盟军兵营, UnitedStates House, ×2, 绑定:[PRESIDENT]/1.Base Entered Fuse)；`GAWEAP`(盟军战争工厂, UnitedStates House, ×1, 绑定:[PRESIDENT]/1.Base Entered Fuse)；`GACNST`(盟军建造场, UnitedStates House, ×1, 绑定:[PRESIDENT]/1.Base Entered Fuse)
+- **局部规则覆写（Notable Overrides）**：`ETNK`, `MORALES`, `NAWEAP`, `PRES`
+- **小说可用文学化切入点（Canon-Safe Hook）**：莫拉莱斯奇袭行动的顺手战果：在立交桥下鬼祟穿梭试图转移机密物资的美军厢式货车被热能狙击手一枪打爆，车厢散落的补给箱正好强化了突击小队。
+
+### 06. SSIDE — 副作用（Side Effect）
+- **章节文件**：`chapters/02_soviet/06_SSIDE.md` | **分类**：`Act1` | **地图**：`SSIDE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 78 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：在太平洋阵线进攻前提前击毁特定建筑/触发[Other]False Alarm Before Real Alarm（mission:sov04:shack：“我们已经遭到攻击了？别担心，援军马上就到！”），立刻提前召来两支波里洛(BOREK)+磁暴步兵+恐怖机器人增援。
+- **地图编辑器精确触发点**：
+  - `[01000066]` **[Other]Terror Drone Introduction** — 条件: Build specific unit type(0,38)
+    - CSF `MISSION:SOV04:DRONE`：EN "Terror Drones use their claws to tear infantry apart and destroy tanks piece by piece." / ZH "恐怖机器人可以用它们的利爪撕碎步兵， 也可以拆毁坦克。"
+  - `[01000073]` **[Other]False Alarm Before Real Alarm** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；部队: Borillo with Guys 1[1xBOREK,4xSHK,1xDRON]; Borillo with Guys 2[1xBOREK,4xSHK,1xDRON]；关联对象: CAGARD03(Guild2 House@70,157)
+    - CSF `mission:sov04:shack`：EN "Are we already under attack?! We're sending in reinforcements immediately!" / ZH "我们已经遭到攻击了？ 别担心， 援军马上就到 ！"
+  - `[01000122]` **[Other]Mainland Bridge Fixers 2** — 条件: Local is set(0,1)；部队: Bridge to Base Isle Up[2xENGINEER]
+  - `[01000246]` **[Other]Dreadnoughts 02** — 条件: Elapsed time(0,20)；部队: Dreadnought 1[1xDRED]; Dreadnought 2[1xDRED]
+    - CSF `MISSION:SOV04:DRED`：EN "Our Chinese ally has finally responded to our request and dispatched 2 Kuznetsovs." / ZH "我们的中国盟友终于对我们的请求作出反应了， 他们派出了两艘库兹涅佐夫无畏舰来帮助我们。"
+  - `[01000256]` **[Other]Barrels** — 条件: Elapsed time(0,150)
+    - CSF `mission:sov04:barrels`：EN "CONSCRIPT: "Is it really wise to keep all these oil barrels around the base like this?"" / ZH "动员兵： “我说， 咱们这样把油桶摆在基地周围真的没问题吗？”"
+- **小说可用文学化切入点（Canon-Safe Hook）**：夏威夷/太平洋前哨战中，巡逻警戒哨误触了敌前预警信号，导致后方两支待命的波里洛重炮与磁暴突击队提前冲出掩体投入迎战，反而打乱了敌军试探。
+
+### 07. COOP-S02 — 烧尽（Burned Alive）
+- **章节文件**：`chapters/02_soviet/07_COOP-S02.md` | **分类**：`CoOp` | **地图**：`coop_sburned.map`（`MapsMO\Cooperative\coop_sburned.map`）
+- **统计**：触发器 45 个 | 主彩蛋触发器 10 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：猎杀地图上方的一只中立北极熊(POLARB)触发[EGG]/Bear，奖励2个Base Heal箱；地图上另有奶牛(COW)、鳄鱼(ALL)与2只猴子(JOSH)。
+- **地图编辑器精确触发点**：
+  - `[01000040]` **[OTHER]/Crates** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@AO, Armor Upgrade@V, Firepower Upgrade@DO, Heal Base@DX, Heal Base@BL, Firepower Upgrade@EN
+  - `[01000049]` **[OTHER]/Reveal Bridge 2** — 条件: Entered by(0,3)
+    - CSF `MISSION:BURN01`：EN "There is something suspicious about the Zephyrs in the area. Be careful." / ZH "这片区域的西风火炮有些可疑， 你们要小心。"
+  - `[01000054]` **[OTHER]/Bottom Tesla Coils** — 条件: Destroyed by anything(0,3)；关联对象: CARODS01(Neutral@156,111), CARODS01(Neutral@156,113)
+    - CSF `MISSION:BURN02`：EN "They're using our Tesla Coils to protect the area. We need to take the power out." / ZH "他们用我们的磁暴线圈来保护他们的边界， 我们需要切断他们的电力。"
+  - `[01000059]` **[OTHER]/Reveal 109** — 条件: Destroyed by anything(0,3)；部队: Attack 110[3xE1]
+  - `[01000095]` **[OTHER]/Zephyr Beacon** — 条件: Comes near waypoint(0,128) + Tech/Unit exists (Ares)(2,1,NANRCT) + Tech/Unit exists (Ares)(2,6,HOWI)；部队: Attack Reactor[1xHOWI]; Attack Reactor[1xHOWI]; Attack Reactor[1xHOWI]; Attack Reactor[1xHOWI]; Attack Reactor[1xHOWI]; Attack Reactor[1xHOWI]
+    - CSF `MISSION:BURN03`：EN "WARNING - The Zephyr Artilleries have begun long-range bombardment!" / ZH "警告 - 西风火炮开始进行远距离炮击 ！"
+  - `[01000113]` **[OTHER]/Low Power Pacific** — 条件: Elapsed time(0,10) + Low power(0,4478)
+    - CSF `MISSION:BURN04`：EN "The captured Tesla Coils are depowered. This base is now vulnerable." / ZH "被占领的磁暴线圈已经断电。 这座基地的防御已是形同虚设。"
+  - `[01000130]` **[OTHER]Kill P3 MCV** — 条件: Elapsed time(0,0)；部队: P3 Kill MCV[1xAMCV]
+  - `[01000132]` **[OTHER]HealCrate** — 条件: Elapsed time(0,360)；箱子: Heal Base@EL, Heal Base@EM
+  - `[01000148]` **[OTHER]Kill P4 MCV** — 条件: Elapsed time(0,0)；部队: P4 Kill MCV[1xAMCV]
+  - `[01000151]` **[EGG]/Bear** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,POLARB)；箱子: Heal Base@EX, Heal Base@EY
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral, ×8)；`POLARB`(北极熊, Neutral, ×1, 绑定:[CHANGE]/P3)；`ALL`(鳄鱼, Neutral, ×2)；`JOSH`(猴子, Neutral, ×2)；`GHOST`(海豹突击队, Neutral, ×3, 绑定:[CHANGE]/P3 Unit)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[CHANGE]/P3)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[CHANGE]/P3)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[CHANGE]/P3)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[CHANGE]/P4)
+- **局部规则覆写（Notable Overrides）**：`GACNST`
+- **小说可用文学化切入点（Canon-Safe Hook）**：焦土寒带作战的生存侧写：冻原林区里一头误闯交火线的北极熊被流弹惊扰后扑向部队，击毙后在熊穴旁的猎人木屋里翻出了军医急救包与防寒药箱。
+
+### 08. SPEACE — 和平条约（Peace Treaty）
+- **章节文件**：`chapters/02_soviet/08_SPEACE.md` | **分类**：`Act1` | **地图**：`SPEACE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 79 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：达成条件触发No Cars（[01000167]），在特定路径点刷出2座磁暴线圈与1座核子反应炉。
+- **地图编辑器精确触发点**：
+  - `[01000167]` **No Cars** — `[CoreDestroyed]`；条件: Units leave area(0,9)
+- **特殊配置/客串单位与地标**：`GACNST`(盟军建造场, Neutral House, ×1, 绑定:Change to US)；`GAPILE`(盟军兵营, Neutral House, ×1, 绑定:Change to USA)；`GAWEAP`(盟军战争工厂, Neutral House, ×1, 绑定:Change to USA)；`CAOILD`(科技钻油井, Neutral House, ×2, 绑定:Change to USA)
+- **局部规则覆写（Notable Overrides）**：`CAPOWR`, `DUMMYDUMMY`, `ETNK`, `GenericPrerequisites`, `NACNST`, `NAHAND`, `NAPSYB`, `NAWEAP`, `STORM`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：美苏停火陷阱的暗棋：苏军工程部队提前清空了交界公路上的全部民用车辆残骸，腾出空地秘密架设起两座磁暴线圈与核电站，为撕毁和约做足防备。
+
+### 09. COOP-S03 — 反客为主（Role Reversal）
+- **章节文件**：`chapters/02_soviet/09_COOP-S03.md` | **分类**：`CoOp` | **地图**：`coop_srole.map`（`MapsMO\Cooperative\coop_srole.map`）
+- **统计**：触发器 55 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图上两座中立直升机碉堡(CAHBNK @80,99 与 @118,115)触发[EGG]/01 & 02，各得1个医疗维修箱。
+- **地图编辑器精确触发点**：
+  - `[01000048]` **[OTHER]/About Reinfo** — 条件: Elapsed time(0,50)
+    - CSF `MISSION:ROLE04`：EN "Reinforcements will arrive once the Grand Cannons are destroyed." / ZH "一旦巨炮被摧毁， 援军就会到达。"
+  - `[01000055]` **[OTHER]/GrandCans Destroyed** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,GTGCAN) + Elapsed time(0,30)
+    - CSF `MISSION:ROLE05`：EN "All Grand Cannons have been destroyed." / ZH "所有巨炮已被摧毁。"
+  - `[01000057]` **[OTHER]/Ground Reinforcements** — 条件: Elapsed time(0,15)；部队: P1 Para[8xE2,6xFLAKT,4xSHK,4xFLAMER,2xIVAN]; P2 Para[8xE2,6xFLAKT,4xSHK,4xFLAMER,2xIVAN]
+  - `[01000059]` **[OTHER]/Change Airports 1** — 条件: Elapsed time(0,10)；关联对象: CAOILD(Neutral@88,111), CAAIRP(Neutral@84,112)
+    - CSF `MISSION:ROLE06`：EN "You can request paratroopers and Spy Planes as long as you keep the Tech Airfield." / ZH "只要你们拥有科技机场， 就可以呼叫伞兵和侦察机。"
+  - `[01000067]` **[OTHER]/Crates** — 条件: Elapsed time(0,0)；箱子: Armor Upgrade@Z, Armor Upgrade@Y, Heal Base@BK, Heal Base@BL, Veterancy Upgrade@BM
+  - `[01000079]` **[OTHER]/Pilots & Mortars** — 条件: Elapsed time(0,40)；部队: Mortars & Pilots P1[6xMOTOR,6xTERROR]; Mortars & Pilots P2[6xMOTOR,6xTERROR]
+    - CSF `MISSION:ROLE07`：EN "A team of our infantry is preparing for a paradrop." / ZH "一队我军士兵正在准备进行空降。"
+  - `[01000128]` **[OTHER]/Sea Reinfo** — 条件: Elapsed time(0,202)；部队: P1 Reinfo[1xSUB,1xSWLF]; P2 Reinfo[1xSUB,1xSWLF]
+    - CSF `MISSION:P1F`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+    - CSF `MISSION:P2F`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000132]` **[OTHER]/Destroy P3 MCV** — 条件: Elapsed time(0,0)；部队: Destroy P3 MCV[1xAMCV]
+  - `[01000159]` **[OTHER]/Destroy P4 MCV** — 条件: Elapsed time(0,0)；部队: Destroy P4 MCV[1xAMCV]
+  - `[01000164]` **[OTHER]/Pilots Hint** — 条件: Elapsed time(0,30)
+    - CSF `mission:role13`：EN "HINT - Use Ivan Cadets to capture unmanned vehicles on the battlefield." / ZH "提示 - 利用伊文实习兵去占领那些空载具。"
+  - `[01000166]` **[OTHER]/Mortar Hints** — 条件: Elapsed time(0,24)
+    - CSF `mission:role14`：EN "HINT - Mortar Quads can easily outrange enemy vehicles." / ZH "提示 - 火炮机车可以远程攻击敌军的载具。"
+  - `[01000187]` **[EGG]/01** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Heal Base@CU；关联对象: CAHBNK(Neutral@80,99)
+  - `[01000189]` **[EGG]/02** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Heal Base@CV；关联对象: CAHBNK(Neutral@118,115)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×1, 绑定:[CHANGE]/P3 Unit)；`GHOST`(海豹突击队, Neutral, ×1, 绑定:[CHANGE]/P4 Unit)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[CHANGE]/P3)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[CHANGE]/P3)；`CAHBNK`(直升机碉堡, Neutral, ×1, 绑定:[EGG]/01)；`CAHBNK`(直升机碉堡, Neutral, ×1, 绑定:[EGG]/02)；`CAOILD`(科技钻油井, Neutral, ×1, 绑定:[CHANGE]/P3)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[CHANGE]/P3)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[CHANGE]/P4)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[CHANGE]/P4)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[OTHER]/Change Airports 2)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[CHANGE]/P4)
+- **局部规则覆写（Notable Overrides）**：`CAAIRP`, `GACNST`, `LIBRA`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在拉丁同盟与俄军反客为主的攻防战中，重炮摧毁了敌人遗弃在半山腰的两座旧直升机掩体，随车工兵顺手回收了其中的维修部件。
+
+### 10. SRECH — 充电器（Recharger）
+- **章节文件**：`chapters/02_soviet/10_SRECH.md` | **分类**：`Act1` | **地图**：`SRECH.MAP`（`expandmo97.mix`）
+- **统计**：触发器 87 个 | 主彩蛋触发器 9 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：埃菲尔铁塔充电行动中：1) 在铁塔被毁前找到塞纳河右岸教堂旁的建筑物(CAPARS08)触发[EGG]3 Acquire，获1名苏军工程师并触发5辆中立冰淇淋车(CREAM)彩蛋；2) 占领/触发凯旋门(CAPARS11, Arc de Money)与卢浮宫(CAPRS03, Luv de Money)各得资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000053]` **[EGG]1 Detect** — 条件: Entered by(0,3)
+  - `[01000055]` **[EGG]3 Acquire** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAPARS08)；部队: Engie[1xSENGINEER]
+  - `[01000060]` **[EGG]4 Cream** — 条件: Elapsed time(0,0)；关联对象: CREAM(Neutral House@149,77), CREAM(Neutral House@151,77), CREAM(Neutral House@148,84), CREAM(Neutral House@152,84), CREAM(Neutral House@145,104)
+  - `[01000084]` **[EGG]2 Disable** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CAPARS01)；部队: Garrison 157[3xE1,2xGGI]
+  - `[01000102]` **[OTHER]/Crates E** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@BC, Heal Base@BX, Firepower Upgrade@BY, Heal Base@CJ, Heal Base@CK, Armor Upgrade@CL, Heal Base@BT, Heal Base@EL, Heal Base@BT, Heal Base@EM, Heal Base@EY
+  - `[01000173]` **[EGGX]1 Arc de Money** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAPARS11)；箱子: Money (3000)@FT；关联对象: CAPARS11(Neutral House@34,65)
+  - `[01000180]` **[EGGX]2 Luv de Money** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAPRS03)；箱子: Money (3000)@FU
+  - `[01000240]` **[OTHER]/Crates MH** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@BC, Heal Base@BX, Heal Base@CJ
+  - `[01000256]` **[OTHER]Reveal Locations** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:RECH12`：EN "We have located most of the Euro Alliance installations in the city. Eliminate them." / ZH "我们已经定位了欧洲联盟在城市里的大部分设施。"
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Europeans House, ×15, 绑定:[EASY]/Kill)；`RDROLLER`(压路机, Neutral House, ×1)；`CREAM`(冰淇淋车, Neutral House, ×5, 绑定:[EGG]4 Cream)；`CAPARS01`(埃菲尔铁塔, Guild1 House, ×1, 绑定:[Ob1] Enable Eiffel)；`CAPARS11`(凯旋门, Neutral House, ×1, 绑定:[EGGX]1 Arc de Money)；`CAPRS03`(卢浮宫, Neutral House, ×1, 绑定:[GARR]Sudden Garrison 1 Kill)；`CAMORR06`(里克酒馆, Neutral House, ×1)
+- **局部规则覆写（Notable Overrides）**：`CAOILD`, `CAPARS01`, `CAPARS11`, `CAPRS03`, `CHITZ`, `CREAM`, `CrateRules`, `DUMMYDUMMY`, `DummyWH`, `ENGINEER`, `VOLKOV`, `VolkovBolt`, `VolkovBoltE`, `VolkovBomb`, `VolkovBombE` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：巴黎光之城战役的浪漫与反差：沃尔科夫与契特卡伊突击塞纳河畔时，在教堂旁接应到一名迷路的友军工程师；街角停着五辆遗弃的法式冰淇淋车，而凯旋门与卢浮宫广场地下则成了战时临时金库。
+
+### 11. COOP-S04 — 焦土（Ravages of War）
+- **章节文件**：`chapters/02_soviet/11_COOP-S04.md` | **分类**：`CoOp` | **地图**：`coop_sravage.map`（`MapsMO\Cooperative\coop_sravage.map`）
+- **统计**：触发器 101 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁两座特定中立建筑(CAWASH13 @164,206 与 CAWASH11 @162,57)触发[EGG]01 & 02，各自掉落资金箱与老兵升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000413]` **[Other]Introduce Tesla Cruiser** — 条件: Tech/Unit exists (Ares)(2,1,TTNK)
+    - CSF `MISSION:LeaderOne22`：EN "We've deployed Tesla Cruisers in Europe. They're efficient tank destroyers." / ZH "我们在欧洲战场上部署了磁能巡航坦克， 它们是优秀的坦克杀手。"
+  - `[01000443]` **[Other]Introduce Iron Curtain** — 条件: Elapsed time(0,180) + Tech/Unit exists (Ares)(2,1,NATECHR) + Tech/Unit exists (Ares)(2,1,NACNST)
+    - CSF `mission:leaderone23`：EN "You can now use the Iron Curtain to briefly make your units indestructible." / ZH "你们被批准使用铁幕装置， 它可以使你的单位短时间内处于无敌状态。"
+  - `[01000445]` **[Other]Introduce Foxtrot** — 条件: Tech/Unit exists (Ares)(2,1,NAAIR) + Elapsed time(0,10)
+    - CSF `MISSION:LeaderOne24`：EN "Foxtrot is our next-gen fighter jet. It spreads napalm through multiple missiles." / ZH "狐步舞者战机是我们的新一代战机， 它的汽油弹弹头可以一次命中多个目标。"
+  - `[01000521]` **[EGG]01** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@IL, Veterancy Upgrade@IM；关联对象: CAWASH13(Neutral@164,206)
+  - `[01000523]` **[EGG]02** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@IN, Veterancy Upgrade@IO；关联对象: CAWASH11(Neutral@162,57)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×5, 绑定:[Setting]Change_House Player_C)；`GHOST`(海豹突击队, Neutral, ×3, 绑定:[Setting]Change_House Player_D)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[Setting]Change_House Player_C)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[Setting]Change_House Player_C)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[Setting]Change_House Player_C)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Setting]Change_House Player_D)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Setting]Change_House Player_D)；`GAPILE`(盟军兵营, Neutral, ×3, 绑定:[Setting]Change_House Player_C)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Setting]Change_House Player_C)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[Setting]Change_House Player_D)；`CAWASH11`(建筑物, Neutral, ×1, 绑定:[EGG]02)
+- **局部规则覆写（Notable Overrides）**：`CAWASH13`, `CHITZ`, `LIBRA`, `NACLON`, `SIEG`, `VOLKOV`, `YASPOT`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：焦土作战推进到美国残存城区时，炮火掀翻了两栋看似普通的联邦办公楼，露出其中隐藏的战争债券与装甲改装套件。
+
+### 12. SIDLE — 流言蜚语（Idle Gossip）
+- **章节文件**：`chapters/02_soviet/12_SIDLE.md` | **分类**：`Act1` | **地图**：`SIDLE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 106 个 | 主彩蛋触发器 23 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁东北角隐形在树林中的伪装机枪碉堡触发[OTHER]/Camo（MISSION:IDLE33：“一直有东西在暗处伏击我们，好在你及时把它解决掉了”）；2) 雷泽诺夫与库可夫增援出场（IDLE26/27/28，若倒下有救护车撤离台词）。
+- **地图编辑器精确触发点**：
+  - `[01000035]` **[OTHER]/Deploy Thors** — 条件: Elapsed time(0,0)；部队: 70-71 Thor[1xAITHOR]; 72-73 Thor[1xAITHOR]; 74-75 Thor[1xAITHOR]; 76-77 Thor[1xAITHOR]
+  - `[01000166]` **[OTHER] American 'Friend'** — 条件: Elapsed time(0,350)；部队: US 'Friend' 110[1xLCRF,2xAERO]; US 'Friend' 108[1xLCRF,2xABRM]; US 'Friend' 106[1xLCRF,2xABRM]; US 'Friend' 104[1xLCRF,2xAERO]
+  - `[01000182]` **[OTHER]/Thor Guards 1H** — 条件: Elapsed time(0,0)；部队: Thor Guardian[1xAITHOR]; Thor Guardian[1xAITHOR]; Thor Guardian[1xAITHOR]; Thor Guardian[1xAITHOR]; Thor Guardian[1xAITHOR]
+  - `[01000184]` **[OTHER]/Thor Guards 1M** — 条件: Elapsed time(0,0)；部队: Thor Guardian[1xAITHOR]; Thor Guardian[1xAITHOR]
+  - `[01000193]` **[OTHER]Entrances Hint 2** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:IDLE19`：EN "Looks like the other entrances to both Allied bases are located at these positions." / ZH "同志， 我们定位了进入两座盟军基地的其他道路。"
+  - `[01000213]` **[OTHER] American 'Friend' Text** — 条件: Elapsed time(0,0)
+    - CSF `MISSION:IDLE21`：EN "Our new American "associates" have provided us with some of their vehicles." / ZH "我们的美国 “朋友” 为我们提供了一些他们的装备。"
+  - `[01000215]` **[OTHER] Abrams Change** — 条件: Local is set(0,1)；部队: Abrams changer[2xABRM]
+  - `[01000217]` **[OTHER] Aeroblaze Change** — 条件: Local is set(0,2)；部队: Aeroblaze changer[2xAERO]
+  - `[01000219]` **[OTHER] American 'Friend' 2** — 条件: Elapsed time(0,350)；部队: US 'Friend' 110[1xLCRF,2xAERO]; US 'Friend' 108[1xLCRF,2xABRM]; US 'Friend' 106[1xLCRF,2xABRM]; US 'Friend' 104[1xLCRF,2xAERO]
+  - `[01000221]` **[OTHER] American 'Friend' 3** — 条件: Elapsed time(0,350)；部队: US 'Friend' 110[1xLCRF,2xAERO]; US 'Friend' 108[1xLCRF,2xABRM]; US 'Friend' 106[1xLCRF,2xABRM]; US 'Friend' 104[1xLCRF,2xAERO]
+  - `[01000225]` **[OTHER]/Enemy also has American tech** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:IDLE22`：EN "Just as reported, our enemies have already recovered some of the U.S. weapons." / ZH "如报告所言， 我们的敌人也回收了一些美军的装备。"
+  - `[01000227]` **[OTHER]/Introduce new T2** — 条件: Building exists(0,34)
+    - CSF `MISSION:IDLE23`：EN "You can now build the Nuclear Reactor to generate more than enough power." / ZH "你现在可以建造核子反应炉了。 它可以提供大量的电力。"
+  - `[01000229]` **[OTHER]/Introduce new T3** — 条件: Building exists(0,38) + Building exists(0,33)
+    - CSF `MISSION:IDLE24`：EN "The Scuds are successors to the V2. They turn any structure to rubble at range." / ZH "飞毛腿导弹发射车是V2的继承者， 它可以在超远距离外发射导弹并撕毁敌人的建筑。"
+    - CSF `MISSION:IDLE25`：EN "The Wolfhound is a heavily armed helicopter. It eliminates ground and air units alike." / ZH "猎狼犬直升机是一种重型武装直升机， 它对地面和空中单位都有良好的效果。"
+  - `[01000267]` **[OTHER]/Kreznov** — 条件: Elapsed time(0,630)；部队: Kreznov[1xREZNOV,1xKRUKOV]
+  - `[01000272]` **[OTHER]/Kreznov 2** — 条件: Elapsed time(0,4)
+    - CSF `MISSION:IDLE26`：EN "Comrade, two of our bravest soldiers, Reznov and Krukov have arrived to assist you." / ZH "同志， 我们军中两位最勇敢的战士， 雷泽诺夫和库可夫已经到达并协助你的行动。"
+  - `[01000274]` **[OTHER]/Kreznov 3** — 条件: Elapsed time(0,6)；部队: Reznov Talk[1xREZNOV]
+    - CSF `MISSION:IDLE27`：EN "REZNOV: "Good to meet you, Comrade. Let's finish this battle together."" / ZH "雷泽诺夫： “很高兴见到你，同志， 让我们共同结束这场战斗吧。”"
+  - `[01000279]` **[OTHER]/Reznov Fall** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,REZNOV) + Elapsed time(0,10)
+    - CSF `MISSION:HEARTWORK49`：EN "Reznov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "雷泽诺夫倒下了， 我们会派人送他离开战场。"
+  - `[01000281]` **[OTHER]/Krukov Fall** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,KRUKOV) + Elapsed time(0,10)
+    - CSF `MISSION:HEARTWORK50`：EN "Krukov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "库可夫倒下了， 我们会派人送他离开战场。"
+  - `[01000299]` **[OTHER]Prism Warning** — 条件: Elapsed time(0,380) + Tech/Unit exists (Ares)(2,2,SREF)
+    - CSF `MISSION:IDLE30`：EN "The Allies have expanded their prism tech. Now both their tanks and towers have it." / ZH "盟军的光棱科技发展的很迅速， 他们已经拥有装载光棱武器的坦克和防御塔了。"
+  - `[01000309]` **[OTHER]/Abrams Attack 123 H** — 条件: Repeating elapsed / Ares timer(0,450)；部队: Abrams 123[2xABRM]
+  - *（其余 3 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER]/Tech Airport Change House)；`GAWEAP`(盟军战争工厂, Neutral House, ×2, 绑定:[BRIEF2]/6.Reveal Tower 2)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[BRIEF2]/6.Reveal Tower 2)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER]/Tech Airport Change House 2)；`GAWEAP`(盟军战争工厂, Special House, ×1, 绑定:[BRIEF2]/5.Resize)；`GACNST`(盟军建造场, Special House, ×1, 绑定:[BRIEF2]/5.Resize)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `CHITZ`, `ETNK`, `FV`, `KRUKOV`, `MTNK`, `REZNOV`, `SIEG`, `STORM`, `VOLKOV`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在雷泽诺夫与库可夫率队驰援、为全军高呼“希望这不是我们最后一次并肩作战”的同时，工兵在海岸树丛里拔除了一座隐蔽多年、不断冷枪偷袭的幻影/伪装机枪碉堡，彻底肃清了侧翼隐患。
+
+### 13. COOP-S05 — 夜幕降临（Lights Out）
+- **章节文件**：`chapters/02_soviet/13_COOP-S05.md` | **分类**：`CoOp` | **地图**：`coop_slights.map`（`MapsMO\Cooperative\coop_slights.map`）
+- **统计**：触发器 57 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：占领/进入地图中部的矿井入口(CAMINE @119,104)触发[EGG]/Capture，奖励2个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000060]` **[OTHER]Kirov** — 条件: Elapsed time(0,360)；部队: Kirov 1[1xZEP]; Kirov 2[1xZEP]
+    - CSF `mission:p1f`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+    - CSF `mission:p2f`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000070]` **[OTHER]/Iron Curtain Hint** — 条件: Elapsed time(0,180) + Tech/Unit exists (Ares)(2,1,FTHQ)
+    - CSF `MISSION:SLIGHTS11`：EN "Comrades, the weapon on top of the Spectral Tower is a powerful prism cannon." / ZH "同志们， 安装在命运科技塔顶部的武器似乎是一种强力的光棱炮塔。"
+    - CSF `MISSION:SLIGHTS12`：EN "Use the Iron Curtain to protect your units when approaching the enemy building." / ZH "你们被批准使用铁幕装置， 它可以让你的单位在短时间内无法被摧毁。"
+  - `[01000098]` **[OTHER]Kirov 2** — 条件: Elapsed time(0,900)；部队: Kirov 1[1xZEP]; Kirov 2[1xZEP]
+    - CSF `mission:p1f`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+    - CSF `mission:p2f`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000100]` **[OTHER]Kirov 3** — 条件: Elapsed time(0,1440) + Global is set(0,0)；部队: Kirov 1[1xZEP]; Kirov 2[1xZEP]
+    - CSF `mission:p1f`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+    - CSF `mission:p2f`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000120]` **[OTHER]/Russian Tech** — 条件: Elapsed time(0,120)
+    - CSF `MISSION:SLIGHTS14`：EN "Our Russian allies have given us some of their psychic tech. Use it with caution." / ZH "我们的苏俄盟友给我们共享了一些心灵科技。 请小心使用。"
+  - `[01000145]` **[OTHER] Borillo Reinforcements ** — 条件: Elapsed time(0,60)；部队: P1 Borek 51[1xBOREK,3xFLAMER,3xSHK]; P1 Borek 52[1xBOREK,3xFLAMER,3xSHK]; P2 Borek 53[1xBOREK,3xFLAMER,3xSHK]; P2 Borek 54[1xBOREK,3xFLAMER,3xSHK]
+    - CSF `mission:p1f`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+    - CSF `mission:p2f`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000151]` **[EGG]/Capture** — `[CoreDestroyed]`；条件: Entered by(0,-1)；箱子: Money (3000)@BI, Money (3000)@BJ；关联对象: CAMINE(Neutral@119,104)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×2, 绑定:[P3]Change Units)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[P2]Change)；`CAMINE`(矿井, Neutral, ×1, 绑定:[EGG]/Capture)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[P3]Change)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[P3]Change)
+- **局部规则覆写（Notable Overrides）**：`CAMINE`, `CHITZ`, `GACNST`, `MORALES`, `NACLON`, `SIEG`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：夜幕掩护下的伏击战中，先遣分队控制了战区中段一座废弃矿井井口，防止敌军借地道穿插之余还搜出一批矿业炸药与补给箱。
+
+### 14. COOP-S06 — 雷霆之神（Thunder God）
+- **章节文件**：`chapters/02_soviet/14_COOP-S06.md` | **分类**：`CoOp` | **地图**：`coop_sthunder.map`（`MapsMO\Cooperative\coop_sthunder.map`）
+- **统计**：触发器 86 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：玩家到达地图左下角被异常闪电劈中的孤岛(cell@231131)触发[EGG] P1 / P2（mission:sthor:egg1/2），获得一次性“雷神过载(Overcharge)”支援技能！
+- **地图编辑器精确触发点**：
+  - `[01000001]` **[OTHER]/MCV kill Player 3** — 条件: Elapsed time(0,0)；部队: P3 MCV Kill[1xAMCV]
+  - `[01000003]` **[OTHER]/MCV kill Player 4** — 条件: Elapsed time(0,0)；部队: P4 MCV Kill[1xAMCV]
+  - `[01000249]` **[EGG] Anim** — 条件: Repeating elapsed / Ares timer(0,60)
+  - `[01000251]` **[EGG] P1** — `[CoreDestroyed]`；条件: Entered by(0,4475)
+    - CSF `mission:sthor:egg1`：EN "The Allied experiments seem to have caused an unusual lightning activity in the area." / ZH "盟军的实验似乎使得这片区域的闪电活动有所异常。"
+    - CSF `mission:sthor:egg2`：EN "You have somehow harnessed the lightning. Use it as an Overcharge for your units." / ZH "你成功驾驭了闪电的力量， 它可以让你的磁能单位进行一次过载。"
+  - `[01000253]` **[EGG] P2** — `[CoreDestroyed]`；条件: Entered by(0,4476)
+    - CSF `mission:sthor:egg1`：EN "The Allied experiments seem to have caused an unusual lightning activity in the area." / ZH "盟军的实验似乎使得这片区域的闪电活动有所异常。"
+    - CSF `mission:sthor:egg2`：EN "You have somehow harnessed the lightning. Use it as an Overcharge for your units." / ZH "你成功驾驭了闪电的力量， 它可以让你的磁能单位进行一次过载。"
+- **特殊配置/客串单位与地标**：`DEER`(鹿, Neutral, ×8)；`GAPILE`(盟军兵营, Neutral, ×3, 绑定:[CHANGE]/To Player 3)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`CAAIRP`(科技机场, Neutral, ×1, 绑定:[Hard] Change Tech Buildings)；`GACNST`(盟军建造场, Neutral, ×1, 绑定:[CHANGE]/To Player 4)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[CHANGE]/To Player 4)
+- **局部规则覆写（Notable Overrides）**：`AERO`, `CHITZ`, `HOWI`, `NACLON`, `SIEG`, `STHOR`, `VOLKOV`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：与章节标题《雷霆之神》完美呼应：盟军在此地的气候与电磁实验引发了西南孤岛上的异常高频雷暴，苏联磁能工程师冒险在岛上树起引雷针，竟将这股自然天雷导入了己方磁能武器网络，实现一次超负荷过载！
+
+### 15. SDEATH — 死从天降（Death From Above）
+- **章节文件**：`chapters/02_soviet/15_SDEATH.md` | **分类**：`Act1` | **地图**：`SDEATH.MAP`（`expandmo97.mix`）
+- **统计**：触发器 234 个 | 主彩蛋触发器 2 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 尼豪岛隐藏触发点([Other]/Nihau Crate)奖励2个老兵升级箱；2) 摧毁特定隐蔽建筑触发[Other]/Secret Drones，空降/增援2台苏联侦察/恐怖机器人(2xSDRN)。
+- **地图编辑器精确触发点**：
+  - `[01000950]` **[Other]/Nihau Crate** — `[CoreDestroyed]`；条件: Entered by(0,4)；箱子: Veterancy Upgrade@JU, Veterancy Upgrade@JU；关联对象: CAMSC08(Neutral House@90,206)
+  - `[01000963]` **[Other]/Secret Drones** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；部队: 2SDRN[2xSDRN]；关联对象: NASAM(Pacific House@164,250)
+- **特殊配置/客串单位与地标**：`FBOAT`(渔船, Neutral House, ×2)；`GAPILE`(盟军兵营, Europeans House, ×1, 绑定:[Ob1] Navy Seals - MH Kill)；`CAMSC08`(小屋, Neutral House, ×1, 绑定:[Other]/Nihau Crate)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Ob3]Mercury Activate)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[Ob3]Mercury Activate)；`GAWEAP`(盟军战争工厂, Neutral House, ×1, 绑定:[Ob3]Mercury Activate)；`GAWEAP`(盟军战争工厂, Special House, ×1, 绑定:[Ob3]Map Resize)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[Ob3]Map Resize Another ConYard Give)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `ARMR`, `ETNK`, `FV`, `GAAIRC_D`, `GACNST`, `KTNK`, `MORALES`, `NACNST`, `STORM`, `TANY`, `YURI`, `ZTARGET2`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在攻占夏威夷尼豪岛并修筑战术核弹发射井的空降战里，突击工兵从岛屿北角秘密哨所的仓库里起获了两台未拆封的遥控机械无人机与两箱精锐勋章/配件。
+
+### 16. COOP-S07 — 尔虞我诈（Ego Ergo Hax）
+- **章节文件**：`chapters/02_soviet/16_COOP-S07.md` | **分类**：`CoOp` | **地图**：`coop_sego.map`（`MapsMO\Cooperative\coop_sego.map`）
+- **统计**：触发器 238 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：抵达左上角森林触发[Egg] LOVAL（mission:sego:loval：“这里的草的生长方式似乎有些与众不同...不过这些树正好遮盖住了它们”），草坪地形暗藏地图作者“Loval”签名，并奖励装甲、速度、火力3个升级箱。
+- **地图编辑器精确触发点**：
+  - `[01000088]` **[Egg] LOVAL** — `[CoreDestroyed]`；条件: Entered by(0,-1)；箱子: Armor Upgrade@GJ, Speed Upgrade@GK, Firepower Upgrade@GL
+    - CSF `mission:sego:loval`：EN "The grass here seems to grow in an unusual pattern, but the trees are obscuring it." / ZH "这里的草的生长方式似乎有些与众不同... 不过这些树正好遮盖住了它们。"
+  - `[RPCOOP012]` **[OTHER]/MCV kill Player 1** — 条件: Elapsed time(0,0)；部队: P1 MCV Kill[1xDMCV]
+  - `[RPCOOP014]` **[OTHER]/MCV kill Player 2** — 条件: Elapsed time(0,0)；部队: P2 MCV Kill[1xDMCV]
+  - `[RPCOOP016]` **[OTHER]/MCV kill Player 3** — 条件: Elapsed time(0,0)；部队: P3 MCV Kill[1xDMCV]
+  - `[RPCOOP018]` **[OTHER]/MCV kill Player 4** — 条件: Elapsed time(0,0)；部队: P4 MCV Kill[1xDMCV]
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×4, 绑定:[CHANGE]/To Player 3)；`GHOST`(海豹突击队, Neutral, ×2, 绑定:[CHANGE]/To Player 4)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`GAWEAP`(盟军战争工厂, Neutral, ×2, 绑定:[CHANGE]/To Player 4)；`GAPILE`(盟军兵营, Neutral, ×4, 绑定:[CHANGE]/To Player 4)
+- **局部规则覆写（Notable Overrides）**：`CAARMY01B`, `CAARMY03B`, `GACNST`, `YUNRU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：中国战场双线渗透时的趣味侦察插曲：林间巡逻的侦察兵在茂密树冠下发现草皮呈现出奇特的人工修剪纹路（仿佛某种秘密记号），顺藤摸瓜在林中木屋后找到了三箱特供装备。
+
+### 17. SROAD — 无果之路（Road to Nowhere）
+- **章节文件**：`chapters/02_soviet/17_SROAD.md` | **分类**：`Act1` | **地图**：`SROAD.MAP`（`expandmo97.mix`）
+- **统计**：触发器 195 个 | 主彩蛋触发器 9 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁老式盟军/科技战争工厂触发[OTHER]/Old Mamu 1 & 2，奖励一辆经典款“老式猛犸坦克”(MAMU)；2) 另有[PEOPLE]/Propaganda Truck As Easter Egg，开出一辆播音宣传车(PROPA)。
+- **地图编辑器精确触发点**：
+  - `[01000084]` **[OTHER]/Protect Helibunker** — 条件: Elapsed time(0,48)
+    - CSF `MISSION:ROAD08`：EN "This Helibunker near your camp is where we keep supplies for the darkest hour." / ZH "在你营地旁边的碉堡里有我们为了渡过艰难时光所准备的补给。"
+    - CSF `MISSION:ROAD09`：EN "It must not be destroyed if you don't want to be cut off from additional resources." / ZH "如果你不想被切断资金来源， 就一定不能让它被摧毁。"
+  - `[01000227]` **[OTHER]/First Chrono Text** — 条件: Elapsed time(0,67)
+    - CSF `MISSION:ROAD16`：EN "Sources have reported that the Allied troops are now moving with the Chronosphere." / ZH "情报显示盟军的部队正在利用超时空传送进行移动。"
+  - `[01000254]` **[OTHER] Tesla Trooper For E** — 条件: Elapsed time(0,0)；部队: Friendly Tesla Trooper[1xSHK]; Friendly Tesla Trooper[1xSHK]; Friendly Tesla Trooper[1xSHK]
+  - `[01000289]` **[OTHER]/Give Instant Shelter 7.5 mins** — 条件: Elapsed time(0,450)
+    - CSF `mission:sov05:misc3`：EN "Instant Shelter is available." / ZH "应急碉堡已就绪。"
+  - `[01000364]` **[PEOPLE]/Propaganda Truck As Easter Egg** — 条件: Elapsed time(0,90)；部队: Propaganda Truck[1xPROPA]
+  - `[01000370]` **[PEOPLE]/Propaganda Truck Destroyed** — 条件: Elapsed time(0,1) + Tech/Unit destroyed/gone (Ares)(2,0,PROPA)；箱子: Money (3000)@CL
+  - `[01000495]` **[OTHER]/Irradiation** — 条件: Elapsed time(0,300)
+    - CSF `MISSION:ROAD21`：EN "Irradiation β can create a deadly field around your units and the Topol-Ms temporarily." / ZH "放射性装甲贝塔可以暂时使你的单位以及白杨M发射台周围散发致命的辐射场。"
+  - `[01000498]` **[OTHER]/Old Mamu 1** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；关联对象: NAFACT(Special House@54,89)
+  - `[01000500]` **[OTHER]/Old Mamu 2** — 条件: Elapsed time(0,1)；部队: A Mamu[1xMAMU]
+- **特殊配置/客串单位与地标**：`GBEAR`(灰熊, Neutral House, ×6)；`FBOAT`(渔船, Neutral House, ×2)；`RDROLLER`(压路机, Neutral House, ×1)；`NACNST`(苏联建造场, Latin House, ×1, 绑定:[ATTACK]/y1.5. Capture Dark Red Base Sell 79)；`NAHAND`(苏联兵营, Latin House, ×1, 绑定:[ATTACK]/y1.5. Capture Dark Red Base Sell 81)；`NAWEAP`(苏联战争工厂, Latin House, ×1, 绑定:[ATTACK]/y1.5. Capture Dark Red Base Sell 80)
+- **局部规则覆写（Notable Overrides）**：`BFRT`, `Controller`, `BFRT2`, `CAHBNK`, `NAHAND`, `PROPA`, `YURI`
+- **小说可用文学化切入点（Canon-Safe Hook）**：绝境孤军转进途中，苏军部队在一座被太平洋阵线废弃的旧年代车库里翻出了一辆仍能轰鸣启动的第二次大战遗物——老式双炮管猛犸坦克(MAMU)，同时还征用了一辆民间宣传广播车沿途鼓舞濒临崩溃的士气。
+
+### 18. COOP-S08 — 悔改之时（Repentance）
+- **章节文件**：`chapters/02_soviet/18_COOP-S08.md` | **分类**：`CoOp` | **地图**：`coop_srepen.map`（`MapsMO\Cooperative\coop_srepen.map`）
+- **统计**：触发器 41 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图边缘中立翻斗车(DTRK @45,87)触发[EGG]/Destroy，奖励2个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000026]` **[OTHER]/Kappa Tanks Warning** — 条件: Elapsed time(0,45)
+    - CSF `MISSION:REPEN04`：EN "WARNING - The Pacific Front arsenal has made it even here. Be careful." / ZH "警告 - 太平洋阵线的装备也出现在这里了， 小心行事。"
+  - `[01000114]` **[OTHER]/P1 Reinforcements** — 条件: Elapsed time(0,180)；部队: Dred P1[1xDRED]
+    - CSF `MISSION:P1F`：EN "Player 1 - Reinforcements have arrived." / ZH "玩家一 - 援军已经到达"
+  - `[01000122]` **[OTHER]/P2 Reinforcements** — 条件: Elapsed time(0,210)；部队: Nuwa P2[1xSAPC,2xEMPR]
+    - CSF `MISSION:P2F`：EN "Player 2 - Reinforcements have arrived." / ZH "玩家二 - 援军已经到达"
+  - `[01000142]` **[OTHER]/Introduce EMP Control Station** — 条件: Building exists(0,29) + Building exists(0,37)
+    - CSF `MISSION:REPEN05`：EN "HINT - Build an EMP Control Station to strike enemy tanks and ships with EM Pulse." / ZH "提示 - 建立一座电磁脉冲控制站， 使用电磁脉冲来瘫痪敌人的坦克和舰船。"
+  - `[01000153]` **[OTHER]/Demoboat Reinforcements** — 条件: Elapsed time(0,300)；部队: Demotrucks P2 99[1xSAPC,2xDTRUCK]; Demoboat P1 97[1xDBOAT]; Demoboat P1 113[1xDBOAT]
+    - CSF `mission:repen08`：EN "Mosquito is the Confederation's gift for us. Its explosion sets its surroundings on fire." / ZH "烈蚊自爆快艇是拉丁同盟给我们的礼物。 它可以将周围炸成一片火海。"
+  - `[01000160]` **[OTHER] Demoboats Unlock** — 条件: Elapsed time(0,12) + Tech/Unit exists (Ares)(2,1,NATEK) + Tech/Unit exists (Ares)(2,1,NAYARD)
+    - CSF `mission:repen09`：EN "Mosquito will be available at your Naval Shipyard after you build an Atomheart." / ZH "建造原子核心以后， 你们就可以制造烈蚊自爆快艇了。"
+  - `[01000162]` **[EGG]/Destroy** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@DK, Money (3000)@DL；关联对象: DTRK(Neutral@45,87)
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×1, 绑定:[GIVE]/P3 Unit)；`FBOAT`(渔船, Neutral, ×1)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[GIVE]/P4)；`CAOILD`(科技钻油井, Neutral, ×4, 绑定:[HARD]/Change Some Defenses)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[GIVE]/P1)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[GIVE]/P2)；`CAORAN`(圆顶教堂, Neutral, ×1)
+- **局部规则覆写（Notable Overrides）**：`GACNST`, `NACNST`, `SIEG`, `YUNRU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在战火纷飞的边境山谷里，一发流弹击毁了停在采石场边满载碎石的翻斗卡车，车斗夹层里居然掉出走私犯藏匿的两箱军费。
+
+### 19. SOPEN — 战争狂人（The Lunatic）
+- **章节文件**：`chapters/02_soviet/19_SOPEN.md` | **分类**：`Act1` | **地图**：`SOPEN.MAP`（`expandmo97.mix`）
+- **统计**：触发器 58 个 | 主彩蛋触发器 15 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁心灵信标后可在右上角收编迷路/投诚的苏军工程师([OTHER]/GotLost 1, LUNA19：“嗯？这个工程师似乎愿意加入我们”)；2) 发现地下矿井入口解释叛军渗透途径([OTHER]/GotLost 3, LUNA20/21)并奖励开图箱。
+- **地图编辑器精确触发点**：
+  - `[01000032]` **[OTHER]/Chitzkoi Dead** — 条件: Elapsed time(0,50) + Tech/Unit destroyed/gone (Ares)(2,0,CHITZ)
+    - CSF `MISSION:LUNA07`：EN "We can still rebuild Chitzkoi. We have the technology." / ZH "我们可以重建契特卡伊， 我们有这些技术。"
+  - `[01000050]` **[OTHER]/Crates** — 条件: Elapsed time(0,0)；箱子: Heal Base@R, Heal Base@Y, Armor Upgrade@AR, Firepower Upgrade@AT, Firepower Upgrade@AS, Reveal Map@AY
+  - `[01000086]` **[OTHER]/Tesla Reactors -> Sell Flaks** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,NAPOWR)；关联对象: NAFLAK(Chinese House@100,56), NAFLAK(Chinese House@103,57), NAFLAK(Chinese House@103,53), NAFLAK(Chinese House@98,54), NAFLAK(Chinese House@99,51)
+    - CSF `MISSION:LUNA12`：EN "Flak Cannons around the Psychic Beacon have been disabled." / ZH "心灵信标周围的高射炮已经失去作用了。"
+  - `[01000088]` **[OTHER]/Note About Tesla Reactors** — 条件: Entered by(0,3)
+    - CSF `MISSION:LUNA15`：EN "The Psychic Beacon is powered by an unknown source, but its Flak Cannons" / ZH "心灵信标有未知的能量源进行供电， 然而在你摧毁位于西部"
+    - CSF `MISSION:LUNA16`：EN "should be shut down, if you destroy the Tesla Reactors located to the west." / ZH "的磁能反应炉后， 信标周围的高射炮应该会失去作用。"
+  - `[01000136]` **[OTHER]Revealer 1 Clone** — 条件: Entered by(0,14)
+  - `[01000140]` **[OTHER]/PyroDropCrazy** — 条件: Elapsed time(0,15)；部队: Pyro Guard Drop[4xFLAMER]; Pyro Guard Drop[4xFLAMER]; Pyro Guard Drop[4xFLAMER]; Pyro Guard Drop[4xFLAMER]
+    - CSF `MISSION:LUNA17`：EN "WARNING - More forces incoming. They're certainly not mind-controlled!" / ZH "警告 - 更多部队已被部署， 而且他们肯定没有受到心灵控制 ！"
+  - `[01000146]` **[OTHER]/Deploy Evac Enemies** — 条件: Elapsed time(0,17)；部队: Many Troops Para[5xE2,3xSHK]; Many Troops Para[5xE2,3xSHK]; Many Troops Para[5xE2,3xSHK]; Many Troops Para[5xE2,3xSHK]
+  - `[01000151]` **[OTHER]/Kirov is at 50% Health** — 条件: Elapsed time(0,50) + Half power(0,0)
+    - CSF `MISSION:LUNA18`：EN "WARNING - Kirov's health is at 50%!" / ZH "警告 - 基洛夫飞艇受损达到50%了 ！"
+  - `[01000168]` **[OTHER]/GotLost 1** — `[CoreDestroyed]`；条件: Entered by(0,3)；关联对象: SENGINEER(Pacific House@102,39)
+    - CSF `MISSION:LUNA19`：EN "Hmm? It seems this Engineer wishes to join our ranks." / ZH "嗯？ 这个工程师似乎愿意加入我们。"
+  - `[01000170]` **[OTHER]/GotLost 3** — `[CoreDestroyed]`；条件: Entered by(0,3)；箱子: Reveal Map@CQ；关联对象: CAMINE(Neutral House@15,112)
+    - CSF `MISSION:LUNA20`：EN "This is an entrance to the mines below this region. This could explain how" / ZH "这是一座连接着地下隧道网络的矿井， 这可能"
+    - CSF `MISSION:LUNA21`：EN "the separatists could infiltrate and take control over the Psychic Beacon here." / ZH "能够解释这些反动派叛军是如何占领这片区域的。"
+  - `[01000174]` **[OTHER]Revealer 1** — 条件: Entered by(0,3)
+  - `[01000181]` **[OTHER]/GotLost 2** — 条件: Entered by(0,14)
+    - CSF `MISSION:LUNA19`：EN "Hmm? It seems this Engineer wishes to join our ranks." / ZH "嗯？ 这个工程师似乎愿意加入我们。"
+  - `[01000183]` **[OTHER]/Note About Tesla Reactors Clone** — 条件: Entered by(0,14)
+    - CSF `MISSION:LUNA15`：EN "The Psychic Beacon is powered by an unknown source, but its Flak Cannons" / ZH "心灵信标有未知的能量源进行供电， 然而在你摧毁位于西部"
+    - CSF `MISSION:LUNA16`：EN "should be shut down, if you destroy the Tesla Reactors located to the west." / ZH "的磁能反应炉后， 信标周围的高射炮应该会失去作用。"
+  - `[01000188]` **[OTHER]/Chitzkoi Enter Plane** — 条件: Entered by(0,14)；部队: Chitzkoi Self Destruct[1xCHITZ]
+    - CSF `MISSION:LUNA09`：EN "You've managed to successfully evacuate Chitzkoi. Great job." / ZH "你设法将契特卡伊也一起撤离了， 干得好， 同志。"
+  - `[01000211]` **[OTHER]/Nuwa Warning** — 条件: Elapsed time(0,240)
+    - CSF `MISSION:LUNA22`：EN "Be careful. On your path you will encounter Nuwas, the Chinese monster tanks." / ZH "在你们进军的道路上必然会遭遇中国的女娲加农炮， 你要小心处理。"
+- **特殊配置/客串单位与地标**：`CAMINE`(矿井, Neutral House, ×1, 绑定:[OTHER]/GotLost 3)
+- **局部规则覆写（Notable Overrides）**：`CAMINE`, `CHITZ`, `CIVP`, `CrateRules`, `VOLKOV`, `VolkovBolt`, `VolkovBoltE`, `VolkovBomb`, `VolkovBombE`, `VolkovBombP`, `YUNRU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：极其贴合剧情逻辑的隐藏线索：苏联部队攻破尤里信标后，不仅救出一名躲在矿区角落的迷途己方工程师，更在其指引下发现了直通地底的旧矿井巷道——瞬间解释了叛军为何能神不知鬼不觉渗入防区并夺走心灵信标。
+
+### 20. SMACHINE — 不可撼动（Unshakeable）
+- **章节文件**：`chapters/02_soviet/20_SMACHINE.md` | **分类**：`Act1` | **地图**：`SMACHINE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 140 个 | 主彩蛋触发器 6 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图左下角隐藏小隧道道具(CACRSSX @50,141)触发[OTHER]Tiny Tunnel，钻出1辆波里洛火炮与6名辐射工兵(Borek Secret)作为强力秘密援军。
+- **地图编辑器精确触发点**：
+  - `[01000126]` **P2_[OTHER]/Crates 2** — 条件: Elapsed time(0,0)；箱子: Money (3000)@BJ, Money (3000)@CD
+  - `[01000163]` **P2_[OTHER]/Kill Japan Flags** — 条件: Elapsed time(0,0)；关联对象: CAJPFLG(Pacific House@77,92), CAJPFLG(Pacific House@70,141), CAJPFLG(Pacific House@78,100)
+  - `[01000172]` **[OTHER]Tiny Tunnel** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CACRSSX)；部队: Borek Secret[1xBOREK,6xDESO]；关联对象: CACRSSX(Neutral House@50,141)
+  - `[01000182]` **[OTHER]Nuclear Converter** — 条件: Building exists(0,42)
+    - CSF `MISSION:MACHINE41`：EN "Nuclear Reactors can be enhanced with a Converter upgrade for additional powers." / ZH "你可以利用核能转换器来升级核子反应炉以获得更多的支援技能。"
+  - `[01000257]` **P1_[OTHER]/Crates** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@BH, Armor Upgrade@BI
+  - `[01000296]` **P1_[OTHER]/Early Dog** — 条件: Entered by(0,3)
+- **特殊配置/客串单位与地标**：`ALL`(鳄鱼, Neutral House, ×3)；`GBEAR`(灰熊, Neutral House, ×2)；`AHVYBOT`(未来坦克X-0, Special House, ×15, 绑定:[OTHER]Kill Driver)；`CACRSSX`(Custom Prop X, Neutral House, ×1, 绑定:[OTHER]Tiny Tunnel)；`GAPILE`(盟军兵营, Pacific House, ×1, 绑定:P2_[ATTACK]/Step On Attack 3)；`NAWEAP`(苏联战争工厂, Neutral House, ×1, 绑定:P2_[DISCOVER]/6.War Factory Change House)
+- **局部规则覆写（Notable Overrides）**：`AHVYBOT`, `ARMR`, `CACRSSX`, `CAKANE05`, `CHITZ`, `DUMMYDUMMY`, `MORALES`, `VOLKOV`, `YUNRU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在突袭金川工业重装防线的苦战中，先遣队炸开了一处看似坍塌的隐蔽山体小隧道口，里面竟藏着一门由六名辐射工兵护卫、伺机待发的波里洛重炮，恰好成为撕裂机械防线的奇兵。
+
+### 21. SECLIPSE — 星蚀（Eclipse）
+- **章节文件**：`chapters/02_soviet/21_SECLIPSE.md` | **分类**：`SpecOps` | **地图**：`SECLIPSE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 174 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 击杀地图上所有22只猴子(JOSH)触发[Monkey] All Die（mission:secli42：“干得好，将军。这些猴子的冤魂会成为你永生难忘的噩梦的”）获3个箱子；2) 游戏进行12小时(43200秒)后派技师进驻战地情报局触发Sell Technician得5,000,005资金；3) 误毁盟友建筑触发mission:hnh04“为什么你要这么做？”。
+- **地图编辑器精确触发点**：
+  - `[01000051]` **[Other] Find X-0** — 条件: Discovered by player(0,0)
+    - CSF `mission:secli05`：EN "General, our forward outpost is being attacked by the Pacific Front's new tanks!" / ZH "将军， 我们的前哨站正在被太平洋阵线的新式坦克攻击 ！"
+  - `[01000160]` **[Easter Egg] You Kill LC!** — 条件: Buildings exist(0,4)
+    - CSF `mission:hnh04`：EN "Why would you do that?" / ZH "为什么你要这么做？"
+  - `[01000315]` **[Easter Egg] Sell Technician** — 条件: Build specific building(0,4900000)；关联对象: YAGATE_A(Neutral House@88,24)
+    - CSF `mission:hnh04`：EN "Why would you do that?" / ZH "为什么你要这么做？"
+  - `[01000317]` **[Easter Egg] Sell Technician Fuse** — 条件: Elapsed time(0,43200)
+  - `[01000319]` **[Easter Egg] Sell Technician&Really Get Money** — 条件: Local is set(0,7)；关联对象: YAGATE_B(Neutral House@87,25)
+  - `[01000459]` **[Monkey] Haunt** — 条件: Repeating elapsed / Ares timer(0,240)
+  - `[01000461]` **[Monkey] All Die** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,JOSH)；箱子: Armor Upgrade@DR, Money (3000)@DS, Firepower Upgrade@DT
+    - CSF `mission:secli42`：EN "Good job, General. Now the ghosts of these monkeys will haunt you forever." / ZH "干得好， 将军。 这些猴子的冤魂会成为你永生难忘的噩梦的。"
+  - `[01000467]` **[Other] Addtional Spy 2** — 条件: Elapsed time(0,320)；部队: [Technician] 3 Saboteur[3xSBTR]
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral House, ×4)；`ALL`(鳄鱼, Neutral House, ×3)；`JOSH`(猴子, Neutral House, ×22)；`AHVYBOT`(未来坦克X-0, Guild3 House, ×4, 绑定:[Obj3] Take Control X-0)；`AHVYBOT`(未来坦克X-0, Europeans House, ×12, 绑定:[Obj3] Take Control X-0)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Setting] Change to PF2)；`CAOILD`(科技钻油井, Neutral House, ×9, 绑定:[Setting] Change to PF2)；`CAOILD`(科技钻油井, Neutral House, ×3, 绑定:[Setting] Change to PF)；`GAPILE`(盟军兵营, PF_2 House, ×1, 绑定:[Obj2] Norio Attack Disable)
+- **局部规则覆写（Notable Overrides）**：`AHVYBOT`, `ARMR`, `CAEAST01`, `CAPOWR`, `EINS`, `GACNST`, `JOSH`, `MECHA`, `ROBO2`, `YUNRU`
+- **小说可用文学化切入点（Canon-Safe Hook）**：热带岛屿夺取未来坦克X-0的秘密行动中，莫拉莱斯手下的侦察兵在椰林间被二十多只吵闹的猴子烦透了；可写小队驱赶/误伤猴群后，无线电里有人阴阳怪气地打趣“小心猴子的鬼魂晚上找你算账”，在热带夜战里平添几分狡黠氛围。
+
+### 22. SDRAGON — 巨龙风暴（Dragonstorm）
+- **章节文件**：`chapters/02_soviet/22_SDRAGON.md` | **分类**：`Act1` | **地图**：`SDRAGON.MAP`（`expandmo97.mix`）
+- **统计**：触发器 137 个 | 主彩蛋触发器 26 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁美军基地内的中国龙首雕塑(CADRAG04 @154,93)触发[OTHER]/Dragon Head，获得资金补给箱。
+- **地图编辑器精确触发点**：
+  - `[01000013]` **[OTHER]/Free Volkov 2** — 条件: Elapsed time(0,0)；关联对象: VOLKOV(Latin House@192,212)
+    - CSF `MISSION:DRAGON01`：EN "Volkov has been freed from the Chinese EMP." / ZH "沃尔科夫的EMP状态已被解除。"
+  - `[01000017]` **[OTHER]/Free Chitzkoi 2** — 条件: Elapsed time(0,0)；关联对象: CHITZ(Latin House@193,211)
+    - CSF `MISSION:DRAGON02`：EN "Chitzkoi has been freed from the Chinese EMP." / ZH "契特卡伊的EMP状态已被解除。"
+  - `[01000070]` **[OTHER]/Trucks In City** — 条件: Elapsed time(0,140)
+    - CSF `MISSION:DRAGON09`：EN "WARNING - China's general Xiurong Wu has placed Demo Trucks in the town." / ZH "警告 - 中国的武秀荣将军在小镇里安置了几辆自爆卡车。"
+  - `[01000111]` **[OTHER]/China Builds Nuke 1** — 条件: Build specific building type(0,52)；部队: Saboteur vs Power[1xSBTR]; Saboteur vs Power[1xSBTR]; Saboteur vs Power[1xSBTR]
+  - `[01000117]` **[OTHER]/Enable Nukes (Flash)** — 条件: Elapsed time(0,2) + Building exists(0,29) + Building exists(0,38)
+    - CSF `MISSION:DRAGON10`：EN "Comrade, you have now been authorized to construct the Tactical Nuke Silo." / ZH "将军同志， 上级批准你可以建造核弹发射井了。"
+  - `[01000191]` **[OTHER]/Reinforcements 1** — 条件: Elapsed time(0,360)；部队: Borillo Reinf 1[1xBOREK,3xDESO,3xSHK]; Borillo Reinf 2[1xBOREK,3xDESO,3xSHK]
+  - `[01000196]` **[OTHER]/Reinforcements 2** — 条件: Elapsed time(0,600)；部队: Para Reinfo[8xMOTOR,1xMORALES]
+  - `[01000203]` **[OTHER]/Hammer Warning Left** — 条件: Entered by(0,3)
+    - CSF `MISSION:DRAGON14`：EN "WARNING - The Chinese are using seismic defenses to protect their base!" / ZH "警告 - 中国使用定向地震技术来保护他们的基地。"
+  - `[01000205]` **[OTHER]/Hammer Warning Right** — 条件: Entered by(0,3)
+    - CSF `MISSION:DRAGON14`：EN "WARNING - The Chinese are using seismic defenses to protect their base!" / ZH "警告 - 中国使用定向地震技术来保护他们的基地。"
+  - `[01000216]` **[OTHER]/Reinfo Pad Capture** — 条件: Entered by(0,3)；关联对象: CATPAD(UnitedStates House@143,161)
+    - CSF `MISSION:DRAGON15`：EN "HINT - This Reinforcement Pad can deliver more forces through paradrops." / ZH "提示 - 这座科技增援平台可以通过空降直接运输部队。"
+  - `[01000247]` **[OTHER]/Reinforcements Sabouteur** — 条件: Elapsed time(0,480)；部队: Reinforcement Sabouteur[1xSCAR,3xSBTR]
+    - CSF `MISSION:DRAGON19`：EN "A squad of Saboteurs has arrived to aid you. Use them wisely." / ZH "一队破坏者前来支援， 请明智地使用他们。"
+  - `[01000282]` **[OTHER]/Industrial Plant 2** — 条件: Building exists(0,29) + Building exists(0,38) + Elapsed time(0,5)
+    - CSF `MISSION:DRAGON17`：EN "The Industrial Plant decreases prices of units, provides more Repair Drones," / ZH "工业工厂可以降低生产载具的成本， 还可以投放双子维修无人机。"
+    - CSF `MISSION:DRAGON18`：EN "and the means to renovate your War Factories to optimize production costs." / ZH "同时也可以帮你维护战争工厂， 优化成本， 从而保持较高的生产质量。"
+  - `[01000286]` **[OTHER]/Reinforcements 3** — 条件: Elapsed time(0,10)
+    - CSF `MISSION:DRAGON20`：EN "Morales has returned from the Okawa Falls and is ready to assist you here." / ZH "莫拉莱斯已经从大川瀑布的战斗中恢复， 并来到这里协助你。"
+  - `[01000367]` **[OTHER]/IntroTeaser Para** — 条件: Elapsed time(0,30)；部队: Masstroopspara[10xE2,4xFLAKT,1xSHK]; Masstroopspara[10xE2,4xFLAKT,1xSHK]; Masstroopspara[10xE2,4xFLAKT,1xSHK]
+  - `[01000432]` **[OTHER]Psychic Hack** — 条件: Elapsed time(0,1500)
+    - CSF `MISSION:DRAGON16`：EN "WARNING - Our database is being hacked! Access to PsiCorps tech was lost!" / ZH "警告 - 我们的科技数据库遭到了入侵 ！ 我们失去了心灵部门科技的使用权 ！"
+  - `[01000463]` **[OTHER]/Apoc** — 条件: Selected by player(0,0)
+    - CSF `MISSION:DRAGON21`：EN "Though there aren't many left, the Apocalypses can still pack quite a punch." / ZH "尽管天启坦克已经所剩无几， 它们依旧是无比强大的战争机器。"
+  - `[01000479]` **[OTHER]/Volkov Dead** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,VOLKOV)
+    - CSF `MISSION:DRAGON26`：EN "Volkov has fallen. We'll try to recover him from the battlefield." / ZH "沃尔科夫倒下了， 我们会在战斗结束后设法救回他。"
+  - `[01000481]` **[OTHER]/Chitz Dead** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CHITZ)
+    - CSF `MISSION:DRAGON27`：EN "Chitzkoi has fallen. We'll try to recover him from the battlefield." / ZH "契特卡伊倒下了， 我们会在战斗结束后设法救回他。"
+  - `[01000483]` **[OTHER]/Volkov Dead before Rescue** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,VOLKOV)
+    - CSF `MISSION:DRAGON28`：EN "Volkov has been damaged in the prison. We'll recover him soon." / ZH "沃尔科夫在监狱里倒下了， 我们会在战斗结束后设法救回他。"
+  - `[01000485]` **[OTHER]/Chitz Dead before Rescue** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CHITZ)
+    - CSF `MISSION:DRAGON29`：EN "Chitzkoi has been damaged in the prison. We'll recover him soon." / ZH "契特卡伊在监狱里倒下了， 我们会在战斗结束后设法救回他。"
+  - *（其余 6 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`VOLKOV`(沃尔科夫, Latin House, ×1, 绑定:[OTHER]/Free Volkov 2)；`CHITZ`(契特卡伊, Latin House, ×1, 绑定:[OTHER]/Free Chitzkoi 2)；`GBEAR`(灰熊, UnitedStates House, ×16)；`YUNRU`(云茹, Guild1 House, ×1)；`CAOILD`(科技钻油井, UnitedStates House, ×2, 绑定:[BRIEF2]/2.Resize)；`NAWEAP`(苏联战争工厂, USSR House, ×1, 绑定:[TAUNT]/Building Infiltrated)；`NAHAND`(苏联兵营, USSR House, ×1, 绑定:[ATTACK]Nuwa 2)；`GACNST`(盟军建造场, UnitedStates House, ×1, 绑定:[BRIEF2]/2.Resize)；`CAAIRP`(科技机场, UnitedStates House, ×1, 绑定:[BRIEF2]/2.Resize)；`CAAIRP`(科技机场, UnitedStates House, ×1, 绑定:[BRIEF1]/1.Establish)；`GAWEAP`(盟军战争工厂, UnitedStates House, ×2, 绑定:[BRIEF2]/2.Resize)；`CADRAG04`(龙头, UnitedStates House, ×1, 绑定:[OTHER]/Dragon Head)
+- **局部规则覆写（Notable Overrides）**：`ARMR`, `CAPOWR`, `CHITZ`, `GASCPF`, `MORALES`, `NACLON`, `VOLKOV`, `YUNRU`, `YURI`, `ZTARGET2`
+- **小说可用文学化切入点（Canon-Safe Hook）**：中美决战“巨龙风暴”的绝妙讽刺细节：美军占领区一座唐人街牌楼/龙首雕像(Dragon Head)内居然藏着战前查封的资金箱，在双龙交锋的炮火中碎裂爆出。
+
+### 23. STROPH — 猎头者（Trophy Hunter）
+- **章节文件**：`chapters/02_soviet/23_STROPH.md` | **分类**：`SpecOps` | **地图**：`STROPH.MAP`（`expandmo97.mix`）
+- **统计**：触发器 353 个 | 主彩蛋触发器 13 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：按顺序触发4个隐蔽点位([EGG]1..4)使5个阻拦拒马消失，触发[EGG]Done（mission:strophy46：“不行，将军，我们还不能将这些单位撤走。但这些补给应该可以让他们在战场上活得更久一些”），奖2老兵箱+1装甲箱。
+- **地图编辑器精确触发点**：
+  - `[01000483]` **[Other] Transport Back** — 条件: Local is set(0,39) + Elapsed time(0,1)；部队: Latin/ Transport Back[1xSAPC]
+  - `[01000861]` **[Other] Get Outpost** — 条件: Elapsed time(0,60)
+    - CSF `MISSION:strophy39`：EN "The War Factory is back online. This outpost is now under your command." / ZH "战争工厂已重新投入运作了。 这一座基地现在也归你指挥了。"
+  - `[01000878]` **[Other] EMP WF** — 条件: Elapsed time(0,10)；部队: WFS[1xSP_WFS]
+  - `[01001046]` **[Other] Irradiation** — 条件: Elapsed time(0,150)
+    - CSF `mission:strophy47`：EN "Use Irradiation β to kill enemies around your units. You can apply it to the convoys too." / ZH "利用放射性装甲贝塔来杀伤己方部队周围的敌人， 你也可以将这种辐射场使用在我们的撤离部队身上。"
+  - `[01001107]` **[EGG]1** — 条件: Entered by(0,5)
+  - `[01001109]` **[EGG]2** — 条件: Entered by(0,5)
+  - `[01001111]` **[EGG]3** — 条件: Entered by(0,5)
+  - `[01001113]` **[EGG]4** — 条件: Entered by(0,5)
+  - `[01001115]` **[EGG]Done** — `[CoreDestroyed]`；条件: Local is set(0,44) + Local is set(0,45) + Local is set(0,46) + Local is set(0,47)；箱子: Veterancy Upgrade@AO, Veterancy Upgrade@AP, Armor Upgrade@AQ；关联对象: CABARR01(Neutral House@126,23), CABARR01(Neutral House@126,21), CABARR02(Neutral House@126,19), CABARR01(Neutral House@126,17), CABARR02(Neutral House@126,15)
+    - CSF `mission:strophy46`：EN "No, General. We can't take these units yet. Here, this should help them survive." / ZH "不行， 将军， 我们还不能将这些单位撤走。 但这些补给应该可以让他们在战场上活得更久一些。"
+  - `[01001117]` **[EGG]1 No** — 条件: Elapsed time(0,3)
+  - `[01001119]` **[EGG]2 No** — 条件: Elapsed time(0,3)
+  - `[01001121]` **[EGG]3 No** — 条件: Elapsed time(0,3)
+  - `[01001123]` **[EGG]4 No** — 条件: Elapsed time(0,3)
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Neutral House, ×3)；`NAHAND`(苏联兵营, Chinese House, ×1, 绑定:[Iron] Give Iron 2)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Air] RU - Airport)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Air] LC - Airport)；`CASTAT02`(雕塑, UnitedStates House, ×1, 绑定:[CraneA] 4.1 Done)；`CAPOWR`(科技发电厂, Special House, ×1, 绑定:[Other] Veterancy+ Give Turrets_Easy)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `CAOILD`, `CASTAT02`, `CHITZ`, `NAWEAP`, `SP_DESOR`, `SP_FLAMER`, `SP_HTK`, `SP_KAMAZ`, `SP_SHK`, `VOLKOV`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在桑坦德掩护中国驻欧部队撤离的绝望阻击战中，留守掩护的先遣兵通过四处暗哨接力暗号开启了封锁路障，换来一批强化装甲与弹药箱——即便无法带走所有友军，也要让他们多活一小时。
+
+### 24. COOP-S09 — 薪火相传（Combustion）
+- **章节文件**：`chapters/02_soviet/24_COOP-S09.md` | **分类**：`CoOp` | **地图**：`coop_scomb.map`（`MapsMO\Cooperative\coop_scomb.map`）
+- **统计**：触发器 190 个 | 主彩蛋触发器 5 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：用捕获的千里马运输机载兵抵达地图东北角无法步行到达的孤立教堂，触发[Egg] Desos found（mission:combustion:egg：“有点意思，那支辐射工兵小队是怎么能够跑到那里去的？”），每名玩家获2名辐射工兵增援。
+- **地图编辑器精确触发点**：
+  - `[01000292]` **[Other] Voyager Leaves x1** — 条件: Local is set(0,25)；部队: Mandjet Leave 183[1xYHVR]
+  - `[01000294]` **[Other] Voyager Leaves x2** — 条件: Local is set(0,26)；部队: Mandjet Leave 184[1xYHVR]
+  - `[01000687]` **[Egg] Activated by P1** — 条件: Entered by(0,4475)
+  - `[01000689]` **[Egg] Activated by P2** — 条件: Entered by(0,4476)
+  - `[01000723]` **[Egg] Desos found** — `[CoreDestroyed]`；条件: Elapsed time(0,1)；部队: Hidden Desos P1[2xDESO]; Hidden Desos P2[2xDESO]
+    - CSF `mission:combustion:egg`：EN "Interesting. How did that team of Desolators even get there in the first place?" / ZH "有点意思， 那支辐射工兵小队是怎么能够跑到那里去的？"
+- **特殊配置/客串单位与地标**：`GHOST`(海豹突击队, Neutral, ×13, 绑定:[Start] Give P3)；`GHOST`(海豹突击队, Neutral, ×3, 绑定:[Start] Give P4)；`COW`(奶牛, Neutral, ×4)；`RDROLLER`(压路机, Neutral, ×1)；`FBOAT`(渔船, Neutral, ×1)；`GAPILE`(盟军兵营, Neutral, ×4, 绑定:[Start] Give P3)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Start] Give P4)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Start] Give P4)；`CAMORR06`(里克酒馆, Neutral, ×1)；`CAUSFGL`(美国旗帜, Neutral, ×2, 绑定:[Start] Give P4)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[Start] Give P3)
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `ForceShieldSpecial`, `GAPILE`, `GAWEAP`, `General`, `IronCurtainSpecial`, `MORALES`, `NAWEAP`, `SMCV`, `YASPOT`
+- **小说可用文学化切入点（Canon-Safe Hook）**：与“薪火相传”主题绝妙呼应：高地教堂里竟躲着四名被敌军重围隔绝、不知何时翻山越岭摸进来的苏联辐射工兵，苏联将士们调侃他们“到底是怎么摸到那座悬崖教堂去的”。
+
+### 25. COOP-S10 — 财源（Money Source）
+- **章节文件**：`chapters/02_soviet/25_COOP-S10.md` | **分类**：`CoOp` | **地图**：`coop_ssource.map`（`MapsMO\Cooperative\coop_ssource.map`）
+- **统计**：触发器 121 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁地图中部的“里克酒馆”(CAMORR06 @125,103)触发[EGG]Destroy，掉落2个资金补给箱。
+- **地图编辑器精确触发点**：
+  - `[01000153]` **[OTHER]Civilian Cars 1** — 条件: Elapsed time(0,100)；部队: Car 1[1xSTANG]
+  - `[01000155]` **[OTHER]Civilian Cars 2** — 条件: Elapsed time(0,125)；部队: Car 2[1xEUROC]
+  - `[01000165]` **[OTHER]Civilian Cars 3** — 条件: Elapsed time(0,150)；部队: Car 3[1xJEEP]
+  - `[01000167]` **[OTHER]Civilian Cars 4** — 条件: Elapsed time(0,175)；部队: Car 4[1xBCAB]
+  - `[01000169]` **[OTHER]Civilian Cars 5** — 条件: Elapsed time(0,200)；部队: Car 5[1xSUVW]
+  - `[01000449]` **[OTHER]Athena Evacuate** — 条件: Any event(0,0)；部队: A - P3 Athena Prototype 34[1xBASS]; A - P3 Athena Prototype 35[1xBASS]; A - P4 Athena Prototype 67[1xBASS]; A - P4 Athena Prototype 106[1xBASS]
+  - `[01000512]` **[EGG]Destroy** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Money (3000)@FK, Money (3000)@FL；关联对象: CAMORR06(Neutral@125,103)
+- **特殊配置/客串单位与地标**：`ALL`(鳄鱼, Special, ×2)；`GHOST`(海豹突击队, Neutral, ×1, 绑定:[HOUSE]P3 Enemy)；`FBOAT`(渔船, Neutral, ×1)；`CREAM`(冰淇淋车, Neutral, ×1)；`RDROLLER`(压路机, Neutral, ×2)；`ROLLER`(蒸汽压路机, Neutral, ×1)；`CAORAN`(圆顶教堂, Neutral, ×1)；`GAWEAP`(盟军战争工厂, Neutral, ×2, 绑定:[HOUSE]P4 Enemy)；`GAPILE`(盟军兵营, Neutral, ×2, 绑定:[HOUSE]P4 Enemy)；`GAPILE`(盟军兵营, Neutral, ×2, 绑定:[HOUSE]P3 Enemy)；`GAWEAP`(盟军战争工厂, Neutral, ×1, 绑定:[HOUSE]P3 Enemy)；`CAOILD`(科技钻油井, Neutral, ×2, 绑定:[HOUSE]P3 Enemy)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `CAMORR06`, `ETNK`, `GACNST`, `MORALES`, `NACNST`, `STORM`
+- **小说可用文学化切入点（Canon-Safe Hook）**：摩洛哥财源争夺战中，炮火击穿了一家名为“里克酒馆”（致敬经典电影《卡萨布兰卡》Rick's Café）的荒漠酒吧，从地下酒窖里炸出军阀囤积的黄金箱。
+
+### 26. SRAVEN — 暗鸦（The Raven）
+- **章节文件**：`chapters/02_soviet/26_SRAVEN.md` | **分类**：`Act2` | **地图**：`SRAVEN.MAP`（`expandmo97.mix`）
+- **统计**：触发器 295 个 | 主彩蛋触发器 12 个（`CoreDestroyed` ×7）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：第二阶段反攻莫斯科前夜（实际是反攻华盛顿DC占领区！）：1) 进入6座美国地标纪念馆(CAWASH14/15/16/17/CAWSH12/CACPTL)分别获得双份升级箱；2) 发现并清理一面遗漏的美国国旗触发[Crates] Egg - Wrong Flag（mission:sraven:flag：“这么长时间过去了，我们居然都没注意到这面旗子？好眼力啊，同志”）。
+- **地图编辑器精确触发点**：
+  - `[01000394]` **[Other] Overcharge introduction 2** — 条件: Elapsed time(0,3)
+    - CSF `mission:sraven:overcharge`：EN "Comrade, you can use the Overcharge to enhance tesla weapons temporarily." / ZH "同志， 你可以使用磁能过载来暂时增强磁爆武器的威力。"
+  - `[01000396]` **[Other] Introduce Shock Trooper** — 条件: Build specific infantry type(0,26)
+    - CSF `mission:sraven:shock`：EN "The Shock Troopers are now a staple of the Russian army. May they serve you well." / ZH "闪流步兵已经成为了我们部队中的主要成员之一， 愿他们能协助你获得胜利。"
+  - `[01000398]` **[Other] Elite Reserves Introduction** — 条件: Elapsed time(0,20)
+    - CSF `mission:sraven:eliter`：EN "In case of emergency, deploy the Elite Reserves from our barracks and factories." / ZH "为了规避紧急情况， 你可以使用精英预备队， 使我们的步兵和载具进行精英级训练抵达战场。"
+  - `[01000663]` **[Other] Transport 369 Returns** — 条件: Local is set(0,19)；部队: Transport 369 Return[1xLCRF]
+  - `[01000665]` **[Other] Transport 370 Returns** — 条件: Local is set(0,20)；部队: Transport 370 Return[1xLCRF]
+  - `[01000964]` **[Crates] CAWASH14** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@KW, Armor Upgrade@PB；关联对象: CAWASH14(Special House@147,168)
+  - `[01000966]` **[Crates] CAWASH15** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@PC, Reveal Map@PD；关联对象: CAWASH15(Special House@92,106)
+  - `[01000968]` **[Crates] CAWASH16** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@PE, Speed Upgrade@OZ；关联对象: CAWASH16(Special House@185,126)
+  - `[01000970]` **[Crates] CAWASH17** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@PA, Firepower Upgrade@PF；关联对象: CAWASH17(Special House@185,95)
+  - `[01000972]` **[Crates] CAWSH12** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@PG, Heal Base@PH；关联对象: CAWSH12(Special House@152,106)
+  - `[01000974]` **[Crates] CACPTL** — `[CoreDestroyed]`；条件: Entered by(0,14)；箱子: Money (3000)@PI, Veterancy Upgrade@PJ；关联对象: CACPTL(Special House@233,101)
+  - `[01000982]` **[Crates] Egg - Wrong Flag** — `[CoreDestroyed]`；条件: Garrisoned / Entered building(0,14)；箱子: Money (3000)@P；关联对象: CAUSFGL(Special House@286,150)
+    - CSF `mission:sraven:flag`：EN "How did we miss this flag after all this time? Good eye, Comrade." / ZH "这么长时间过去了， 我们居然都没注意到这面旗子？ 好眼力啊， 同志。"
+- **特殊配置/客串单位与地标**：`CRUISE`(游轮, Neutral House, ×1)；`CAWASH15`(林肯纪念馆, Special House, ×1, 绑定:[Crates] CAWASH15)；`CAWASH16`(史密索尼安城堡, Special House, ×1, 绑定:[Crates] CAWASH16)；`CAWSH12`(华盛顿纪念碑, Special House, ×1, 绑定:[Crates] CAWSH12)；`NACNST`(苏联建造场, Guild3 House, ×1, 绑定:[Ob2] Player take over Base 1)；`NAWEAP`(苏联战争工厂, Guild3 House, ×1, 绑定:[Ob2] Player take over Base 1)；`NAHAND`(苏联兵营, Guild3 House, ×1, 绑定:[Ob2] Player take over Base 1)；`CAWASH17`(自然历史博物馆, Special House, ×1, 绑定:[Crates] CAWASH17)；`CACPTL`(美国国会, Special House, ×1, 绑定:[Crates] CACPTL)；`CAUSFGL`(美国旗帜, Special House, ×1, 绑定:[Crates] Egg - Wrong Flag)；`CAWASH14`(杰弗逊纪念馆, Special House, ×1, 绑定:[Crates] CAWASH14)
+- **局部规则覆写（Notable Overrides）**：`CACPTL`, `CAWASH01`, `CAWASH14`, `CAWASH15`, `CAWASH16`, `CAWASH17`, `CAWSH12`, `CHITZ`, `CrateRules`, `DUMMYDUMMY`, `ETNK`, `GACNST`, `MAMM`, `NAAIRD`, `NACNST` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：“斯大林顿”反抗军爆破之战中最贴合场景的彩蛋：苏美联合占领区（华盛顿DC）的林肯、杰弗逊纪念馆与国会大厦内均保留着应急战备箱；而在街头巷战中，雷泽诺夫/库可夫的一名侦察兵在残垣断壁间扯下一面遗漏两年都没换掉的旧美国星条旗，老兵们苦笑感叹“占领了这么久竟才发现这面漏网之旗”。
+
+### 27. SAWAKE — 复苏（Awake and Alive）
+- **章节文件**：`chapters/02_soviet/27_SAWAKE.md` | **分类**：`Act2` | **地图**：`SAWAKE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 344 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×6）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 击杀地图左下角陆军无法触及的野生大象(ELEPHANT @20,150)触发[SCENERY] Magic Elephant，显示嘲讽“You monster.”（你个魔鬼，居然猎杀野生动物！），同时开全图并令所有载具自愈；2) 摧毁4座华盛顿地标建筑获各色升级箱；3) 摧毁右下角5座伦敦风格民宅(CALOND01/03)触发Pretty Houses。
+- **地图编辑器精确触发点**：
+  - `[01000948]` **[SCENERY] Magic Elephant** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；关联对象: ELEPHANT(Neutral House@20,150)
+    - CSF `mission:salive:elefa`：EN "You monster." / ZH "你个魔鬼， 居然猎杀野生动物 ！"
+  - `[01000952]` **[SCENERY] Pretty Houses** — `[CoreDestroyed]`；条件: Destroyed by anything(0,0)；关联对象: CALOND01(Neutral House@255,201), CALOND03(Neutral House@255,195), CALOND01(Neutral House@258,201), CALOND01(Neutral House@261,201), CALOND01(Neutral House@258,195)
+  - `[01000954]` **[Other] Kreznov Hospital** — 条件: Building exists(0,93)；关联对象: CAFHOSP(Neutral House@179,22)
+  - `[01000956]` **[Other] Kreznov Hospital no** — 条件: Chronoshifted / Time(0,93)
+  - `[01000957]` **[CRATES] CAWASH16** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAWASH16)；箱子: Heal Base@ML, Firepower Upgrade@MP
+  - `[01000959]` **[CRATES] CAWASH14** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAWASH14)；箱子: Heal Base@LJ, Veterancy Upgrade@MO
+  - `[01000961]` **[CRATES] CAWSH12** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAWSH12)；箱子: Heal Base@MJ, Speed Upgrade@MN
+  - `[01000963]` **[CRATES] CAWASH15** — `[CoreDestroyed]`；条件: Tech/Unit destroyed/gone (Ares)(2,0,CAWASH15)；箱子: Heal Base@MK, Armor Upgrade@MM
+- **特殊配置/客串单位与地标**：`YURI`(心灵专家, PsiCorps House, ×2, 绑定:[Intro] MC broken Sound)；`YURI`(心灵专家, PsiCorps House, ×2, 绑定:[Prisoners] Prisoners 1a)；`GHOST`(海豹突击队, UnitedStates2 House, ×2, 绑定:[Prisoners] Prisoners 2b)；`YURI`(心灵专家, PsiCorps House, ×1, 绑定:[Prisoners] Prisoners 2a)；`YURI`(心灵专家, PsiCorps House, ×6, 绑定:[Easy] Kill)；`ELEPHANT`(大象, Neutral House, ×1, 绑定:[SCENERY] Magic Elephant)；`CRUISE`(游轮, Neutral House, ×1)；`CAWASH15`(林肯纪念馆, Neutral House, ×1, 绑定:[SCENERY] Light Posts turn on)；`CAWASH14`(杰弗逊纪念馆, Neutral House, ×1, 绑定:[SCENERY] Light Posts turn on)；`CAWASH16`(史密索尼安城堡, Neutral House, ×1, 绑定:[SCENERY] Light Posts turn on)；`CAWSH12`(华盛顿纪念碑, Neutral House, ×1, 绑定:[SCENERY] Light Posts turn on)；`NAHAND`(苏联兵营, Chinese House, ×1, 绑定:[Enemy Reaction] Chinese defense)
+- **局部规则覆写（Notable Overrides）**：`CAWASH14`, `CAWASH15`, `CAWASH16`, `CAWASH17`, `CAWSH12`, `CAYBAN`, `CrateRules`, `DUMMYDUMMY`, `ELEPHANT`, `KRUKOV`, `KrukovRadBeamWH`, `REZNOV`, `YURI`, `ZEP`, `ZTARGET`
+- **小说可用文学化切入点（Canon-Safe Hook）**：华盛顿突围营救两位上校时，可写战乱中一头从国家动物园逃出的大象迷失在波多马克河畔沼泽（绝非故意猎杀，或改写为侦察无人机在绕飞林肯/华盛顿纪念碑和动物园外围时意外截获了全景战术地图与维修无人机信号，保留“动物园大象”的荒诞真实感）。
+
+### 28. SEXIST — 逃出生天（Exist to Exit）
+- **章节文件**：`chapters/02_soviet/28_SEXIST.md` | **分类**：`Act2` | **地图**：`SEXIST.MAP`（`expandmo97.mix`）
+- **统计**：触发器 128 个 | 主彩蛋触发器 20 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：依次派步兵占领/进入地图上的4座广播/信号站([EGG]/Radio 1..4)触发[EGG]/AllStart（MISSION:EXIST36：“我们进行了全城广播，战士们的士气提高了——他们会更加拼命地战斗！”），全面提升友军战力。
+- **地图编辑器精确触发点**：
+  - `[01000072]` **[OTHER]/Introduce Smoke Turret 2** — 条件: Elapsed time(0,5) + Building exists(0,39) + Building exists(0,29)
+    - CSF `MISSION:EXIST11`：EN "Use the Confederation's new Smoke Turret to decrease accuracy of enemy units." / ZH "使用拉丁同盟新型的烟雾炮台来降低敌军单位的火力。"
+    - CSF `MISSION:EXIST35`：EN "You can also order a Sandstorm to drop Smoke Bombs and weaken our enemies." / ZH "你也可以呼叫沙暴支援机投放烟雾弹来削弱敌军的火力。"
+  - `[01000079]` **[OTHER]/Yuri Knows** — 条件: Elapsed time(0,100)
+    - CSF `MISSION:EXIST13`：EN "Yuri knows what we are doing. His forces are trying to surround us from all sides." / ZH "尤里知道我们的所作所为， 他的部队会试图全方位包围我们。"
+  - `[01000080]` **[OTHER]/Zubr Event** — 条件: All attached destroyed(0,0) + Tech/Unit exists (Ares)(2,1,SAPC)；部队: Intro Zubr 2[1xSAPC]; Giant Squid[1xSQD]；关联对象: YURIPR(PsiCorps House@106,19)
+  - `[01000091]` **[OTHER]/Scorpion Cell MCV Arrives M** — 条件: Elapsed time(0,600)；部队: Scorpion Cell MCV[1xPCV]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]
+  - `[01000156]` **[OTHER]/Warning Virus** — 条件: Elapsed time(0,150)
+    - CSF `MISSION:EXIST21`：EN "WARNING - Watch out for the Virus units PsiCorps has deployed around the area." / ZH "警告 - 当心病毒狙击手， 心灵军团已经把她们部署在了这片区域。"
+  - `[01000264]` **[OTHER]/Air Support** — 条件: Elapsed time(0,210)；部队: Vulture 128-129[1xSCHP]; Vulture 130-131[1xSCHP]; Vulture 132-133[1xSCHP]
+    - CSF `MISSION:EXIST29`：EN "Air support is on the way. Use Vultures to kill enemy Viruses on the cliffs." / ZH "空军支援已经到达， 用劫掠者武装直升机来应对悬崖上的病毒狙击手。"
+  - `[01000272]` **[OTHER]/Air Support 2** — 条件: Elapsed time(0,6)；部队: Vulture 132-133[1xSCHP]; Vulture 130-131[1xSCHP]; Vulture 128-129[1xSCHP]
+  - `[01000291]` **[OTHER]/Air Support 3** — 条件: Elapsed time(0,6)；部队: Vulture 132-133[1xSCHP]; Vulture 130-131[1xSCHP]; Vulture 128-129[1xSCHP]
+  - `[01000293]` **[OTHER]/Sneaky Spy Plane** — 条件: Elapsed time(0,1440)；部队: Sneaky Spy Plane[1xFOX]
+  - `[01000300]` **[OTHER]/Introduce Fury Drone 2** — 条件: Elapsed time(0,20) + Building exists(0,33) + Building exists(0,39)
+    - CSF `MISSION:EXIST31`：EN "Fury Drones turn into hidden mines that will jump on their enemies and explode." / ZH "新型的怒焰地雷机器人可以部署为隐形的地雷， 它们会跳向接近的敌人并与他们同归于尽。"
+    - CSF `MISSION:EXIST32`：EN "Place them at the entrances to your base, so they protect you from Yuri's forces." / ZH "把它们放在你基地的入口， 让它们保护你免遭尤里部队的袭击。"
+  - `[01000302]` **[OTHER]/Post Morales Money** — 条件: Elapsed time(0,30)；箱子: Money (3000)@EO, Money (3000)@EP, Money (3000)@EQ
+    - CSF `MISSION:EXIST33`：EN "The X-Mig that took Morales away has delivered additional resources for this task." / ZH "撤离莫拉莱斯的米格X为这次任务送来了额外的资源。"
+  - `[01000383]` **[OTHER]/Scorpion Cell MCV Arrives H** — 条件: Elapsed time(0,420)；部队: Scorpion Cell MCV[1xPCV]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]
+  - `[01000385]` **[OTHER]/Scorpion Cell MCV Arrives E** — 条件: Elapsed time(0,900)；部队: Scorpion Cell MCV[1xPCV]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]; SC Guard Para[5xINIT,4xHARP,1xVIRUS]
+  - `[01000393]` **[OTHER]/Introduce Sensor Tower 2** — 条件: Building exists(0,29) + Building exists(0,34) + Elapsed time(0,5)
+    - CSF `MISSION:EXIST34`：EN "Sensor Tower is our solution to Yuri's stealth. It can detect his disguised agents too." / ZH "侦测塔是我们对抗尤里隐形突击的解决方法， 它还可以被用来识破他特工的伪装。"
+  - `[01000400]` **[EGG]/Radio 1** — 条件: Entered by(0,4)；关联对象: CARADI(UnitedStates House@146,101)
+  - `[01000402]` **[EGG]/Radio 2** — 条件: Entered by(0,4)；关联对象: CARATO(UnitedStates House@101,146)
+  - `[01000404]` **[EGG]/Radio 3** — 条件: Entered by(0,4)；关联对象: CARADI(UnitedStates House@57,96)
+  - `[01000406]` **[EGG]/Radio 4** — 条件: Entered by(0,4)；关联对象: CARATO(UnitedStates House@97,55)
+  - `[01000408]` **[EGG]/AllStart** — `[CoreDestroyed]`；条件: Local is set(0,1) + Local is set(0,2) + Local is set(0,3) + Local is set(0,4)；关联对象: GASNPR(Neutral House@49,60)
+    - CSF `MISSION:EXIST36`：EN "We've made a radio broadcast. Our troops' morale has been increased greatly!" / ZH "我们进行了全城广播， 战士们的士气提高了 - 他们会更加拼命地战斗 ！"
+  - `[01000410]` **[EGG]/Ring** — 条件: Elapsed time(0,16)
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps House, ×1, 绑定:[OTHER]/Zubr Event)；`CAMORR06`(里克酒馆, Neutral House, ×1)；`NACLON`(克隆缸, PsiCorps House, ×2, 绑定:[CLONING]/0.Discovered Vats)；`NACLON`(克隆缸, Headquaters House, ×2, 绑定:[CLONING]/0.Discovered Vats)
+- **局部规则覆写（Notable Overrides）**：`FakeArrowWH`, `GASNPR`, `MORALES`, `NACLON`, `YACNST`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：绝佳的正面热血桥段！在逃离克隆缸魔窟的巷战里，残存红军分头抢占了城内四座地下广播中继站，向全城受困苏军播出反攻号角，瞬间让濒临绝境的部队士气爆棚！
+
+### 29. SFIRE — 赴汤蹈火（Firewalking）
+- **章节文件**：`chapters/02_soviet/29_SFIRE.md` | **分类**：`Act2` | **地图**：`SFIRE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 208 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：用工程师修复地图中右方断桥旁的摄影车(DOLY @166,80)并开回初始起点平台，触发[OTHER]/Dolly Done，奖励2老兵+1资金箱并呼叫4批重装伞兵增援。
+- **地图编辑器精确触发点**：
+  - `[01000313]` **[Other]/Drakuv 1_NAPRIS and NARADR Set** — 条件: Building exists(0,51) + Building exists(0,34)；部队: Drop221[4xE2,3xFLAKT,3xFLAMER,2xSHK]
+  - `[01000315]` **[Other]/Drakuv 2_Description** — 条件: Elapsed time(0,2)
+    - CSF `MISSION:fire27`：EN "With both a Field Bureau and a Radar Dish, you can deploy Drakuv Prison Vehicles." / ZH "当你同时拥有战地情报局和雷达站后， 就可以部署德拉库夫机动监狱。"
+  - `[01000330]` **[Other]/Drakuv 4_Reinforcement GO** — 条件: Elapsed time(0,9)；部队: RAVA94[1xSAPC,1xRAVA]
+  - `[01000334]` **[Other]/Dustdevil** — 条件: Build specific aircraft type(0,35)
+    - CSF `MISSION:FIRE11`：EN "Dustdevil is a lighter mass-produced version of the Sandstorm smoke bomber." / ZH "尘旋风支援机是一种大规模生产的“迷你版”沙暴支援机。"
+  - `[01000442]` **[OTHER]/Dolly Done** — `[CoreDestroyed]`；条件: Comes near waypoint(0,230)；箱子: Money (3000)@HX, Veterancy Upgrade@HY, Veterancy Upgrade@HZ；部队: Drop54[4xE2,2xFLAKT,2xFLAMER]; Drop55[4xFLAKT,4xE2]; Drop54[4xE2,2xFLAKT,2xFLAMER]; Drop55[4xFLAKT,4xE2]；关联对象: DOLY(Special House@166,80)
+  - `[01000457]` **[Other]/Drakuv 6_Announce** — 条件: Local is set(0,15)；部队: RAVA Flash[1xRAVA]
+    - CSF `MISSION:fire29`：EN "Additional Drakuv Prison Vehicle reinforcements have arrived." / ZH "增援的德拉库夫机动监狱已经到达。"
+  - `[01000477]` **[Other]/Drakuv 3_Description** — 条件: Elapsed time(0,4)
+    - CSF `MISSION:fire28`：EN "Use them to capture enemy troops and study them at the Field Bureau for new tech." / ZH "用它们去捕捉敌军士兵， 并把这些步兵送到战地情报局以获得新科技。"
+  - `[01000807]` **[OTHER]/Catastrophe** — 条件: Elapsed time(0,76)；部队: Catastrophe Flash[1xAPOC]; Catastrophe Flash[1xAPOC]; Catastrophe Flash[1xAPOC]; Catastrophe Flash[1xAPOC]
+    - CSF `MISSION:FIRE36`：EN "With a soldier inside, the Catastrophe Tank can raise its effectiveness in combat." / ZH "向灾厄坦克中装载一名步兵可以大幅提高它的战斗力。"
+- **特殊配置/客串单位与地标**：`DOLY`(摄影车, Special House, ×1, 绑定:[OTHER]/Dolly Done)；`CAORAN`(圆顶教堂, Neutral House, ×1)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:[Ob2]NewTerrian PC)；`GAWEAP`(盟军战争工厂, Neutral House, ×1, 绑定:[Ob2]NewTerrian US)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[Ob2]NewTerrian US)；`CAOILD`(科技钻油井, Neutral House, ×4, 绑定:[Ob2]Capture CAOILD)；`NAWEAP`(苏联战争工厂, Guild2 House, ×1, 绑定:[Ob2]NewTerrian RU)
+- **局部规则覆写（Notable Overrides）**：`AudioVisual`, `DOLY`, `ETNK`, `LIBRA`, `MORALES`, `NAPSYA`, `STORM`, `TANY`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：洛杉矶火线行军途中，工兵修好了一辆遗弃在好莱坞断桥边的影视摄影轨道车(Camera Dolly)，利用其便携无线电台接通了滞留在城郊的空降伞兵连队，成为意料之外的通讯中继器。
+
+### 30. SNOISE — 杂音（Noise Severe）
+- **章节文件**：`chapters/02_soviet/30_SNOISE.md` | **分类**：`SpecOps` | **地图**：`SNOISE.MAP`（`expandmo97.mix`）
+- **统计**：触发器 151 个 | 主彩蛋触发器 9 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 地图右上角林区藏有1辆中立废弃的太平洋玄武战斗要塞(BFRT @155,46)，派部队靠近触发[OTHER]Easter Egg Tortoise（MISSION:sfr17：“一辆玄武战斗要塞？这一定是逃离此地的太平洋阵线部队废弃的”）并收编；2) 地图上有大量棕熊(42)、鹿(55)、老虎(6)、奶牛(5)。
+- **地图编辑器精确触发点**：
+  - `[01000150]` **[OTHER]Easter Egg Tortoise** — `[CoreDestroyed]`；条件: Entered by(0,3)；关联对象: BFRT(Neutral House@155,46)
+    - CSF `MISSION:sfr17`：EN "A Battle Tortoise? It must have been abandoned by the escaping Pacific Front forces." / ZH "一辆玄武战斗要塞？ 这一定是逃离此地的太平洋阵线部队废弃的。"
+  - `[01000286]` **[OTHER]SAPC Goback** — 条件: Elapsed time(0,30)；部队: SAPC Go back[1xSAPC]
+  - `[01000413]` **[OTHER]Bunker force** — 条件: Elapsed time(0,0)；部队: Bunker125[3xE2,3xFLAKT]; Bunker127[3xE2,3xFLAKT]
+  - `[01000443]` **[OTHER]/Destroyed Volkov** — 条件: Elapsed time(0,6) + Tech/Unit destroyed/gone (Ares)(2,0,VOLKOV)
+    - CSF `MISSION:SFR31`：EN "Volkov has been incapacitated. We'll attempt to recover him from the area." / ZH "沃尔科夫倒下了， 我们会将他从战场上撤离。"
+  - `[01000445]` **[OTHER]/Destroyed Chitzkoi** — 条件: Elapsed time(0,6) + Tech/Unit destroyed/gone (Ares)(2,0,CHITZ)
+    - CSF `MISSION:SFR32`：EN "Chitzkoi has been incapacitated. We'll attempt to recover him from the area." / ZH "契特卡伊倒下了， 我们会将他从战场上撤离。"
+  - `[01000451]` **[OTHER]/Heal Crate** — 条件: Elapsed time(0,2)；箱子: Heal Base@EF
+  - `[01000464]` **[OTHER]/Crates Easy** — 条件: Elapsed time(0,0)；箱子: Firepower Upgrade@EK, Armor Upgrade@EL, Heal Base@EM
+  - `[01000468]` **[Other] Unlock Overcharge** — 条件: Elapsed time(0,16)
+    - CSF `mission:sfr33`：EN "Remember, use Overcharge to enhance the effectiveness of our tesla weapons." / ZH "记住， 使用磁能过载可以增强我们的磁爆武器。"
+  - `[01000470]` **[Other] Unlock Irradiation** — 条件: Elapsed time(0,60)
+    - CSF `mission:sfr34`：EN "You now have Irradiation ² at your disposal. It's a passive defense for your vehicles." / ZH "你现在可以使用放射性装甲贝塔， 用它作为载具的被动防御手段。"
+- **特殊配置/客串单位与地标**：`GBEAR`(灰熊, Neutral House, ×42)；`DEER`(鹿, Neutral House, ×55)；`TIGER`(老虎, Neutral House, ×6)；`GHOST`(海豹突击队, BadlyUSSR House, ×1, 绑定:[Ob1]Ivan Bomber Fuse)；`COW`(奶牛, Neutral House, ×5)
+- **局部规则覆写（Notable Overrides）**：`AudioVisual`, `CHITZ`, `GHOST`, `LIBRA`, `RAVA2`, `RAVA3`, `THOR`, `VOLKOV`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：自然嵌入“杂音”章节的林区追击战：莫拉莱斯与苏军特遣队在林海雪原中撞见一辆被溃逃的太平洋阵线部队丢弃在林间空地上的玄武战斗要塞（Battle Tortoise），接管这台移动堡垒后，正好用来抵挡暴走的天蝎组织与荒野猛兽。
+
+### 31. SJUGGER — 主宰（Juggernaut）
+- **章节文件**：`chapters/02_soviet/31_SJUGGER.md` | **分类**：`Act2` | **地图**：`SJUGGER.MAP`（`expandmo97.mix`）
+- **统计**：触发器 431 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 接近重炮阵地触发[Setting]LOL!（MISSION:jugger12：“啥？你该不会认为这种火炮能把尤里的战舰送进地狱吧？”）；2) 触发极隐蔽的[Setting]Noone_Can_Find it!_3，刷出1名隐藏英雄级“半机械特种兵”(CYCOM @QE)！
+- **地图编辑器精确触发点**：
+  - `[01000162]` **[Setting]LOL!** — `[CoreDestroyed]`；条件: Entered by(0,3)
+    - CSF `MISSION:jugger12`：EN "What? Do you think this cannon could send Yuri's warships to hell?" / ZH "啥？ 你该不会认为这种火炮能把尤里的战舰送进地狱吧？"
+  - `[01000164]` **[Setting]LOL!-2** — 条件: Any event(0,0)；箱子: Veterancy Upgrade@UN
+  - `[01001109]` **[Setting]Noone Can Find it!** — 条件: All attached destroyed(0,0)；关联对象: CAPHUT2(Other House@66,117), CAPHUT4(Other House@74,113), CAPHUT3(Other House@65,108), CAPHUT4(Other House@57,106), CAPHUT2(Other House@64,94)
+  - `[01001114]` **[Setting]Noone_Can_Find it!_2** — 条件: Elapsed time(0,1)
+  - `[01001116]` **[Setting]Noone_Can_Find it!_3** — `[CoreDestroyed]`；条件: Elapsed time(0,1)；部队: CYCOM_446[1xCYCOM]
+  - `[01001977]` **[Other]Destroy_Billboard A (Easy_Normal)** — 条件: All attached destroyed(0,0)；箱子: Veterancy Upgrade@UK；关联对象: CAASUK2(Neutral House@131,85)
+  - `[01001979]` **[Other]Destroy_Billboard B (Easy_Normal)** — 条件: All attached destroyed(0,0)；箱子: Money (3000)@UL；关联对象: CASTEI2(Neutral House@148,85)
+- **特殊配置/客串单位与地标**：`ALL`(鳄鱼, Neutral House, ×3)；`ALL`(鳄鱼, Neutral House, ×2, 绑定:[Setting]Give_Cash)；`JOSH`(猴子, Neutral House, ×2)；`CAOILD`(科技钻油井, Neutral House, ×1, 绑定:[Setting]Change House_Chinese)；`NAHAND`(苏联兵营, Chinese House, ×1, 绑定:[Ob2_Base]Text39)；`NAWEAP`(苏联战争工厂, Chinese House, ×1, 绑定:[Ob2_Base]Text39)；`NAWEAP`(苏联战争工厂, China2 House, ×1, 绑定:[Ob2_South]Sell_NAFLAK)
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `CHITZ`, `LIMO`, `MORALES`, `PROPA`, `VOLKOV`, `ZEP2`
+- **小说可用文学化切入点（Canon-Safe Hook）**：远东决战最硬核的冷门彩蛋：在炮兵连自嘲“靠几门重炮哪能把伊利卡拉空中要塞轰进地狱”之时，一名不知何处潜伏至今的传奇“半机械特种兵”(Cyborg Commando，RA2/TS经典致敬兵种)悄然现身加入强攻，以血肉与钢铁之躯撕裂了厄普西隆滩头阵地。
+
+### 32. COOP-S11 — 钢骨（Cyberanatomy）
+- **章节文件**：`chapters/02_soviet/32_COOP-S11.md` | **分类**：`CoOp` | **地图**：`coop_scyber.map`（`MapsMO\Cooperative\coop_scyber.map`）
+- **统计**：触发器 167 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：摧毁北方前哨（破坏者藏身处）旁一座等比例复制的复活节岛摩艾石像，触发[Random] Moai /a /b（mission:coopcyberamoai：“哇，这是一座以真实比例复制的复活节岛雕像？这个做工可真是够精美的”）及[Random] Moai rekt得装甲箱。
+- **地图编辑器精确触发点**：
+  - `[01000509]` **[Random] Moai rekt** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Armor Upgrade@PC；关联对象: CAEAST01(Neutral@90,39)
+- **特殊配置/客串单位与地标**：`ALL`(鳄鱼, Neutral, ×5)；`COW`(奶牛, Neutral, ×12)；`GBEAR`(灰熊, Neutral, ×3)；`RDROLLER`(压路机, Neutral, ×2)；`DOLY`(摄影车, Neutral, ×1)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Start] Player 03 Start)；`NAWEAP`(苏联战争工厂, Neutral, ×1, 绑定:[Start] Player 03 Start)；`GAPILE`(盟军兵营, Neutral, ×1, 绑定:[Start] Player 04 Start)；`NAHAND`(苏联兵营, Neutral, ×1, 绑定:[Start] Player 04 Start)
+- **局部规则覆写（Notable Overrides）**：`GAPILE`, `KRUKOV`, `NAHAND`, `NANANA`, `NAWEAP`, `REZNOV`, `SMCV`, `TanyaC4WH`
+- **小说可用文学化切入点（Canon-Safe Hook）**：库可夫与雷泽诺夫在黑市/改造基地旁攻防时，库可夫对敌方军阀院子里那尊做工精致的等比例复活节岛摩艾石像忍不住吐槽了一句“审美真怪”，随后炮火将其震碎，竟砸出隐藏在底座里的复合装甲板。
+
+### 33. SHEART — 心血结晶（Heartwork）
+- **章节文件**：`chapters/02_soviet/33_SHEART.md` | **分类**：`Act2` | **地图**：`SHEART.MAP`（`expandmo97.mix`）
+- **统计**：触发器 197 个 | 主彩蛋触发器 7 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 发现地图上两座废弃前哨基地([Ob3]Find Abandoned Outpost A & B)触发CoreDestroyed音效并接管残余设施；2) 捕获/控制2名中国工程师([Ob3] Capture Engi)奖励2个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000234]` **[Ob3]Find Abandoned Outpost A** — `[CoreDestroyed]`；条件: Entered by(0,3)
+  - `[01000430]` **[Ob3]Find Abandoned Outpost B** — `[CoreDestroyed]`；条件: Entered by(0,3)
+  - `[01000546]` **[Other]/Health Crates** — 条件: Elapsed time(0,5)；箱子: Heal Base@A, Heal Base@B, Heal Base@C, Heal Base@D, Heal Base@E
+  - `[01000548]` **[Other]/Reznov Falls** — 条件: Elapsed time(0,0) + Tech/Unit destroyed/gone (Ares)(2,0,REZNOV)
+    - CSF `MISSION:HEARTWORK49`：EN "Reznov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "雷泽诺夫倒下了， 我们会派人送他离开战场。"
+  - `[01000550]` **[Other]/Krukov Falls** — 条件: Elapsed time(0,0) + Tech/Unit destroyed/gone (Ares)(2,0,KRUKOV)
+    - CSF `MISSION:HEARTWORK50`：EN "Krukov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "库可夫倒下了， 我们会派人送他离开战场。"
+  - `[01000562]` **[Other]/Gharials Destroyed** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,GHTNK)
+    - CSF `MISSION:HEARTWORK52`：EN "Luckily for our little task force here, they have yet to equip their new weaponry." / ZH "他们并没有装备新式武器， 这对于我们的行动小队来说也是一件幸事。"
+  - `[01000587]` **[Ob3] Capture Engi** — `[CoreDestroyed]`；条件: Captured/Occupied(0,0)；箱子: Money (3000)@GE, Money (3000)@GF；关联对象: SENGINEER(Chinese House@115,189), SENGINEER(Chinese House@115,184)
+- **特殊配置/客串单位与地标**：`MADU`(M.A.D.坦克, Chinese House, ×2)；`CAPOWR`(科技发电厂, Neutral House, ×4, 绑定:[Setting]Change house to CN)；`CAOILD`(科技钻油井, Neutral House, ×2, 绑定:[Setting]Change house to CN)
+- **局部规则覆写（Notable Overrides）**：`KRUKOV`, `MADU`, `NAHAND`, `NAWEAP`, `REZNOV`
+- **小说可用文学化切入点（Canon-Safe Hook）**：深入中国腹地救援云茹心血结晶的苦战中，雷泽诺夫与库可夫分兵摸清了两座早已断电的废弃前哨基地，还及时收编了两名在断壁残垣间死守图纸的中国工程师，拼凑出继续强攻的基地班底。
+
+### 34. SRED — 力量嗜欲（Power Hunger）
+- **章节文件**：`chapters/02_soviet/34_SRED.md` | **分类**：`Act2` | **地图**：`SRED.MAP`（`expandmo97.mix`）
+- **统计**：触发器 384 个 | 主彩蛋触发器 8 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 攻入特定区域触发[EGG]1Enter（mission:irenic4X：“女性：‘她已经不在这里了！你们这些傀儡要找的东西可不在这座城市里！’”）奖励2个资金箱；2) 侦察到角落里正乘千里马直升机准备撤离的云茹(YUNRU @32,97)与将军(PENTGENX)触发[EGG]3Spotted & 4Spotted_Leave，迅速起飞撤离！
+- **地图编辑器精确触发点**：
+  - `[01000756]` **[EGG]2Taunt** — 条件: Elapsed time(0,10)
+  - `[01000834]` **[Other]Health Base Crate** — 条件: Elapsed time(0,3)；箱子: Heal Base@TW
+  - `[01001563]` **[Other]Crates EM** — 条件: Elapsed time(0,1)；箱子: Heal Base@GU, Heal Base@PS, Heal Base@PT, Heal Base@PV, Heal Base@PW, Heal Base@PX, Heal Base@PY, Money (3000)@QB, Money (3000)@QA, Money (3000)@QG
+  - `[01001565]` **[Other]Crates EMH** — 条件: Elapsed time(0,1)；箱子: Money (3000)@QH, Money (3000)@QC, Money (3000)@QD, Money (3000)@QE, Money (3000)@QF
+  - `[01001577]` **[Other]Crates E** — 条件: Elapsed time(0,1)；箱子: Veterancy Upgrade@QI, Heal Base@RI, Heal Base@RO, Armor Upgrade@TS, Heal Base@TT, Heal Base@TU, Heal Base@TV
+  - `[01001602]` **[EGG]3Spotted** — 条件: Discovered by player(0,0)；关联对象: YUNRU(Europeans House@32,97), PENTGENX(Europeans House@33,97), SHAD(Europeans House@33,96)
+  - `[01001604]` **[EGG]4Spotted_Leave** — 条件: Elapsed time(0,3)；部队: EGG[1xSHAD,1xYUNRU,1xPENTGENX]
+  - `[01001613]` **[EGG]1Enter** — `[CoreDestroyed]`；条件: Entered by(0,3)；箱子: Money (3000)@PZ, Money (3000)@WC
+    - CSF `mission:irenic4X`：EN "WOMAN: "She is no longer here! What are you here for, you puppets!"" / ZH "女性： “她已经不在这里了 ！ 你们这些傀儡要找的东西可不在这座城市里 ！”"
+- **特殊配置/客串单位与地标**：`YUNRU`(云茹, Europeans House, ×1, 绑定:[EGG]3Spotted)；`PICK`(皮卡货车, Special House, ×1, 绑定:[Ob1]Billboard Destroyed)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Ob3]Give China3 MH)；`NAHAND`(苏联兵营, China2 House, ×1, 绑定:[Ob1]NAHAND Destroyed)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[Ob3]Give China)；`NAHAND`(苏联兵营, China2 House, ×1, 绑定:[Spawn]529 Lost)；`NAHAND`(苏联兵营, China2 House, ×1, 绑定:[Spawn]530 Lost)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `CAAIRP`, `CHITZ`, `DRIL`, `MORALES`, `VLADIMIRX`, `VOLKOV`, `YUNRU`, `ZEP2`
+- **小说可用文学化切入点（Canon-Safe Hook）**：极具张力的正史侧写镜头！在苏联玩家军团（当时受莫拉莱斯/分裂局势或误导逼近城市）破城之际，城市角落一架千里马运输直升机悄然升空——机舱下正是冷眼怒斥“她早就不在这儿了”并迅速护送云茹脱身的欧联/秘密接应小队，完美衔接双方时间线！
+
+### 35. STHREAD — 惧之路（Thread of Dread）
+- **章节文件**：`chapters/02_soviet/35_STHREAD.md` | **分类**：`Act2` | **地图**：`STHREAD.MAP`（`expandmo97.mix`）
+- **统计**：触发器 184 个 | 主彩蛋触发器 16 个（`CoreDestroyed` ×1）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：派单位进入特定民房(CAHSE01 @43,120)触发[OTHER]/Infiltrated，播放彩蛋音效（疑似渗透获得信息/伏笔）。
+- **地图编辑器精确触发点**：
+  - `[01000011]` **[OTHER]/Rage** — 条件: Elapsed time(0,313) + Tech/Unit exists (Ares)(2,1,YAGNTC)；关联对象: YAGNTC(PsiCorps House@161,167), YAGNTC(Headquaters House@157,68)
+    - CSF `NAME:RAGEDETECT`：EN "WARNING - Rage Inductor has been detected!" / ZH "警报 - 侦测到狂暴激发器 ！"
+  - `[01000095]` **[OTHER]/Base Expansion Hint** — 条件: Elapsed time(0,380)
+    - CSF `MISSION:THREAD22`：EN "HINT - Capture this Tech Base Expansion Post to get closer to the ore in its vicinity." / ZH "提示 - 占领并保护这座科技扩张前哨站， 这样可以接近矿区。"
+  - `[01000113]` **[OTHER]/Saboteurs 1 - Soon** — 条件: Elapsed time(0,420)
+    - CSF `MISSION:THREAD23`：EN "As our intel on this region is easily falsified by Yunru's tricks, we'll use different methods" / ZH "由于我们关于这片区域的情报被云茹的诡计轻易地破坏了， 我们要使用"
+    - CSF `MISSION:THREAD24`：EN "to acquire info on our enemies. A group of Saboteurs will get to you through the forest." / ZH "其他方法来获取关于我们敌人的情报。 一队破坏者会穿过森林来协助你。"
+    - CSF `MISSION:THREAD25`：EN "Saboteur reinforcements arriving in:" / ZH "距离破坏者增援到达的时间："
+  - `[01000116]` **[OTHER]/Saboteurs 1 - Arrival** — 条件: Elapsed time(0,600)；部队: Saboteurs 1[4xSBTR]
+    - CSF `MISSION:THREAD26`：EN "A group of Saboteurs has arrived at this position. Guide them safely through the woods." / ZH "一队破坏者已经到达了这里， 你要让他们安全地穿过丛林。"
+  - `[01000119]` **[OTHER]/Saboteurs 1 - Location** — 条件: Elapsed time(0,24)
+    - CSF `MISSION:THREAD27`：EN "Their destination has just been revealed on the battlefield. Secure a path for them.
+" / ZH "他们的目的地已经在战场上被揭示出来了， 为他们开辟一条道路。"
+    - CSF `MISSION:THREAD31`：EN "The base where Yunru is hiding is heavily defended with Hammers so you'll need them." / ZH "云茹控制的基地被地锤装置严密地防守着， 所以你会需要这些破坏者。"
+  - `[01000121]` **[OTHER]/Saboteurs 2 - Soon** — 条件: Elapsed time(0,120)
+    - CSF `MISSION:THREAD28`：EN "Comrade, another team of Saboteurs will arrive at this position shortly. Secure the path." / ZH "同志， 另一队破坏者很快会到达这个位置， 你要为他们开辟道路。"
+    - CSF `MISSION:THREAD29`：EN "More Saboteur reinforcements arriving in:" / ZH "距离更多的破坏者增援到达的时间："
+  - `[01000123]` **[OTHER]/Saboteurs 2 - Arrival** — 条件: Elapsed time(0,300)；部队: Saboteurs 2[4xSBTR]
+    - CSF `MISSION:THREAD30`：EN "The other Saboteur team has arrived. Keep them safe from enemy fire." / ZH "另一队破坏者已经到达， 你要保护他们免受敌军的攻击。"
+  - `[01000127]` **[OTHER]/Escape Knight** — 条件: Repeating elapsed / Ares timer(0,180) + Owned by house (Ares)(2,1,KNIGHT)；部队: Knight Escape[1xKNIGHT]
+  - `[01000164]` **[OTHER]/Introduce Arsonist** — 条件: Elapsed time(0,15) + Building exists(0,31) + Building exists(0,39)
+    - CSF `MISSION:THREAD38`：EN "Use the Arsonist to sneak into the enemy base and set their buildings on fire." / ZH "使用纵火狂来渗入敌军基地， 并点燃他们的建筑。"
+  - `[01000180]` **[OTHER]/Iron Activity** — 条件: Elapsed time(0,200)
+    - CSF `MISSION:THREAD40`：EN "We're getting readings of unusual Iron Curtain activity inside the enemy fortress base." / ZH "我们在云茹的要塞基地侦测到了不同寻常的铁幕活动。"
+  - `[01000308]` **[OTHER]/Introduce Flame Tower** — 条件: Elapsed time(0,30) + Building exists(0,39)
+    - CSF `MISSION:THREAD45`：EN "You can also use Motor Ambush and deploy Flame Towers for sudden attacks." / ZH "你可以使用火炮机车突袭和烈焰炮塔来发动突然袭击。"
+  - `[01000326]` **[OTHER]/Introduce Nuke again** — 条件: Elapsed time(0,1) + Building exists(0,29) + Building exists(0,39)
+    - CSF `MISSION:THREAD47`：EN "You have been granted access to the Tactical Nuke once again, to fight fire with fire." / ZH "你再次被授权使用战术核弹发射井， 以火治火。"
+  - `[01000360]` **[OTHER]/Escape Sentinel** — 条件: Repeating elapsed / Ares timer(0,240) + Owned by house (Ares)(2,1,SENT)；部队: Sentinel Escape[1xSENT]
+  - `[01000364]` **[OTHER]/Escape MCV 2** — 条件: Build specific building(0,5000000)；部队: MCV Escape[1xSMCV]；关联对象: CADFLY(Neutral House@12,111)
+  - `[01000408]` **[OTHER]/Infiltrated** — `[CoreDestroyed]`；条件: Entered by(0,4)；关联对象: CAHSE01(Neutral House@43,120)
+  - `[01000434]` **[OTHER]/Fake Centurion Loop Enable 2** — 条件: Elapsed time(0,65)；部队: MDUMMY1[1xMDUMMY1]
+- **特殊配置/客串单位与地标**：`YUNRU`(云茹, Chinese House, ×1)；`GBEAR`(灰熊, Neutral House, ×58)；`NACNST`(苏联建造场, Chinese House, ×1, 绑定:[OTHER]/Escape MCV)；`NAHAND`(苏联兵营, Chinese House, ×2, 绑定:[OTHER]/Chinese Sell)；`YACNST`(厄普西隆建造场, PsiCorps House, ×1, 绑定:[EMCV]/Epsilon MCV Gives Up 1)；`YACNST`(厄普西隆建造场, Headquaters House, ×1, 绑定:[EMCV]/Epsilon MCV Gives Up 2)；`NAWEAP`(苏联战争工厂, Chinese House, ×2, 绑定:[OTHER]/Chinese Sell)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[AI]/PC2 on)；`GACNST`(盟军建造场, Neutral House, ×1, 绑定:[AI]/HQ2 on)
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `DUMMYDUMMY`, `GACNST`, `GOTTER`, `LIBRA`, `MDUMMY1`, `MORALES`, `NAHAND`, `NANANA`, `SENGINEER`, `YABRCK`, `YUNRU`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：在穿行“惧之路”突破云茹铁幕防线时，一名工兵/侦察兵悄然摸进河畔一栋不起眼的民居(CAHSE01)截获了敌军内部巡防暗语。
+
+### 36. COOP-S12 — 沉醉（Intoxicated）
+- **章节文件**：`chapters/02_soviet/36_COOP-S12.md` | **分类**：`CoOp` | **地图**：`coop_stoxic.map`（`MapsMO\Cooperative\coop_stoxic.map`）
+- **统计**：触发器 150 个 | 主彩蛋触发器 15 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 摧毁后方峭壁墙角两处中立篝火堆(CAMSC14 @125,121 与 @144,121)触发[EGG] Left & Right，各获医疗箱与火力/装甲箱；2) 地图轨道沿线有5处[EGGS?] Train触发点刷出狂兽人(KAOS2)。
+- **地图编辑器精确触发点**：
+  - `[01000314]` **[EGGS?] Train 15** — 条件: Entered by(0,-1)；部队: Train 'Eggs'[1xKAOS2]
+  - `[01000316]` **[EGGS?] Train 122** — 条件: Entered by(0,-1)；部队: Train 'Eggs'[1xKAOS2]
+  - `[01000318]` **[EGGS?] Train 14** — 条件: Entered by(0,-1)；部队: Train 'Eggs'[1xKAOS2]
+  - `[01000320]` **[EGGS?] Train 123** — 条件: Entered by(0,-1)；部队: Train 'Eggs'[1xKAOS2]
+  - `[01000322]` **[EGGS?] Train 121** — 条件: Entered by(0,-1)；部队: Train 'Eggs'[1xKAOS2]
+  - `[01000387]` **[OTHER] Careful** — 条件: Elapsed time(0,20)
+    - CSF `MISSION:SDUO:CAREFUL`：EN "KRUKOV: "If we destroy the Cloning Vats, Yuri's troops might chase us down."" / ZH "库可夫： “如果我们摧毁了克隆缸， 尤里的怪物们可能会追击我们。”"
+    - CSF `MISSION:SDUO:CAREFUL2`：EN "REZNOV: "We should eliminate as many of them as possible before we proceed."" / ZH "雷泽诺夫： “那或许我们应该在此之前消灭尽可能多的敌人。”"
+  - `[01000389]` **[OTHER] Bio Tank** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,YABIO1) + Tech/Unit destroyed/gone (Ares)(2,0,YABIO2)
+    - CSF `mission:sduo:biotank1`：EN "REZNOV: "These cylinders look like what Morales said he's seen in Rio."" / ZH "雷泽诺夫： “这些罐子看起来就像莫拉莱斯同志在里约见到的一样。”"
+    - CSF `mission:sduo:biotank2`：EN "KRUKOV: "These are all empty. He said they put a female soldier inside."" / ZH "库可夫： “不过这些是空的， 莫拉莱斯说他们在罐子里装了一名女性士兵。”"
+  - `[01000407]` **[OTHER] Leaker** — 条件: Destroyed by anything(0,0)
+    - CSF `MISSION:SDUO:LEAKER`：EN "REZNOV: "These things.. they're leaking all kinds of toxins."" / ZH "雷泽诺夫： “这些东西... 流的到处都是... 好像还在释放各种毒气... ”"
+  - `[01000409]` **[EGG] Left** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Heal Base@GY, Firepower Upgrade@GW；关联对象: CAMSC14(Neutral@125,121)
+  - `[01000411]` **[EGG] Right** — `[CoreDestroyed]`；条件: All attached destroyed(0,0)；箱子: Heal Base@GZ, Armor Upgrade@GX；关联对象: CAMSC14(Neutral@144,121)
+  - `[01000413]` **[OTHER] Broomer 2** — 条件: Any event(0,0)
+    - CSF `MISSION:SDUO:BROOMER`：EN "REZNOV: "These Brutes are mutated to a whole other level!"" / ZH "雷泽诺夫： “这些狂兽人已经突变的不成人样了 ！”"
+  - `[RPCOOP012]` **[OTHER]/MCV kill Player 1** — 条件: Elapsed time(0,1)；部队: P1 MCV Kill[1xSMCV]
+  - `[RPCOOP014]` **[OTHER]/MCV kill Player 2** — 条件: Elapsed time(0,1)；部队: P2 MCV Kill[1xSMCV]
+  - `[RPCOOP016]` **[OTHER]/MCV kill Player 3** — 条件: Elapsed time(0,1)；部队: P3 MCV Kill[1xPCV]
+  - `[RPCOOP018]` **[OTHER]/MCV kill Player 4** — 条件: Elapsed time(0,1)；部队: P4 MCV Kill[1xPCV]
+- **特殊配置/客串单位与地标**：`CAMORR06`(里克酒馆, Neutral, ×1)；`NACLON`(克隆缸, Neutral, ×1, 绑定:[CHANGE]/To Player 3)；`CAMSC14`(火堆, Neutral, ×1, 绑定:[EGG] Left)；`CAMSC14`(火堆, Neutral, ×1, 绑定:[EGG] Right)
+- **局部规则覆写（Notable Overrides）**：`CAMSC14`, `KAOS2`, `KRUKOV`, `MUMY`, `NACLON`, `PCV`, `REZNOV`, `SMCV`, `SSUBCAR`, `STEAM`, `SuperSniper`
+- **小说可用文学化切入点（Canon-Safe Hook）**：“沉醉”毒气战场中，雷泽诺夫与库可夫联手端掉敌军后方悬崖下的两处篝火哨位，截获抗毒医疗箱与防化装甲；铁路隧道沿线还不断冲出被迷幻毒素彻底异化的狂暴试验体。
+
+### 37. SMELT — 熔毁（Meltdown）
+- **章节文件**：`chapters/02_soviet/37_SMELT.md` | **分类**：`Act2` | **地图**：`SMELT.MAP`（`expandmo97.mix`）
+- **统计**：触发器 87 个 | 主彩蛋触发器 18 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 占领右侧秘密护盾指挥中心([EGG]/Forced Shield)得资金箱；2) 占领右上角形状酷似咖啡杯的旧矿石精炼厂/矿仓触发[EGG]/Coffee Break（mission:melt47：“同志，现在可不是让你放松喝‘重制牌’咖啡的时候！我们得加紧行动！”），致敬RA1重制版，得资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000040]` **[OTHER]/Overcharge** — 条件: Elapsed time(0,210)
+    - CSF `MISSION:MELT10`：EN "Use the Overcharge on Volkov to increase his firepower for a short period of time." / ZH "磁能过载可以让沃尔科夫在一小段时间内获得火力提升。"
+  - `[01000042]` **[OTHER]/About Outpost** — 条件: Elapsed time(0,80)
+    - CSF `MISSION:MELT11`：EN "We've managed to take control over this small outpost but it won't last long here." / ZH "我们成功控制了这座小型前哨站， 但这里无法坚持太久。"
+    - CSF `MISSION:MELT12`：EN "Make the best use of resources to assemble a support team for Volkov and Chitzkoi." / ZH "你需要明智地使用资源， 集结一支部队来增援沃尔科夫和契特卡伊。"
+  - `[01000048]` **[OTHER]/Volkov Falls** — 条件: Elapsed time(0,60) + Tech/Unit destroyed/gone (Ares)(2,1,VOLKOV)
+    - CSF `MISSION:MELT15`：EN "Volkov has been disabled. You'll have to finish the mission without him." / ZH "沃尔科夫倒下了， 你得在没有他的情况下完成任务。"
+  - `[01000076]` **[OTHER]/About DUNEs** — 条件: Elapsed time(0,150)
+    - CSF `MISSION:MELT23`：EN "HINT - Use Drakuvs to capture Yuri's troops and imprison them at Field Bureau." / ZH "提示 - 用德拉库夫机动监狱去俘虏尤里的步兵， 并把他们监禁到战地"
+    - CSF `MISSION:MELT24`：EN "You will acquire new technology that might prove useful during this operation." / ZH "情报局中。 这样你就可以获得可能对这次行动有利的新科技。"
+  - `[01000078]` **[OTHER]/Cyborgs Timer 3** — 条件: Elapsed time(0,0)
+    - CSF `MISSION:MELT32`：EN "Additional Cyborgs arriving in:" / ZH "距离额外的半机械人到达时间："
+  - `[01000083]` **[OTHER]/Capture Other Buildings 1** — 条件: Elapsed time(0,270)
+    - CSF `MISSION:MELT25`：EN "Gather a group of Engineers and be ready to raid and capture Epsilon factories." / ZH "集结一队工程师， 并准备用他们来占领厄普西隆的工厂。"
+    - CSF `MISSION:MELT26`：EN "Yuri's forces will definitely be using the Psychic Dominator to destroy your outposts." / ZH "尤里的部队一定会使用心灵支配仪来摧毁你的前哨站。"
+  - `[01000088]` **[OTHER]/Capture Other Buildings 2 Iron** — 条件: Elapsed time(0,305) + Tech/Unit exists (Ares)(2,1,NAIRON)
+    - CSF `MISSION:MELT27`：EN "To protect any of your buildings from Yuri's Psychic Dominator attack, you need to" / ZH "如果你想要保护你的建筑免受尤里的心灵支配仪的攻击， 你需要"
+    - CSF `MISSION:MELT28`：EN "reach this Iron Curtain, capture and use it. It won't help in securing the Launchpads." / ZH "占领并使用这座铁幕装置。 然而它并不能帮我们保护火箭发射台。"
+  - `[01000090]` **[OTHER]/Find Infiltrators** — 条件: Elapsed time(0,340)
+    - CSF `MISSION:MELT29`：EN "HINT - Capture the enemy Infiltrators and use them against Yuri's power plants" / ZH "提示 - 俘虏敌军的渗透者， 并用他们来渗透尤里的"
+    - CSF `MISSION:MELT30`：EN "to delay the activation of the next Psychic Dominator strike on your structures." / ZH "发电厂， 以延迟心灵支配仪对你建筑的下一次攻击。"
+  - `[01000175]` **[OTHER]/Reznov Falls** — 条件: Elapsed time(0,10) + Tech/Unit destroyed/gone (Ares)(2,0,REZNOV)
+    - CSF `MISSION:HEARTWORK49`：EN "Reznov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "雷泽诺夫倒下了， 我们会派人送他离开战场。"
+  - `[01000177]` **[OTHER]/Krukov Falls** — 条件: Elapsed time(0,10) + Tech/Unit destroyed/gone (Ares)(2,0,KRUKOV)
+    - CSF `MISSION:HEARTWORK50`：EN "Krukov has fallen. We'll send reinforcements to recover him from the battlefield." / ZH "库可夫倒下了， 我们会派人送他离开战场。"
+  - `[01000199]` **[OTHER]/Second Outpost** — 条件: Entered by(0,3)
+    - CSF `MISSION:MELT40`：EN "We've found another abandoned outpost here. You can recapture it for your own use." / ZH "我们找到了另一座废弃的前哨站， 你可以占领它为己所用。"
+  - `[01000237]` **[OTHER]/Cyborgs Timer 4** — 条件: Elapsed time(0,0)
+    - CSF `MISSION:MELT32`：EN "Additional Cyborgs arriving in:" / ZH "距离额外的半机械人到达时间："
+  - `[01000239]` **[OTHER]/Cyborgs Timer 5** — 条件: Elapsed time(0,0)
+    - CSF `MISSION:MELT32`：EN "Additional Cyborgs arriving in:" / ZH "距离额外的半机械人到达时间："
+  - `[01000241]` **[OTHER]/Irradiation** — 条件: Elapsed time(0,270)
+    - CSF `MISSION:MELT45`：EN "The Chinese have the tech to use Irradiation at shorter intervals, and so do you." / ZH "中国部队拥有缩短放射性装甲冷却时间的技术， 现在你也可以使用它了。"
+  - `[01000243]` **[OTHER]/Smoke Bombs EM** — 条件: Elapsed time(0,380)
+    - CSF `MISSION:MELT46`：EN "Use Confederation's Sandstorms to drop smoke bombs anywhere on the battlefield." / ZH "利用拉丁同盟的烟雾弹空袭在战场上任意地点投放烟雾弹。"
+  - `[01000245]` **[EGG]/Forced Shield** — `[CoreDestroyed]`；条件: Owned by house (Ares)(2,1,GASCEA)；箱子: Money (3000)@DF
+  - `[01000247]` **[EGG]/Coffee Break** — `[CoreDestroyed]`；条件: Entered by(0,3)；箱子: Money (3000)@DG；关联对象: CACAPP(Neutral House@144,14)
+    - CSF `mission:melt47`：EN "This is no time for a remastered coffee break, Comrade. You need to make haste!" / ZH "同志， 现在可不是让你放松喝 “重制牌” 咖啡的时候 ！ 我们得加紧行动 ！"
+  - `[01000249]` **[OTHER]/Nuclear Path** — 条件: Elapsed time(0,330)；关联对象: CACHIN(Neutral House@100,239)
+    - CSF `MISSION:MELT48`：EN "Nuclear Path temporarily boosts tank firepower and speed in exchange for their armor." / ZH "核能奔涌会以载具的装甲为牺牲代价的同时暂时增强它们的火力和速度。"
+- **特殊配置/客串单位与地标**：`GBEAR`(灰熊, Neutral House, ×9)；`YURIPR`(心灵精英, PsiCorps House, ×12, 绑定:[EASY]/Destroy)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[HARD]/Give Tech Buildings to Yuri)
+- **局部规则覆写（Notable Overrides）**：`CAPOWR`, `CHITZ`, `GIGA`, `GOTTER`, `KRUKOV`, `LIBRA`, `REZNOV`, `VOLKOV`, `VolkovBolt`, `VolkovBoltE`, `VolkovBomb`, `VolkovBombE`, `VolkovBombWH`, `YACNST`, `YAGRND2` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：在核熔毁倒计时与雷泽诺夫、库可夫火线支援的窒息氛围中，先遣兵冲进右上角一座形似巨型咖啡杯的旧工业储罐时，库可夫还不忘冷幽默一句“现在可不是喝咖啡歇脚的时候”，迅速清点物资奔赴反应堆。
+
+### 38. SEARTH — 地出（Earthrise）
+- **章节文件**：`chapters/02_soviet/38_SEARTH.md` | **分类**：`Act2` | **地图**：`SEARTH.MAP`（`expandmo97.mix`）
+- **统计**：触发器 129 个 | 主彩蛋触发器 34 个（`CoreDestroyed` ×2）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 900秒后从尤里月球总部现身一名使用熟悉苏联语音样本的重装敌人——太空特种兵(CBRIS，即疑似被改造成生化机械体的**鲍里斯**复活彩蛋！MISSION:EARTHRISE44-50：“我们在月球通讯中截获了在数据库中有匹配记录的声音样本……分析其躯体与科技”）；2) 触发3条[OTHER]/Fake News触发[OTHER]/Fake Supreme；3) 摧毁美军月球着陆器与美国国旗触发[OTHER]/Fake Landing得火力箱。
+- **地图编辑器精确触发点**：
+  - `[01000082]` **[OTHER]/These Barrels are Dumbs** — 条件: Destroyed by anything(0,0)；关联对象: CAMISC02B(Neutral House@117,183), CAMISC02B(Neutral House@117,184), CAMISC02B(Neutral House@119,183), CAMISC02B(Neutral House@115,180), CAMISC01B(Neutral House@117,182)
+    - CSF `MISSION:EARTHRISE25`：EN "Barrels aren't as explosive here. We should consider this a good fortune." / ZH "在月球上油桶不会再发生剧烈爆炸了， 也许我们应该庆幸这是一件好事。"
+  - `[01000084]` **[OTHER]/Engineer in suit (select)** — 条件: Elapsed time(0,20) + Selected by player(0,0)；关联对象: SENGINEER(USSR House@92,187), SENGINEER(USSR House@94,185)
+    - CSF `MISSION:EARTHRISE05`：EN "The Engineers require additional space training to help you on this battlefield." / ZH "工程师需要额外的太空训练才能在这个战场上协助你。"
+    - CSF `MISSION:EARTHRISE06`：EN "Their price is higher, so you need to manage your limited resources wisely." / ZH "他们的价格更高， 所以你需要明智地使用你有限的资源。"
+  - `[01000086]` **[OTHER]/Engineer in suit (train)** — 条件: Elapsed time(0,21) + Build specific infantry type(0,15)
+    - CSF `MISSION:EARTHRISE05`：EN "The Engineers require additional space training to help you on this battlefield." / ZH "工程师需要额外的太空训练才能在这个战场上协助你。"
+    - CSF `MISSION:EARTHRISE06`：EN "Their price is higher, so you need to manage your limited resources wisely." / ZH "他们的价格更高， 所以你需要明智地使用你有限的资源。"
+  - `[01000098]` **[OTHER]/Gravity Field Hint** — 条件: Entered by(0,3)
+    - CSF `MISSION:EARTHRISE11`：EN "There are plenty of weird gravity anomalies in this area. Better be careful." / ZH "这片区域的重力似乎有些反常， 最好小心一些。"
+  - `[01000100]` **[OTHER]/Chitzkoi Dead** — 条件: Elapsed time(0,15) + Destroyed by anything (all)(0,0)；关联对象: CHITZ(USSR House@93,184)
+    - CSF `MISSION:EARTHRISE12`：EN "The first Dog on the Moon is down. We'll use Yuri's tech to restore it later." / ZH "第一只登上月球的狗倒下了， 我们之后会利用尤里基地里的技术重建他。"
+  - `[01000102]` **[OTHER]/Scud Message** — 条件: Tech/Unit exists (Ares)(2,1,V3)
+    - CSF `MISSION:EARTHRISE13`：EN "Because of low gravity, the Scud rockets travel faster and at greater ranges." / ZH "由于月球缺少重力， 飞毛腿导弹能够飞行得更快更远。"
+  - `[01000104]` **[OTHER]/Magnetic Beams 1 Warn** — 条件: Elapsed time(0,180) + Tech/Unit exists (Ares)(2,1,MAGNET)
+    - CSF `MISSION:EARTHRISE14`：EN "WARNING - Avoid Magnetic Beams. They will slow or even trap your forces." / ZH "警告 - 敌军正在使用磁力射线来减速我们的部队 ！ 避开它们 ！"
+  - `[01000117]` **[OTHER]/Volkov Dead** — 条件: Elapsed time(0,15) + Destroyed by anything (all)(0,0)；关联对象: VOLKOV(USSR House@91,186)
+    - CSF `MISSION:EARTHRISE15`：EN "Volkov has fallen! We shall try to recover his body as soon as possible." / ZH "沃尔科夫倒下了 ！ 我们会试图尽快地修复他。"
+  - `[01000119]` **[OTHER]/Volkov Rebuild Option** — 条件: Elapsed time(0,120) + Building exists(0,31) + Building exists(0,38)
+    - CSF `MISSION:EARTHRISE16`：EN "We have enough equipment and parts for an emergency Volkov restore." / ZH "我们有足够的设备和部件来完成一次沃尔科夫的紧急修复。"
+    - CSF `MISSION:EARTHRISE17`：EN "However, the price for getting him ready for this battle again will be high." / ZH "然而， 让他重新准备就绪并回到这场战斗所消耗的资金会很多。"
+  - `[01000125]` **[OTHER]/Volkov Dead Again** — 条件: Elapsed time(0,5) + Tech/Unit destroyed/gone (Ares)(2,0,VOLKOV)
+    - CSF `MISSION:EARTHRISE18`：EN "We're unable to restore Volkov again. We're gonna need Yuri's tech for it." / ZH "我们无法再次修复沃尔科夫了， 我们之后得需要尤里基地里的设备才能开展工作。"
+  - `[01000162]` **[OTHER]/Cosmonauts 2** — 条件: Elapsed time(0,5) + Building exists(0,31)
+    - CSF `MISSION:EARTHRISE23`：EN "Thanks to Yuri's technology we've captured in Sweden, you will now be able" / ZH "多亏我们在瑞典占领了尤里的设施并获取了他的技术， 你将可以"
+    - CSF `MISSION:EARTHRISE24`：EN "to train Cosmonauts. They fly above obstacles and destroy foes with blasters." / ZH "训练月球飞行兵。 他们可以飞越障碍物， 并使用激光枪来摧毁敌人。"
+  - `[01000177]` **[OTHER]/Magnetic Beams 2 Hint** — 条件: Elapsed time(0,30) + Tech/Unit exists (Ares)(2,1,YACOMD)
+    - CSF `MISSION:EARTHRISE27`：EN "HINT - Destroy the Epsilon Command Center to disable all Magnetic Beams." / ZH "提示 - 如果你摧毁了厄普西隆指挥中心， 所有磁力射线都会消失。"
+  - `[01000179]` **[OTHER]/Magnetic Beams 3 Gone** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,YACOMD) + Elapsed time(0,10)
+    - CSF `MISSION:EARTHRISE28`：EN "The Command Center is down. All of the Magnetic Beams have disappeared!" / ZH "指挥中心被摧毁了， 所有磁力射线都已经消失了 ！"
+  - `[01000212]` **[BORIS]/1.First Mention and Spawn (900)** — 条件: Elapsed time(0,900)；部队: Space Commando[1xCBRIS]
+    - CSF `MISSION:EARTHRISE44`：EN "We are picking unusual voice patterns in the Epsilon transmissions here." / ZH "我们在月球上的厄普西隆通讯中截获到了不寻常的声音样本。"
+    - CSF `MISSION:EARTHRISE45`：EN "What's weird is that one of its voice patterns has a match in our database." / ZH "离奇的是， 这个声音样本在我们的数据库中似乎有匹配的记录。"
+  - `[01000216]` **[OTHER]/Low On Money** — 条件: Credits check(0,50000) + Tech/Unit exists (Ares)(2,2,YAROCK)
+    - CSF `MISSION:EARTHRISE33`：EN "We're running out of resources. If all Epsilon Rockets have the same equipment," / ZH "我们的资金消耗得很快。 如果厄普西隆的空降舱与地球上的"
+    - CSF `MISSION:EARTHRISE34`：EN "then there should be some emergency supplies hidden onboard. Capture them." / ZH "有着相同的设备， 那它们应该藏有一些应急的补给。 占领它们。"
+  - `[01000270]` **[OTHER]/Show Centurion 2** — 条件: Building exists(0,38) + Building exists(0,33) + Elapsed time(0,10)
+    - CSF `MISSION:EARTHRISE29`：EN "Comrade, we've completed the plans of the Chinese Centurion Siege Crawler." / ZH "同志， 我们终于完成了中国的百夫长攻城机甲计划。"
+    - CSF `MISSION:EARTHRISE30`：EN "What Yunru lost in the battle, you will now use to destroy Yuri's space base." / ZH "这是云茹在战斗中留下来的 “遗产”， 你可以用它来摧毁厄普西隆的月球指挥基地。"
+  - `[01000272]` **[OTHER]/Centurion Built** — 条件: Build specific unit type(0,52)
+    - CSF `MISSION:EARTHRISE31`：EN "The Centurion project we've acquired from the Shanghai base is now a reality." / ZH "干得好， 我们从上海基地获得的百夫长计划现在成为现实了。"
+    - CSF `MISSION:EARTHRISE32`：EN "Send up to 3 soldiers inside the Siege Crawler to increase its combat potential." / ZH "派三名士兵进入攻城机甲以增强它的火力和作战潜能。"
+  - `[01000274]` **[OTHER]/Fake News 1** — 条件: Entered by(0,3)；关联对象: YAPSIS(PsiCorps House@27,124)
+    - CSF `MISSION:EARTHRISE51`：EN "We've found new intel. As suspected, Yuri has established his new HQ in Moscow." / ZH "我们已经收集到了新的情报。 正如我们猜测的一样， 尤里在莫斯科建立了新总部。"
+  - `[01000277]` **[OTHER]/No Airforce** — 条件: Elapsed time(0,360)
+    - CSF `MISSION:EARTHRISE38`：EN "Yuri's aircraft were designed with the intention to make them work on the Moon." / ZH "尤里的飞行器本来就被设计为能够在月球上行动。"
+    - CSF `MISSION:EARTHRISE39`：EN "Without the Wolfhounds and Kirovs we must compensate with our heavy tanks!" / ZH "我们没有猎狼犬直升机和基洛夫飞艇， 我们必须用更多的重型坦克来补回这一差距 ！"
+  - `[01000319]` **[BORIS]/2.Second Message** — 条件: Elapsed time(0,60) + Tech/Unit exists (Ares)(2,1,CBRIS)
+    - CSF `MISSION:EARTHRISE46`：EN "Comrade, a heavily armed soldier has just emerged from Yuri's space base!" / ZH "同志， 一个全副武装的超重型士兵从尤里的月球总部现身了 ！"
+    - CSF `MISSION:EARTHRISE47`：EN "It's the soldier with a familiar voice pattern, but now it's gone silent. Beware!" / ZH "他就是那个使用相似声音样本的士兵， 但现在通信已经停止了。 当心了 ！"
+  - *（其余 14 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`VOLKOV`(沃尔科夫, USSR House, ×1, 绑定:[OTHER]/Volkov Dead)；`CHITZ`(契特卡伊, USSR House, ×1, 绑定:[OTHER]/Chitzkoi Dead)；`NACLON`(克隆缸, Neutral House, ×1, 绑定:[EM]/One More Vat)；`NACLON`(克隆缸, PsiCorps House, ×2, 绑定:[EM]/Sell)
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `CBRIS`, `CHITZ`, `CrateRules`, `GOTTER`, `General`, `LIBRA`, `MAMM`, `NACLON`, `NACNST`, `NAHAND`, `NASPOT`, `NAWEAP`, `UNDER`, `VOLKOV` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：全作最震撼的剧情级暗线彩蛋！月面决战中，厄普西隆基地走出一具穿着密封宇航外骨骼、手持激光武器的重装“太空特种兵”(CBRIS)，无线电竟截获了与在纽约牺牲的英雄“鲍里斯”完全匹配的声纹片段！击倒他后“分析其遗体与科技”的冰冷战报，以及顺手推倒阿波罗月球着陆器与星条旗、截获补给舱的细节，将悲壮与历史厚重感拉满。
+
+### 39. SDAWN — 破晓者（Dawnbreaker）
+- **章节文件**：`chapters/02_soviet/39_SDAWN.md` | **分类**：`SpecOps` | **地图**：`SDAWN.MAP`（`expandmo97.mix`）
+- **统计**：触发器 306 个 | 主彩蛋触发器 3 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 击杀农场旁2头特定奶牛(COW)触发1-Crates Cows得2个老兵箱；2) 派单位进驻农场建筑触发1-Crates Farm2得装甲与2资金箱；3) 摧毁特定战争工厂触发1-Crates WarFac得3升级箱；另有3辆老式猛犸(MAMU)与2辆老式自爆卡车(OTRK)。
+- **地图编辑器精确触发点**：
+  - `[01000000]` **1-Crates Cows** — `[CoreDestroyed]`；条件: Count <= / Destroyed (Ares)(2,1,COW)；箱子: Veterancy Upgrade@TR, Veterancy Upgrade@TS
+  - `[01000004]` **1-Crates Farm2** — `[CoreDestroyed]`；条件: Entered by(0,3)；箱子: Armor Upgrade@KY, Money (3000)@KZ, Money (3000)@LA；关联对象: CAFARM01(Special House@153,176)
+  - `[01000452]` **1-Crates WarFac** — `[CoreDestroyed]`；条件: Destroyed by anything(0,2)；箱子: Speed Upgrade@FF, Firepower Upgrade@FG, Armor Upgrade@FH；关联对象: NAFACT(Neutral House@152,304)
+- **特殊配置/客串单位与地标**：`COW`(奶牛, Special House, ×15)；`GBEAR`(灰熊, Special House, ×10)；`COW`(奶牛, ScorpionCell House, ×2)；`DEER`(鹿, Special House, ×10)；`MAMU`(猛犸坦克, Control_RU House, ×1)；`MAMU`(猛犸坦克, Special House, ×3, 绑定:0-Kill Driver)；`OTRK`(自爆卡车, Special House, ×2, 绑定:0-Kill Driver)；`CAOILD`(科技钻油井, Control_RU House, ×2, 绑定:3-Start3 Change 'LC' to RU)；`YACNST`(厄普西隆建造场, Special House, ×1, 绑定:4-2-Start1)；`NACLON`(克隆缸, PsiCorps1 House, ×2, 绑定:0-Easy Sell)；`NACLON`(克隆缸, PsiCorps2 House, ×2, 绑定:0-Easy Sell)；`CAAIRP`(科技机场, Special House, ×1, 绑定:2-Airborne Spawner PC EMH)
+- **局部规则覆写（Notable Overrides）**：`CAAIRP`, `CAKANE01`, `CHITZ`, `DisruptorSpecial`, `EliteReservesSpecial`, `GenericPrerequisites`, `LIBRA`, `MAMM`, `NukeSpecial`, `PsychicDominatorSpecial`, `VOLKOV`, `YAGRND2`, `YURI`, `YURIPR`
+- **小说可用文学化切入点（Canon-Safe Hook）**：非洲破晓突袭战中，天蝎组织与反抗武装在废弃农场掩护下藏匿了大批旧战争时期的猛犸坦克与自爆卡车；苏军部队控制农场后，迅速收缴了仓库里的装甲与资金储备。
+
+### 40. SFATAL — 致命冲击（Fatal Impact）
+- **章节文件**：`chapters/02_soviet/40_SFATAL.md` | **分类**：`Act2` | **地图**：`SFATAL.MAP`（`expandmo97.mix`）
+- **统计**：触发器 722 个 | 主彩蛋触发器 133 个（`CoreDestroyed` ×9）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 毁天灭地级超大隐藏迷你副本《斯拉夫超人历险记》([EsA] / "Slav Supermen's Adventure")：沃尔科夫(SVOLKOV)、雷泽诺夫(XREZNOV)、库可夫(XKRUKOV)三人进入神秘“437号区域”解谜（连线建筑、掷骰子、战车再掷、四象限占领、穿越地府与炼狱，“天堂可待”sfatal87）；2) 摧毁树后隐藏的7盏红色信号灯(CAREDL)触发[Egg]Torches奖励4个资金箱。
+- **地图编辑器精确触发点**：
+  - `[01000508]` **[OTHER]Center Spatha IC** — 条件: Elapsed time(0,30)；部队: IC On Spatha[1xNCHFIC]; IC On Spatha[1xNCHFIC]; IC On Spatha[1xNCHFIC]
+  - `[01000821]` **[OTHER]Spatha 12 by Nuking IC** — 条件: Elapsed time(0,5)；部队: Iron Spatha[1xNCHF2]
+    - CSF `NAME:IRONACTIVE`：EN "WARNING - Iron Curtain activated!" / ZH "警报 - 铁幕装置已经启动 ！"
+  - `[01000823]` **[OTHER]Spatha 13 by Nuking IC** — 条件: Elapsed time(0,5)；部队: Iron Spatha[1xNCHF2]
+    - CSF `NAME:IRONACTIVE`：EN "WARNING - Iron Curtain activated!" / ZH "警报 - 铁幕装置已经启动 ！"
+  - `[01000825]` **[OTHER]Spatha 14 by Nuking IC** — 条件: Elapsed time(0,5)；部队: Iron Spatha[1xNCHF2]
+    - CSF `NAME:IRONACTIVE`：EN "WARNING - Iron Curtain activated!" / ZH "警报 - 铁幕装置已经启动 ！"
+  - `[01000965]` **[EsA]Spatha ABCD Destroyed** — 条件: Local is set(0,29) + Local is set(0,30) + Local is set(0,31) + Local is set(0,32)
+  - `[01000969]` **[EsA-2]Looper** — `[CoreDestroyed]`；条件: Elapsed time(0,60) + Local is clear(0,34)；部队: LOOPER[1xLOOPER]; LOOPER[1xLOOPER]
+  - `[01000975]` **[EsA]437 Gout** — `[CoreDestroyed]`；条件: Elapsed time(0,5)；部队: EASTX[1xEASTDRIL,1xEASTX1,1xEASTX2]
+    - CSF `mission:sfatal82`：EN "???: "Look at those Buildings. They might be forming Connections."" / ZH "？？？： “看看这些建筑物吧， 它们之间或许存在着某种联系。”"
+  - `[01000986]` **[EsA-2]1st** — 条件: Entered by(0,3)；关联对象: CAEUR1(Neutral House@225,140)
+  - `[01000988]` **[EsA-2]2nd** — 条件: Entered by(0,3)；关联对象: CAHSE04(Neutral House@225,137)
+  - `[01000990]` **[EsA-2]3rd** — 条件: Entered by(0,3)；关联对象: CAHSE03(Neutral House@225,143)
+  - `[01000992]` **[EsA-2]4th** — 条件: Entered by(0,3)；关联对象: CAFARM06(Neutral House@251,161)
+  - `[01000994]` **[EsA-2]5th** — 条件: Entered by(0,3)；关联对象: CALA14(Neutral House@232,151)
+  - `[01000996]` **[EsA-2]6th** — 条件: Entered by(0,3)；关联对象: CAWASH03(Neutral House@215,133)
+  - `[01000998]` **[EsA-2]7th** — 条件: Entered by(0,3)；关联对象: CANWY24(Neutral House@240,160)
+  - `[01001000]` **[EsA-2]FC** — `[CoreDestroyed]`；条件: Local is set(0,41) + Local is set(0,42) + Local is set(0,43) + Local is set(0,44) + Local is set(0,45) + Local is set(0,46) + Local is set(0,47) + Local is clear(0,34)
+    - CSF `mission:sfatal83`：EN "???: "Try to figure things out in this Area. My Time is running out."" / ZH "？？？： “你需要在这个区域中获得答案。 我的 ‘时间’ 所剩不多了。”"
+  - `[01001002]` **[EsA-3]Disable // Ares3.0** — 条件: Count <= / Destroyed (Ares)(2,8,CAURB03)
+  - `[01001004]` **[EsA-3]FC** — `[CoreDestroyed]`；条件: Local is set(0,59) + Local is clear(0,34) + Local is set(0,60) + Local is set(0,61)
+    - CSF `mission:sfatal84`：EN "???: "Let us roll a Dice! Hm.. Which number? Find it in the Area!"" / ZH "？？？： “咱们玩玩色子吧 ！ 嗯... 哪个数字来着？ 在这个区域中找到它 ！”"
+  - `[01001006]` **[EsA-4]Disable // Ares3.0** — 条件: Count <= / Destroyed (Ares)(2,7,CABUBB02)
+  - `[01001008]` **[EsA-4]FC** — `[CoreDestroyed]`；条件: Local is set(0,62) + Local is clear(0,34) + Local is set(0,63) + Local is set(0,64) + Local is set(0,65)
+    - CSF `mission:sfatal85`：EN "???: "Excellent! Roll it again, with an Armor! In a different place."" / ZH "？？？： “好极了 ！ 再掷一遍， 这一次需要用上你的战车， 投掷点好像藏在另一个地方。”"
+  - `[01001010]` **[EsA-5]Disable** — 条件: Entered by(0,3)
+  - *（其余 113 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps House, ×2, 绑定:[Vehicle-Kill] On Normal)；`COW`(奶牛, Neutral House, ×2)；`DEER`(鹿, Neutral House, ×1)；`GBEAR`(灰熊, Neutral House, ×1)；`YURIPR`(心灵精英, PsiCorps House, ×10, 绑定:[OTHER]Easy Kill)；`FBOAT`(渔船, Neutral House, ×2)；`CASTAT02`(雕塑, Neutral House, ×1, 绑定:[EsA-5]Main Destroyed)；`CAPOWR`(科技发电厂, Neutral House, ×1, 绑定:[OTHER]Disable Epsilon Reinforcements)；`CAMSC13`(废弃的猛犸坦克, MAMM House, ×1, 绑定:[EsA-6]East 2 Enters)
+- **局部规则覆写（Notable Overrides）**：`ASSN`, `AudioVisual`, `BuildingTypes`, `CAEASTERE`, `CAMSC13`, `CAPOWR`, `CASTAT02`, `CAVOLKER`, `CHITZ`, `CTECHM`, `ConfusionField`, `Controller`, `DREZNOV`, `DRIL`, `DRILXX` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：可将[Egg]Torches写为夜袭信号清理（7盏树后红色警示灯被狙击组逐一熄灭，避免暴露突击路径）；至于极度超现实的[EsA]隐藏解谜副本，则可作为战地传闻或三人组穿越黑夜雷暴隧道/地下秘密设施437区的紧凑支线意象（“渡过地府与炼狱，前方唯有黎明”），严守正史写实基调而不出现“掷骰子”等破壁字眼。
+
+### 41. SARMS — 战火兄弟连（Brothers in Arms）
+- **章节文件**：`chapters/02_soviet/41_SARMS.md` | **分类**：`SpecOps` | **地图**：`SARMS.MAP`（`expandmo97.mix`）
+- **统计**：触发器 514 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×0）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：在地图4个随机点位之一找到1名本地资深技师(CTECH)，派其修复起始点附近1辆十年前遗留的天启原型坦克(MAMU，旧译石魔像，MISSION:Stalingrad52/53：“这座基地里居然还有十多年前未投入使用的天启原型车，需要技术高超的本地技师才能重启”)。
+- **地图编辑器精确触发点**：
+  - `[01000028]` **3-Mammoth Get** — 条件: Entered by(0,3)；关联对象: MAMU(Special House@50,126)
+    - CSF `MISSION:Stalingrad52`：EN "It appears this base still had an unused Apocalypse prototype from over 10 years ago." / ZH "看起来这座基地里还有一台十年多未曾使用过的天启坦克原型机..."
+    - CSF `MISSION:Stalingrad53`：EN "It would require a very skilled local Technician to bring it back to an operational state." / ZH "我们需要一名技术精湛的技师来使它投入战斗。"
+- **特殊配置/客串单位与地标**：`YURIPR`(心灵精英, PsiCorps1 House, ×4, 绑定:0-Easy-Kill)；`YURIPR`(心灵精英, PsiCorps2 House, ×4, 绑定:0-Easy-Kill)；`YURIPR`(心灵精英, Headquaters House, ×1, 绑定:0-Easy-Kill)；`CRUISE`(游轮, Neutral House, ×1)；`MAMU`(猛犸坦克, Special House, ×1, 绑定:3-Mammoth Get)；`DOLY`(摄影车, Neutral House, ×2)；`ROLLER`(蒸汽压路机, Neutral House, ×2)；`FBOAT`(渔船, Neutral House, ×1)；`NACLON`(克隆缸, PsiCorps House, ×2, 绑定:2-5-Sell Cloning Vat Russia)；`YACNST`(厄普西隆建造场, Neutral House, ×1, 绑定:0-EP MCV-PC1)；`YACNST`(厄普西隆建造场, PsiCorps House, ×1, 绑定:0-EP MCV-PC)；`YACNST`(厄普西隆建造场, Special House, ×1, 绑定:0-EP MCV-PC2)
+- **局部规则覆写（Notable Overrides）**：`AIMORA`, `ASSN`, `CARV`, `CHITZ`, `FTRK`, `GOTTER`, `KAMAZ`, `KRUKOV`, `KrukovRadBeamWH`, `LIBRA`, `MAMU`, `MDUMMY1`, `MORALES`, `NACNST`, `NAFISTB` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：最贴合正史的温情工业彩蛋！在《战火兄弟连》斯大林格勒反攻前夕，两位上校找到了一名在废墟车间坚守多年的老技师，亲手重启了一辆十年前“原型”时期封存的早期天启试验重坦，让老兵的钢铁意志再次轰鸣开赴前线。
+
+### 42. SHAND — 死神之手（Death's Hand）
+- **章节文件**：`chapters/02_soviet/42_SHAND.md` | **分类**：`Act2` | **地图**：`SHAND.MAP`（`expandmo97.mix`）
+- **统计**：触发器 1397 个 | 主彩蛋触发器 29 个（`CoreDestroyed` ×3）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：1) 占领两座高级雷达站夺取被偷走的佩龙旗舰([PERUN]Change to Player, shand86)；2) 修复鲍里斯雕像获3合1大礼包([OTHER]Boris Statue Repaired Reward)；3) 控制3座破损雕像(CASTAT01/02/03)召唤CATIKI07([EGG]Capture)；4) 无MCV/建造场条件下达成的超级隐藏援助([Easter]All Factor Completed)：神秘人(SAMA)乘钻地车(DRIL)现身关闭左右两只埃列什基伽勒之手(DHANDL/DHANDR)！
+- **地图编辑器精确触发点**：
+  - `[01000554]` **[PERUN]Perun Warning** — 条件: Elapsed time(0,635)
+    - CSF `mission:shand17`：EN "Be wary of the Heart Building. There used to be an evacuation tunnel there." / ZH "你要特别留意苏维埃宫， 那里曾经也有一条用于撤离的紧急隧道。"
+  - `[01000783]` **[PERUN]HB Destroyed** — 条件: Tech/Unit destroyed/gone (Ares)(2,0,CAHERT)
+  - `[01000785]` **[PERUN]HB Repair** — 条件: Entered by(0,3)
+  - `[01000787]` **[PERUN]HB SelfD** — 条件: Elapsed time(0,255)；关联对象: CAHERT(PsiCorps House@234,228)
+  - `[01000789]` **[PERUN]Perun Run Out** — 条件: Elapsed time(0,1)；部队: Perun Appears[1xPERUN]
+    - CSF `mission:shand23`：EN "WARNING - Looks like Yuri has completed our unfinished Perun Flagship project!" / ZH "警告 - 当心了 ！ 看来尤里完成了我们未能完成的佩龙旗舰 ！"
+  - `[01000792]` **[PERUN]HB Protected** — 条件: Elapsed time(0,30)
+  - `[01000796]` **[PERUN]Patrol Kremlin** — 部队: Perun Patrol[1xPERUN]
+  - `[01000980]` **[PERUN]ICE Disabled** — 条件: Elapsed time(0,599)
+  - `[01002263]` **[OTHER]Something is wrong!?? (1** — 条件: Elapsed time(0,1500)
+    - CSF `mission:shand68`：EN "Comrade, something's amiss. We just can't quite tell what yet. Be very careful." / ZH "将军同志， 情况有些不对劲， 我们不能确认到底发生了什么。 请务必小心。"
+  - `[01002265]` **[OTHER]Something is wrong!?? (2** — 条件: Elapsed time(0,750)
+    - CSF `mission:shand68`：EN "Comrade, something's amiss. We just can't quite tell what yet. Be very careful." / ZH "将军同志， 情况有些不对劲， 我们不能确认到底发生了什么。 请务必小心。"
+  - `[01002267]` **[OTHER]Something is wrong!?? (3** — 条件: Elapsed time(0,60) + Buildings exist(0,16)
+    - CSF `mission:shand68`：EN "Comrade, something's amiss. We just can't quite tell what yet. Be very careful." / ZH "将军同志， 情况有些不对劲， 我们不能确认到底发生了什么。 请务必小心。"
+  - `[01002408]` **[OTHER]Replacements Deploy to Normal One_1** — 条件: Elapsed time(0,0)；部队: HTNK2 D[1xHTNK2]; HTNK2 D[1xHTNK2]; HTNK2 D[1xHTNK2]; HTNK2 D[1xHTNK2]; TTNK2 D[1xTTNK2]; TTNK2 D[1xTTNK2]; TTNK2 D[1xTTNK2]; TTNK2 D[1xTTNK2]; MAMM2 D[1xMAMM2]; MAMM2 D[1xMAMM2]
+  - `[01002415]` **[OTHER]Replacements Deploy to Normal One_2** — 条件: Elapsed time(0,0)；部队: SCAR2 D[1xSCAR2]; SCAR2 D[1xSCAR2]; SCAR2 D[1xSCAR2]; SCAR2 D[1xSCAR2]; SCAR2 D[1xSCAR2]; SCAR2 D[1xSCAR2]; BOREK2 D[1xBOREK2]; BOREK2 D[1xBOREK2]
+  - `[01002566]` **[OTHER]Boris Statue Repaired Reward** — 条件: Entered by(0,3)；箱子: Money (3000)@YM, Heal Base@YM, Veterancy Upgrade@YM
+  - `[01002568]` **[PERUN]Control Tower Tips** — 条件: Elapsed time(0,567)
+    - CSF `mission:shand83`：EN "We're getting unusual readings from two Advanced Radar Dishes in the city." / ZH "将军同志， 我们在城内一些高级雷达站中读取到了一些不寻常的信号。"
+    - CSF `mission:shand84`：EN "They've been linked to something at the Heart Building. Perhaps investigate." / ZH "这些雷达站好像与苏维埃宫内部的某些源头相连， 你最好调查一下。"
+  - `[01002570]` **[PERUN]Control Tower Change** — 条件: Elapsed time(0,1)；关联对象: CAKANE03(UnitedStates House@251,219), CAKANE03(UnitedStates House@92,71)
+  - `[01002572]` **[PERUN]Control Tower captured all** — 条件: Owned by house (Ares)(2,2,CAKANE03) + Tech/Unit exists (Ares)(2,1,PERUN) + Elapsed time(0,5) + Tech/Unit exists (Ares)(2,1,CARUS03)
+    - CSF `mission:shand85`：EN "Both Advanced Radar Dishes have been captured. We're analyzing the data." / ZH "两座高级雷达站都被占领了。 我们正在分析数据..."
+  - `[01002574]` **[PERUN]Change to Player** — `[CoreDestroyed]`；条件: Elapsed time(0,5) + Owned by house (Ares)(2,1,PERUN)；部队: Perun to Player[1xPERUN]
+    - CSF `mission:shand86`：EN "Comrade, we've been able to hack and take control over the Perun. It's yours." / ZH "同志， 我们设法骇入并控制了敌人的佩龙旗舰， 它现在由你来指挥了。"
+  - `[01003060]` **[OTHER]Amiss Mystery** — 条件: Local is set(0,78)；部队: Msy Man_2[1xSAMA]；关联对象: CAMORR06(Neutral House@49,95)
+  - `[01003062]` **[OTHER]Mystery Ae** — 条件: Elapsed time(0,2)；部队: Msy Ae[1xUNDERAE]
+  - *（其余 9 条关联子触发器详见 `allied_soviet_eggs.json`）*
+- **特殊配置/客串单位与地标**：`LIMO`(豪华轿车, Kremlin House, ×7, 绑定:[OTHER]Driver Killer)；`CASTAT03`(雕塑, Neutral House, ×1, 绑定:[TEAM]RUNE/ MCV To 226)；`NACNST`(苏联建造场, Neutral House, ×1, 绑定:[Ob1]Damaged baseA cap by EP)；`NAHAND`(苏联兵营, Neutral House, ×1, 绑定:[Ob1]Damaged baseF cap by EP)；`CAKANE03`(雷达球, UnitedStates House, ×2, 绑定:[PERUN]Control Tower Change)；`CASTAT01`(雕塑, Neutral House, ×1, 绑定:[EGG]Capture CASTAT01/02/03_B)；`CAMORR06`(里克酒馆, Neutral House, ×1, 绑定:[OTHER]Amiss Mystery)；`CASTAT03`(雕塑, Neutral House, ×1, 绑定:[EGG]Capture CASTAT01/02/03_B)；`NAWEAP`(苏联战争工厂, Neutral House, ×1, 绑定:[Ob1]Damaged baseB cap by EP)；`CAAIRP`(科技机场, Neutral House, ×1, 绑定:[OTHER]Change to PsiCorps)；`CASTAT02`(雕塑, Neutral House, ×1, 绑定:[EGG]Capture CASTAT01/02/03_B)
+- **局部规则覆写（Notable Overrides）**：`ADOG`, `AECHITZ`, `AHVYBOT`, `AITRIKE`, `ASSN`, `ArmorTypes`, `AudioVisual`, `BOREK2`, `CAEAST02`, `CAKANE03`, `CAMAUS`, `CARUS01`, `CARUS03`, `CARUS07`, `CARUSHT` 等
+- **小说可用文学化切入点（Canon-Safe Hook）**：莫斯科终战“死神之手”的多重高潮素材：1) 夺回被窃的“佩龙旗舰”反向充能莫斯科城内的苏军磁能军团（全章核心高光之一）；2) 工兵在炮火间隙抢修倾颓的鲍里斯英雄雕像，振奋三军并在基座下找到守城军备；3) 传闻当主基地尽毁、绝境无援之时，曾有不知归属何方的神秘潜行者乘坐地下钻机悄然切断了空中黑手的部分链路（暗指焚风/第三方暗中观察莫斯科结局）。
+
+### 43. SOVEND — 苏联结局（Soviet Epilogue）
+- **章节文件**：`chapters/02_soviet/43_SOVEND.md` | **分类**：`Ending` | **地图**：`SOVEND.MAP`（`expandmo97.mix`）
+- **统计**：触发器 34 个 | 主彩蛋触发器 1 个（`CoreDestroyed` ×0）| 维基核验：✅ 已核验
+- **维基与机制交叉核验**：纯过场尾声章节（无CoreDestroyed彩蛋），含莫斯科红场/鲍里斯雕像前胜利演讲、忠诚的契特卡伊(CHITZ)、雷泽诺夫(REZNOV)与库可夫(KRUKOV)对话：“叛徒终于被消灭了，但只要他的部队还在各地，这场战争就没有结束。”
+- **地图编辑器精确触发点**：
+  - `[01000027]` **[BRIEF]08.Switch To Boris Statue** — 条件: Elapsed time(0,26)；部队: Krukov 22[1xKRUKOV]; Reznov 23[1xREZNOV]
+    - CSF `mission:sovend04`：EN "Once the remaining forces from the moon rejoin us here on Earth, we can start to rebuild." / ZH "当月球上的同志们返航回到地球时， 我们便可以开始重建一切。"
+- **特殊配置/客串单位与地标**：`CHITZ`(契特卡伊, Chinese House, ×1)；`ROLLER`(蒸汽压路机, Latin House, ×13)；`DOLY`(摄影车, Latin House, ×1)；`ROLLER`(蒸汽压路机, Neutral House, ×4)；`FBOAT`(渔船, Latin House, ×2)
+- **局部规则覆写（Notable Overrides）**：`BOATC`, `FAFILD`, `FAFILDS`, `FBOAT`, `StunGrid`, `StunGridWH`, `TUG`, `VLADIMIRX`
+- **小说可用文学化切入点（Canon-Safe Hook）**：无恶搞型彩蛋；可运用正史收束细节：莫斯科解放庆典上，人们在鲍里斯雕像前欢呼，契特卡伊忠实地守候在旁，而雷泽诺夫在喧嚣的胜利中冷静提醒——月球部队尚未归建、尤里余党仍在地球各地负隅顽抗，为第4部《焚风反抗军》及世界结局留下沉郁余韵。

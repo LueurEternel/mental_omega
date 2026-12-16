@@ -1,0 +1,4152 @@
+{
+  "mission_id": "COOP-A03",
+  "category": "coop",
+  "battle_key": "COOP-A03",
+  "act": null,
+  "scenario": "coop_apwar.map",
+  "resolved_from": "MapsMO\\Cooperative\\coop_apwar.map",
+  "client_meta": {
+    "description": "盟军：集体战争",
+    "briefing": "军事行动：集体战争-地点：希腊，雅典@@苏联正在进攻雅典，那里是尼克斯·斯塔夫罗斯将军的家@乡。他希望盟军能够在格利法达部署一支部队，摧毁苏联@的基地并夺回城市。@@任务目标一：消灭城市里所有的苏俄军队@",
+    "game_modes": "Co-Op Easy,Co-Op Medium,Co-Op Hard",
+    "min_players": 2,
+    "max_players": 2,
+    "disallowed_player_sides": "0,2,3,4,5,6,7,8,9,10,11",
+    "enemy_house_0": "3,1,2",
+    "enemy_house_1": "3,7,3"
+  },
+  "missionmo_meta": null,
+  "counts": {
+    "triggers": 44,
+    "events": 44,
+    "tags": 43,
+    "actions_entries": 44,
+    "action_11": 13,
+    "action_103": 1,
+    "text_actions_total": 14,
+    "action_53": 9,
+    "unique_csf_keys": 12
+  },
+  "Basic": {
+    "Name": "Allies: Impersonal War",
+    "Theme": "InYoFace",
+    "Percent": "0",
+    "GameMode": "standard",
+    "HomeCell": "98",
+    "InitTime": "10000",
+    "Official": "yes",
+    "EndOfGame": "no",
+    "FreeRadar": "no",
+    "MaxPlayer": "4",
+    "MinPlayer": "2",
+    "SkipScore": "no",
+    "TrainCrate": "no",
+    "TruckCrate": "no",
+    "AltHomeCell": "99",
+    "OneTimeOnly": "no",
+    "CarryOverCap": "0",
+    "NewINIFormat": "4",
+    "NextScenario": "",
+    "SkipMapSelect": "no",
+    "CarryOverMoney": "0.000000",
+    "AltNextScenario": "",
+    "MultiplayerOnly": "1",
+    "IceGrowthEnabled": "yes",
+    "VeinGrowthEnabled": "yes",
+    "TiberiumGrowthEnabled": "yes",
+    "IgnoreGlobalAITriggers": "no",
+    "TiberiumDeathToVisceroid": "no"
+  },
+  "Triggers": {
+    "01000000": {
+      "id": "01000000",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P1 Change",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000002": {
+      "id": "01000002",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P2 Change",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000004": {
+      "id": "01000004",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P3 Change",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000006": {
+      "id": "01000006",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P4 Change",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000008": {
+      "id": "01000008",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P3 Change Timed",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000010": {
+      "id": "01000010",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/P4 Change Timed",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000012": {
+      "id": "01000012",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[CASH]/P1 Give",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000014": {
+      "id": "01000014",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[CASH]/P2 Give",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000016": {
+      "id": "01000016",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[SETUP]/Kill DMCV",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000022": {
+      "id": "01000022",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BRIEF1]/1.Establishing",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000024": {
+      "id": "01000024",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BRIEF1]/2.Frontline",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000026": {
+      "id": "01000026",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BRIEF1]/3.Other Base",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000028": {
+      "id": "01000028",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BRIEF1]/4.Return Home",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000030": {
+      "id": "01000030",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BRIEF1]/5.Obj",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000032": {
+      "id": "01000032",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[TAG]/Obj",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000036": {
+      "id": "01000036",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BASIC.TEAMS]",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000039": {
+      "id": "01000039",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[CRATES]",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000065": {
+      "id": "01000065",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[BASIC.TEAMS2]",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000090": {
+      "id": "01000090",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Para 50",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000095": {
+      "id": "01000095",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Capture Arty MH",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000097": {
+      "id": "01000097",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Capture Arty Kill MH",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000107": {
+      "id": "01000107",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Para 58",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000114": {
+      "id": "01000114",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[HARD]/PsiCorps Patrols",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000139": {
+      "id": "01000139",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]/Shipyard",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000142": {
+      "id": "01000142",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Dreadnought West",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000149": {
+      "id": "01000149",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[ATTACK]/Dreadnought South MH",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000157": {
+      "id": "01000157",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]/Reinfo 1",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000161": {
+      "id": "01000161",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]/Reinfo 2",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000166": {
+      "id": "01000166",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]/Reinfo Battleship",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000171": {
+      "id": "01000171",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]/Reinfo 2 Rocketeers",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000173": {
+      "id": "01000173",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[OTHER]Expansion Hint",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000179": {
+      "id": "01000179",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[EASY]/Crates",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000181": {
+      "id": "01000181",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[HARD]/Kill Bunker",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000183": {
+      "id": "01000183",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[MH]/Sneak Attack",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000187": {
+      "id": "01000187",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[MH]/Sneak Attack Remove SAPC",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000189": {
+      "id": "01000189",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[MH]/SAPC Enable (P1)",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000191": {
+      "id": "01000191",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[MH]/SAPC Enable (P2)",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000193": {
+      "id": "01000193",
+      "house": "UnitedStates",
+      "linked_trigger_id": "01000195",
+      "name": "[EGG]/P1",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "01000195": {
+      "id": "01000195",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[EGG]/P2",
+      "disabled_initially": false,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "COOPWIN01": {
+      "id": "COOPWIN01",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[WIN]/P3 Sellout",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "COOPWIN02": {
+      "id": "COOPWIN02",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[WIN]/P4 Sellout",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "COOPWIN03": {
+      "id": "COOPWIN03",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[WIN]/01",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "COOPWIN04": {
+      "id": "COOPWIN04",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[WIN]/02",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    },
+    "COOPWIN05": {
+      "id": "COOPWIN05",
+      "house": "UnitedStates",
+      "linked_trigger_id": null,
+      "name": "[WIN]/03",
+      "disabled_initially": true,
+      "difficulty": {
+        "easy": true,
+        "medium": true,
+        "hard": true
+      },
+      "repeating": 0
+    }
+  },
+  "Events": {
+    "01000000": {
+      "trigger_id": "01000000",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000002": {
+      "trigger_id": "01000002",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000004": {
+      "trigger_id": "01000004",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000006": {
+      "trigger_id": "01000006",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000008": {
+      "trigger_id": "01000008",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000010": {
+      "trigger_id": "01000010",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000012": {
+      "trigger_id": "01000012",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000014": {
+      "trigger_id": "01000014",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000016": {
+      "trigger_id": "01000016",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000022": {
+      "trigger_id": "01000022",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000024": {
+      "trigger_id": "01000024",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "6"
+        }
+      ]
+    },
+    "01000026": {
+      "trigger_id": "01000026",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "13"
+        }
+      ]
+    },
+    "01000028": {
+      "trigger_id": "01000028",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "19"
+        }
+      ]
+    },
+    "01000030": {
+      "trigger_id": "01000030",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "29"
+        }
+      ]
+    },
+    "01000032": {
+      "trigger_id": "01000032",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "450"
+        }
+      ]
+    },
+    "01000036": {
+      "trigger_id": "01000036",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000039": {
+      "trigger_id": "01000039",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000065": {
+      "trigger_id": "01000065",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "01000090": {
+      "trigger_id": "01000090",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "67"
+        }
+      ]
+    },
+    "01000095": {
+      "trigger_id": "01000095",
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "321"
+        },
+        {
+          "type": 28,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000097": {
+      "trigger_id": "01000097",
+      "count": 2,
+      "items": [
+        {
+          "type": 29,
+          "param1": "0",
+          "param2": "321"
+        },
+        {
+          "type": 28,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000107": {
+      "trigger_id": "01000107",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "199"
+        }
+      ]
+    },
+    "01000114": {
+      "trigger_id": "01000114",
+      "count": 1,
+      "items": [
+        {
+          "type": 27,
+          "param1": "0",
+          "param2": "2"
+        }
+      ]
+    },
+    "01000139": {
+      "trigger_id": "01000139",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "1200"
+        }
+      ]
+    },
+    "01000142": {
+      "trigger_id": "01000142",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "777"
+        }
+      ]
+    },
+    "01000149": {
+      "trigger_id": "01000149",
+      "count": 2,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "1115"
+        },
+        {
+          "type": 28,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000157": {
+      "trigger_id": "01000157",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "300"
+        }
+      ]
+    },
+    "01000161": {
+      "trigger_id": "01000161",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "360"
+        }
+      ]
+    },
+    "01000166": {
+      "trigger_id": "01000166",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "502"
+        }
+      ]
+    },
+    "01000171": {
+      "trigger_id": "01000171",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "120"
+        }
+      ]
+    },
+    "01000173": {
+      "trigger_id": "01000173",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "80"
+        }
+      ]
+    },
+    "01000179": {
+      "trigger_id": "01000179",
+      "count": 1,
+      "items": [
+        {
+          "type": 27,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000181": {
+      "trigger_id": "01000181",
+      "count": 2,
+      "items": [
+        {
+          "type": 27,
+          "param1": "0",
+          "param2": "2"
+        },
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "13"
+        }
+      ]
+    },
+    "01000183": {
+      "trigger_id": "01000183",
+      "count": 2,
+      "items": [
+        {
+          "type": 51,
+          "param1": "0",
+          "param2": "120"
+        },
+        {
+          "type": 28,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000187": {
+      "trigger_id": "01000187",
+      "count": 1,
+      "items": [
+        {
+          "type": 36,
+          "param1": "0",
+          "param2": "0"
+        }
+      ]
+    },
+    "01000189": {
+      "trigger_id": "01000189",
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "param1": "0",
+          "param2": "4475"
+        }
+      ]
+    },
+    "01000191": {
+      "trigger_id": "01000191",
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "param1": "0",
+          "param2": "4476"
+        }
+      ]
+    },
+    "01000193": {
+      "trigger_id": "01000193",
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "param1": "0",
+          "param2": "4475"
+        }
+      ]
+    },
+    "01000195": {
+      "trigger_id": "01000195",
+      "count": 1,
+      "items": [
+        {
+          "type": 1,
+          "param1": "0",
+          "param2": "4476"
+        }
+      ]
+    },
+    "COOPWIN01": {
+      "trigger_id": "COOPWIN01",
+      "count": 2,
+      "items": [
+        {
+          "type": 88,
+          "param1": "0",
+          "param2": "4477"
+        },
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "2"
+        }
+      ]
+    },
+    "COOPWIN02": {
+      "trigger_id": "COOPWIN02",
+      "count": 2,
+      "items": [
+        {
+          "type": 88,
+          "param1": "0",
+          "param2": "4478"
+        },
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "2"
+        }
+      ]
+    },
+    "COOPWIN03": {
+      "trigger_id": "COOPWIN03",
+      "count": 3,
+      "items": [
+        {
+          "type": 88,
+          "param1": "0",
+          "param2": "4477"
+        },
+        {
+          "type": 88,
+          "param1": "0",
+          "param2": "4478"
+        },
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "2"
+        }
+      ]
+    },
+    "COOPWIN04": {
+      "trigger_id": "COOPWIN04",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "3"
+        }
+      ]
+    },
+    "COOPWIN05": {
+      "trigger_id": "COOPWIN05",
+      "count": 1,
+      "items": [
+        {
+          "type": 13,
+          "param1": "0",
+          "param2": "10"
+        }
+      ]
+    }
+  },
+  "Tags": {
+    "01000001": {
+      "id": "01000001",
+      "persistence": 0,
+      "name": "[SETUP]/P1 Change 1",
+      "trigger_id": "01000000"
+    },
+    "01000003": {
+      "id": "01000003",
+      "persistence": 0,
+      "name": "[SETUP]/P2 Change 1",
+      "trigger_id": "01000002"
+    },
+    "01000005": {
+      "id": "01000005",
+      "persistence": 0,
+      "name": "[SETUP]/P3 Change 1",
+      "trigger_id": "01000004"
+    },
+    "01000007": {
+      "id": "01000007",
+      "persistence": 0,
+      "name": "[SETUP]/P4 Change 1",
+      "trigger_id": "01000006"
+    },
+    "01000009": {
+      "id": "01000009",
+      "persistence": 0,
+      "name": "[SETUP]/P3 Change Timed 1",
+      "trigger_id": "01000008"
+    },
+    "01000011": {
+      "id": "01000011",
+      "persistence": 0,
+      "name": "[SETUP]/P4 Change Timed 1",
+      "trigger_id": "01000010"
+    },
+    "01000013": {
+      "id": "01000013",
+      "persistence": 0,
+      "name": "[CASH]/P1 Give 1",
+      "trigger_id": "01000012"
+    },
+    "01000015": {
+      "id": "01000015",
+      "persistence": 0,
+      "name": "[CASH]/P2 Give 1",
+      "trigger_id": "01000014"
+    },
+    "01000017": {
+      "id": "01000017",
+      "persistence": 0,
+      "name": "[SETUP]/Kill DMCV 1",
+      "trigger_id": "01000016"
+    },
+    "01000023": {
+      "id": "01000023",
+      "persistence": 0,
+      "name": "[BRIEF1]/1.Establishing 1",
+      "trigger_id": "01000022"
+    },
+    "01000025": {
+      "id": "01000025",
+      "persistence": 0,
+      "name": "[BRIEF1]/2.Frontline 1",
+      "trigger_id": "01000024"
+    },
+    "01000027": {
+      "id": "01000027",
+      "persistence": 0,
+      "name": "[BRIEF1]/3.Other Base 1",
+      "trigger_id": "01000026"
+    },
+    "01000029": {
+      "id": "01000029",
+      "persistence": 0,
+      "name": "[BRIEF1]/4.Return Home 1",
+      "trigger_id": "01000028"
+    },
+    "01000031": {
+      "id": "01000031",
+      "persistence": 0,
+      "name": "[BRIEF1]/5.Obj 1",
+      "trigger_id": "01000030"
+    },
+    "01000033": {
+      "id": "01000033",
+      "persistence": 2,
+      "name": "[TAG]/Obj 1",
+      "trigger_id": "01000032"
+    },
+    "01000037": {
+      "id": "01000037",
+      "persistence": 0,
+      "name": "[BASIC.TEAMS] 1",
+      "trigger_id": "01000036"
+    },
+    "01000040": {
+      "id": "01000040",
+      "persistence": 0,
+      "name": "[CRATES] 1",
+      "trigger_id": "01000039"
+    },
+    "01000066": {
+      "id": "01000066",
+      "persistence": 0,
+      "name": "[BASIC.TEAMS2] 1",
+      "trigger_id": "01000065"
+    },
+    "01000091": {
+      "id": "01000091",
+      "persistence": 0,
+      "name": "[ATTACK]/Para 50 1",
+      "trigger_id": "01000090"
+    },
+    "01000096": {
+      "id": "01000096",
+      "persistence": 0,
+      "name": "[ATTACK]/Capture Arty MH 1",
+      "trigger_id": "01000095"
+    },
+    "01000098": {
+      "id": "01000098",
+      "persistence": 0,
+      "name": "[ATTACK]/Capture Arty Kill MH 1",
+      "trigger_id": "01000097"
+    },
+    "01000108": {
+      "id": "01000108",
+      "persistence": 0,
+      "name": "[ATTACK]/Para 58 1",
+      "trigger_id": "01000107"
+    },
+    "01000115": {
+      "id": "01000115",
+      "persistence": 0,
+      "name": "[HARD]/PsiCorps Patrols 1",
+      "trigger_id": "01000114"
+    },
+    "01000140": {
+      "id": "01000140",
+      "persistence": 0,
+      "name": "[OTHER]/Shipyard 1",
+      "trigger_id": "01000139"
+    },
+    "01000143": {
+      "id": "01000143",
+      "persistence": 0,
+      "name": "[ATTACK]/Dreadnought West 1",
+      "trigger_id": "01000142"
+    },
+    "01000150": {
+      "id": "01000150",
+      "persistence": 0,
+      "name": "[ATTACK]/Dreadnought South MH 1",
+      "trigger_id": "01000149"
+    },
+    "01000158": {
+      "id": "01000158",
+      "persistence": 0,
+      "name": "[OTHER]/Reinfo 1 1",
+      "trigger_id": "01000157"
+    },
+    "01000162": {
+      "id": "01000162",
+      "persistence": 0,
+      "name": "[OTHER]/Reinfo 2 1",
+      "trigger_id": "01000161"
+    },
+    "01000167": {
+      "id": "01000167",
+      "persistence": 0,
+      "name": "[OTHER]/Reinfo Battleship 1",
+      "trigger_id": "01000166"
+    },
+    "01000172": {
+      "id": "01000172",
+      "persistence": 0,
+      "name": "[OTHER]/Reinfo 2 Rocketeers 1",
+      "trigger_id": "01000171"
+    },
+    "01000174": {
+      "id": "01000174",
+      "persistence": 0,
+      "name": "[OTHER]Expansion Hint 1",
+      "trigger_id": "01000173"
+    },
+    "01000180": {
+      "id": "01000180",
+      "persistence": 0,
+      "name": "[EASY]/Crates 1",
+      "trigger_id": "01000179"
+    },
+    "01000182": {
+      "id": "01000182",
+      "persistence": 0,
+      "name": "[HARD]/Kill Bunker 1",
+      "trigger_id": "01000181"
+    },
+    "01000184": {
+      "id": "01000184",
+      "persistence": 0,
+      "name": "[MH]/Sneak Attack 1",
+      "trigger_id": "01000183"
+    },
+    "01000188": {
+      "id": "01000188",
+      "persistence": 0,
+      "name": "[MH]/Sneak Attack Remove SAPC 1",
+      "trigger_id": "01000187"
+    },
+    "01000190": {
+      "id": "01000190",
+      "persistence": 0,
+      "name": "[MH]/SAPC Enable (P1) 1",
+      "trigger_id": "01000189"
+    },
+    "01000192": {
+      "id": "01000192",
+      "persistence": 0,
+      "name": "[MH]/SAPC Enable (P2) 1",
+      "trigger_id": "01000191"
+    },
+    "01000194": {
+      "id": "01000194",
+      "persistence": 0,
+      "name": "[EGG]/P1 1",
+      "trigger_id": "01000193"
+    },
+    "COOPWIN01TAG": {
+      "id": "COOPWIN01TAG",
+      "persistence": 0,
+      "name": "[WIN]/P3 Sellout 1",
+      "trigger_id": "COOPWIN01"
+    },
+    "COOPWIN02TAG": {
+      "id": "COOPWIN02TAG",
+      "persistence": 0,
+      "name": "[WIN]/P4 Sellout 1",
+      "trigger_id": "COOPWIN02"
+    },
+    "COOPWIN03TAG": {
+      "id": "COOPWIN03TAG",
+      "persistence": 0,
+      "name": "[WIN]/01 1",
+      "trigger_id": "COOPWIN03"
+    },
+    "COOPWIN04TAG": {
+      "id": "COOPWIN04TAG",
+      "persistence": 2,
+      "name": "[WIN]/02 1",
+      "trigger_id": "COOPWIN04"
+    },
+    "COOPWIN05TAG": {
+      "id": "COOPWIN05TAG",
+      "persistence": 0,
+      "name": "[WIN]/03 1",
+      "trigger_id": "COOPWIN05"
+    }
+  },
+  "Actions": {
+    "01000000": {
+      "trigger_id": "01000000",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4475",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000002": {
+      "trigger_id": "01000002",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4476",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000004": {
+      "trigger_id": "01000004",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4477",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000006": {
+      "trigger_id": "01000006",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4478",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000008": {
+      "trigger_id": "01000008",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4477",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000010": {
+      "trigger_id": "01000010",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4478",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000012": {
+      "trigger_id": "01000012",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4475",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 32,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000014": {
+      "trigger_id": "01000014",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 14,
+          "params": [
+            "0",
+            "4476",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 32,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000016": {
+      "trigger_id": "01000016",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 4,
+          "params": [
+            "1",
+            "01000020",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 4,
+          "params": [
+            "1",
+            "01000021",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000022": {
+      "trigger_id": "01000022",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_EstablishBattlefieldControl",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 46,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 27,
+          "params": [
+            "0",
+            "1200",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 103,
+          "params": [
+            "4",
+            "MISSION:PWAR06",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000024": {
+      "trigger_id": "01000024",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 112,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "I"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 17,
+          "params": [
+            "0",
+            "8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR01",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 19,
+          "params": [
+            "7",
+            "CameraSwitch",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000026": {
+      "trigger_id": "01000026",
+      "count": 3,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR02",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 17,
+          "params": [
+            "0",
+            "77",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 48,
+          "params": [
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "BZ"
+          ]
+        }
+      ]
+    },
+    "01000028": {
+      "trigger_id": "01000028",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 47,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 145,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_BattleControlOnline",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 19,
+          "params": [
+            "7",
+            "CameraSwitch",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000030": {
+      "trigger_id": "01000030",
+      "count": 7,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 19,
+          "params": [
+            "7",
+            "Objective",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_NewMissionObjective",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR03",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 53,
+          "params": [
+            "2",
+            "01000032",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 4,
+          "action_type": 53,
+          "params": [
+            "2",
+            "COOPWIN03",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 5,
+          "action_type": 53,
+          "params": [
+            "2",
+            "COOPWIN01",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 6,
+          "action_type": 53,
+          "params": [
+            "2",
+            "COOPWIN02",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000032": {
+      "trigger_id": "01000032",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR03",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000036": {
+      "trigger_id": "01000036",
+      "count": 10,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000038",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000042",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000044",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000046",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 4,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000049",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 5,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000057",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 6,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000052",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 7,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000055",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 8,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000060",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 9,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000064",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000039": {
+      "trigger_id": "01000039",
+      "count": 3,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 108,
+          "params": [
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "M"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 108,
+          "params": [
+            "0",
+            "10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "N"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 108,
+          "params": [
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "O"
+          ]
+        }
+      ]
+    },
+    "01000065": {
+      "trigger_id": "01000065",
+      "count": 11,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000069",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000072",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000075",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000077",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 4,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000080",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 5,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000081",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 6,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000084",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 7,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000086",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 8,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000101",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 9,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000103",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 10,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000110",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000090": {
+      "trigger_id": "01000090",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000089",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000095": {
+      "trigger_id": "01000095",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000094",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000097": {
+      "trigger_id": "01000097",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 12,
+          "params": [
+            "2",
+            "01000095",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000107": {
+      "trigger_id": "01000107",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000106",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000114": {
+      "trigger_id": "01000114",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000119",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000121",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000139": {
+      "trigger_id": "01000139",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 106,
+          "params": [
+            "9",
+            "GAYARD",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR07",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000142": {
+      "trigger_id": "01000142",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR04",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 19,
+          "params": [
+            "7",
+            "WarningAlarm",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000146",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000178",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000149": {
+      "trigger_id": "01000149",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR05",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 19,
+          "params": [
+            "7",
+            "WarningAlarm",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000148",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000178",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000157": {
+      "trigger_id": "01000157",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000156",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 55,
+          "params": [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "BU"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_ReinforcementsHaveArrived",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:P1F",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000161": {
+      "trigger_id": "01000161",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000160",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 55,
+          "params": [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "BW"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_ReinforcementsHaveArrived",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:P2F",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000166": {
+      "trigger_id": "01000166",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000165",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 55,
+          "params": [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "BY"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_ReinforcementsHaveArrived",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR08",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000171": {
+      "trigger_id": "01000171",
+      "count": 4,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000170",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 55,
+          "params": [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CB"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_ReinforcementsHaveArrived",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:P2F",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000173": {
+      "trigger_id": "01000173",
+      "count": 7,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "MISSION:PWAR09",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 55,
+          "params": [
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CC"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 17,
+          "params": [
+            "0",
+            "80",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 55,
+          "params": [
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CM"
+          ]
+        },
+        {
+          "action_index": 4,
+          "action_type": 17,
+          "params": [
+            "0",
+            "81",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 5,
+          "action_type": 19,
+          "params": [
+            "7",
+            "BeaconPlaced",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 6,
+          "action_type": 17,
+          "params": [
+            "0",
+            "90",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000179": {
+      "trigger_id": "01000179",
+      "count": 3,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 108,
+          "params": [
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CJ"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 108,
+          "params": [
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CK"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 108,
+          "params": [
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CL"
+          ]
+        }
+      ]
+    },
+    "01000181": {
+      "trigger_id": "01000181",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 32,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000183": {
+      "trigger_id": "01000183",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 7,
+          "params": [
+            "1",
+            "01000185",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 53,
+          "params": [
+            "2",
+            "01000187",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000187": {
+      "trigger_id": "01000187",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 4,
+          "params": [
+            "1",
+            "01000186",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000189": {
+      "trigger_id": "01000189",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 53,
+          "params": [
+            "2",
+            "01000183",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 12,
+          "params": [
+            "2",
+            "01000191",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000191": {
+      "trigger_id": "01000191",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 53,
+          "params": [
+            "2",
+            "01000183",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 12,
+          "params": [
+            "2",
+            "01000189",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000193": {
+      "trigger_id": "01000193",
+      "count": 3,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 108,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CT"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 108,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CU"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 19,
+          "params": [
+            "7",
+            "CoreDestroyed",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "01000195": {
+      "trigger_id": "01000195",
+      "count": 3,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 108,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CT"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 108,
+          "params": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "CU"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 19,
+          "params": [
+            "7",
+            "CoreDestroyed",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "COOPWIN01": {
+      "trigger_id": "COOPWIN01",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 9,
+          "params": [
+            "0",
+            "4477",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "COOPWIN02": {
+      "trigger_id": "COOPWIN02",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 9,
+          "params": [
+            "0",
+            "4478",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "COOPWIN03": {
+      "trigger_id": "COOPWIN03",
+      "count": 6,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 11,
+          "params": [
+            "4",
+            "mission:objc",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 19,
+          "params": [
+            "7",
+            "ObjectiveComplete",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 2,
+          "action_type": 21,
+          "params": [
+            "6",
+            "EVA_ObjectiveComplete",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 3,
+          "action_type": 53,
+          "params": [
+            "2",
+            "COOPWIN04",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 4,
+          "action_type": 53,
+          "params": [
+            "2",
+            "COOPWIN05",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 5,
+          "action_type": 12,
+          "params": [
+            "2",
+            "01000032",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "COOPWIN04": {
+      "trigger_id": "COOPWIN04",
+      "count": 2,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 113,
+          "params": [
+            "0",
+            "4475",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        },
+        {
+          "action_index": 1,
+          "action_type": 113,
+          "params": [
+            "0",
+            "4476",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    },
+    "COOPWIN05": {
+      "trigger_id": "COOPWIN05",
+      "count": 1,
+      "items": [
+        {
+          "action_index": 0,
+          "action_type": 2,
+          "params": [
+            "0",
+            "4477",
+            "0",
+            "0",
+            "0",
+            "0",
+            "A"
+          ]
+        }
+      ]
+    }
+  },
+  "action_53_chains": {
+    "total_enable_edges": 9,
+    "edges": [
+      {
+        "source_trigger_id": "01000030",
+        "target_trigger_id": "01000032",
+        "enable_mode": "2",
+        "action_index": 3
+      },
+      {
+        "source_trigger_id": "01000030",
+        "target_trigger_id": "COOPWIN03",
+        "enable_mode": "2",
+        "action_index": 4
+      },
+      {
+        "source_trigger_id": "01000030",
+        "target_trigger_id": "COOPWIN01",
+        "enable_mode": "2",
+        "action_index": 5
+      },
+      {
+        "source_trigger_id": "01000030",
+        "target_trigger_id": "COOPWIN02",
+        "enable_mode": "2",
+        "action_index": 6
+      },
+      {
+        "source_trigger_id": "01000183",
+        "target_trigger_id": "01000187",
+        "enable_mode": "2",
+        "action_index": 1
+      },
+      {
+        "source_trigger_id": "01000189",
+        "target_trigger_id": "01000183",
+        "enable_mode": "2",
+        "action_index": 0
+      },
+      {
+        "source_trigger_id": "01000191",
+        "target_trigger_id": "01000183",
+        "enable_mode": "2",
+        "action_index": 0
+      },
+      {
+        "source_trigger_id": "COOPWIN03",
+        "target_trigger_id": "COOPWIN04",
+        "enable_mode": "2",
+        "action_index": 3
+      },
+      {
+        "source_trigger_id": "COOPWIN03",
+        "target_trigger_id": "COOPWIN05",
+        "enable_mode": "2",
+        "action_index": 4
+      }
+    ]
+  },
+  "text_actions": [
+    {
+      "trigger_id": "01000022",
+      "trigger_name": "[BRIEF1]/1.Establishing",
+      "action_index": 3,
+      "action_type": 103,
+      "csf_key": "MISSION:PWAR06",
+      "order_meta": {
+        "chain_sequence": 5,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 0,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000022"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000024",
+      "trigger_name": "[BRIEF1]/2.Frontline",
+      "action_index": 2,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR01",
+      "order_meta": {
+        "chain_sequence": 13,
+        "action_index": 2,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 6,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000024"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000026",
+      "trigger_name": "[BRIEF1]/3.Other Base",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR02",
+      "order_meta": {
+        "chain_sequence": 14,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 13,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000026"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000030",
+      "trigger_name": "[BRIEF1]/5.Obj",
+      "action_index": 2,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR03",
+      "order_meta": {
+        "chain_sequence": 17,
+        "action_index": 2,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 29,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [
+          {
+            "target_trigger_id": "01000032",
+            "target_trigger_name": "[TAG]/Obj",
+            "action_index": 3
+          },
+          {
+            "target_trigger_id": "COOPWIN03",
+            "target_trigger_name": "[WIN]/01",
+            "action_index": 4
+          },
+          {
+            "target_trigger_id": "COOPWIN01",
+            "target_trigger_name": "[WIN]/P3 Sellout",
+            "action_index": 5
+          },
+          {
+            "target_trigger_id": "COOPWIN02",
+            "target_trigger_name": "[WIN]/P4 Sellout",
+            "action_index": 6
+          }
+        ],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000032",
+      "trigger_name": "[TAG]/Obj",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR03",
+      "order_meta": {
+        "chain_sequence": 18,
+        "action_index": 0,
+        "chain_depth": 1,
+        "trigger_disabled_initially": true,
+        "elapsed_time_hint": 450,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [
+          {
+            "source_trigger_id": "01000030",
+            "source_trigger_name": "[BRIEF1]/5.Obj",
+            "action_index": 3
+          }
+        ],
+        "enables": [],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000139",
+      "trigger_name": "[OTHER]/Shipyard",
+      "action_index": 1,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR07",
+      "order_meta": {
+        "chain_sequence": 34,
+        "action_index": 1,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 1200,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000139"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000142",
+      "trigger_name": "[ATTACK]/Dreadnought West",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR04",
+      "order_meta": {
+        "chain_sequence": 32,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 777,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000142"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000149",
+      "trigger_name": "[ATTACK]/Dreadnought South MH",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR05",
+      "order_meta": {
+        "chain_sequence": 33,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 1115,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000149"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000157",
+      "trigger_name": "[OTHER]/Reinfo 1",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P1F",
+      "order_meta": {
+        "chain_sequence": 28,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 300,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000157"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000161",
+      "trigger_name": "[OTHER]/Reinfo 2",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P2F",
+      "order_meta": {
+        "chain_sequence": 30,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 360,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000161"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000166",
+      "trigger_name": "[OTHER]/Reinfo Battleship",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR08",
+      "order_meta": {
+        "chain_sequence": 31,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 502,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000166"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000171",
+      "trigger_name": "[OTHER]/Reinfo 2 Rocketeers",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P2F",
+      "order_meta": {
+        "chain_sequence": 26,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 120,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000171"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000173",
+      "trigger_name": "[OTHER]Expansion Hint",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR09",
+      "order_meta": {
+        "chain_sequence": 25,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 80,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000173"
+        ]
+      }
+    },
+    {
+      "trigger_id": "COOPWIN03",
+      "trigger_name": "[WIN]/01",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "mission:objc",
+      "order_meta": {
+        "chain_sequence": 19,
+        "action_index": 0,
+        "chain_depth": 1,
+        "trigger_disabled_initially": true,
+        "elapsed_time_hint": 2,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [
+          {
+            "source_trigger_id": "01000030",
+            "source_trigger_name": "[BRIEF1]/5.Obj",
+            "action_index": 4
+          }
+        ],
+        "enables": [
+          {
+            "target_trigger_id": "COOPWIN04",
+            "target_trigger_name": "[WIN]/02",
+            "action_index": 3
+          },
+          {
+            "target_trigger_id": "COOPWIN05",
+            "target_trigger_name": "[WIN]/03",
+            "action_index": 4
+          }
+        ],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    }
+  ],
+  "text_actions_ordered": [
+    {
+      "trigger_id": "01000022",
+      "trigger_name": "[BRIEF1]/1.Establishing",
+      "action_index": 3,
+      "action_type": 103,
+      "csf_key": "MISSION:PWAR06",
+      "order_meta": {
+        "chain_sequence": 5,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 0,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000022"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000024",
+      "trigger_name": "[BRIEF1]/2.Frontline",
+      "action_index": 2,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR01",
+      "order_meta": {
+        "chain_sequence": 13,
+        "action_index": 2,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 6,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000024"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000026",
+      "trigger_name": "[BRIEF1]/3.Other Base",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR02",
+      "order_meta": {
+        "chain_sequence": 14,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 13,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000026"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000030",
+      "trigger_name": "[BRIEF1]/5.Obj",
+      "action_index": 2,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR03",
+      "order_meta": {
+        "chain_sequence": 17,
+        "action_index": 2,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 29,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [
+          {
+            "target_trigger_id": "01000032",
+            "target_trigger_name": "[TAG]/Obj",
+            "action_index": 3
+          },
+          {
+            "target_trigger_id": "COOPWIN03",
+            "target_trigger_name": "[WIN]/01",
+            "action_index": 4
+          },
+          {
+            "target_trigger_id": "COOPWIN01",
+            "target_trigger_name": "[WIN]/P3 Sellout",
+            "action_index": 5
+          },
+          {
+            "target_trigger_id": "COOPWIN02",
+            "target_trigger_name": "[WIN]/P4 Sellout",
+            "action_index": 6
+          }
+        ],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000032",
+      "trigger_name": "[TAG]/Obj",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR03",
+      "order_meta": {
+        "chain_sequence": 18,
+        "action_index": 0,
+        "chain_depth": 1,
+        "trigger_disabled_initially": true,
+        "elapsed_time_hint": 450,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [
+          {
+            "source_trigger_id": "01000030",
+            "source_trigger_name": "[BRIEF1]/5.Obj",
+            "action_index": 3
+          }
+        ],
+        "enables": [],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    },
+    {
+      "trigger_id": "COOPWIN03",
+      "trigger_name": "[WIN]/01",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "mission:objc",
+      "order_meta": {
+        "chain_sequence": 19,
+        "action_index": 0,
+        "chain_depth": 1,
+        "trigger_disabled_initially": true,
+        "elapsed_time_hint": 2,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [
+          {
+            "source_trigger_id": "01000030",
+            "source_trigger_name": "[BRIEF1]/5.Obj",
+            "action_index": 4
+          }
+        ],
+        "enables": [
+          {
+            "target_trigger_id": "COOPWIN04",
+            "target_trigger_name": "[WIN]/02",
+            "action_index": 3
+          },
+          {
+            "target_trigger_id": "COOPWIN05",
+            "target_trigger_name": "[WIN]/03",
+            "action_index": 4
+          }
+        ],
+        "chain_roots": [
+          "01000030"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000173",
+      "trigger_name": "[OTHER]Expansion Hint",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR09",
+      "order_meta": {
+        "chain_sequence": 25,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 80,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000173"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000171",
+      "trigger_name": "[OTHER]/Reinfo 2 Rocketeers",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P2F",
+      "order_meta": {
+        "chain_sequence": 26,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 120,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000171"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000157",
+      "trigger_name": "[OTHER]/Reinfo 1",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P1F",
+      "order_meta": {
+        "chain_sequence": 28,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 300,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000157"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000161",
+      "trigger_name": "[OTHER]/Reinfo 2",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:P2F",
+      "order_meta": {
+        "chain_sequence": 30,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 360,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000161"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000166",
+      "trigger_name": "[OTHER]/Reinfo Battleship",
+      "action_index": 3,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR08",
+      "order_meta": {
+        "chain_sequence": 31,
+        "action_index": 3,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 502,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000166"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000142",
+      "trigger_name": "[ATTACK]/Dreadnought West",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR04",
+      "order_meta": {
+        "chain_sequence": 32,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 777,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000142"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000149",
+      "trigger_name": "[ATTACK]/Dreadnought South MH",
+      "action_index": 0,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR05",
+      "order_meta": {
+        "chain_sequence": 33,
+        "action_index": 0,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 1115,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000149"
+        ]
+      }
+    },
+    {
+      "trigger_id": "01000139",
+      "trigger_name": "[OTHER]/Shipyard",
+      "action_index": 1,
+      "action_type": 11,
+      "csf_key": "MISSION:PWAR07",
+      "order_meta": {
+        "chain_sequence": 34,
+        "action_index": 1,
+        "chain_depth": 0,
+        "trigger_disabled_initially": false,
+        "elapsed_time_hint": 1200,
+        "difficulty": {
+          "easy": true,
+          "medium": true,
+          "hard": true
+        },
+        "enabled_by": [],
+        "enables": [],
+        "chain_roots": [
+          "01000139"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4507 @@
+{
+  "mission_id": "COOP-S03",
+  "category": "coop",
+  "act": null,
+  "order_in_group": 3,
+  "battle_key": "COOP-S03",
+  "map_file": "coop_srole.map",
+  "source": "MapsMO\\Cooperative\\coop_srole.map",
+  "coop_meta": {
+    "Description": "苏联：反客为主",
+    "GameModes": "Co-Op Easy,Co-Op Medium,Co-Op Hard",
+    "CD": "0",
+    "MinPlayers": "2",
+    "MaxPlayers": "2",
+    "EnforceMaxPlayers": "true",
+    "Size": "0,0,110,85",
+    "LocalSize": "2,4,106,75",
+    "PreviewSize": "798,297",
+    "Waypoint0": "150053",
+    "Waypoint1": "135053",
+    "IsCoopMission": "true",
+    "Briefing": "军事行动：反客为主-地点：西班牙，穆罗斯@@拉丁同盟从西部对欧洲发动了进攻。他们需要肃清海岸，@让他们的运输艇登陆，这样一来他们便可以进一步掌握西@班牙。@@任务目标一：消灭这片区域的欧洲联盟军队@",
+    "UnitCount": "0",
+    "DisallowedPlayerSides": "0,1,2,3,5,6,7,8,9,10,11",
+    "DisallowedPlayerColors": "0,2,3,4,5,6,8,9,10,11,12",
+    "EnemyHouse0": "1,6,2",
+    "EnemyHouse1": "1,2,3",
+    "ForcedOptions": "nosuperweaponsForcedOptions",
+    "MultiplayerOnly": "true"
+  },
+  "basic": {
+    "Name": "Soviets: Role Reversal",
+    "Theme": "BrainDead",
+    "Percent": "0",
+    "GameMode": "standard",
+    "HomeCell": "98",
+    "InitTime": "10000",
+    "Official": "yes",
+    "EndOfGame": "no",
+    "FreeRadar": "yes",
+    "MaxPlayer": "4",
+    "MinPlayer": "2",
+    "SkipScore": "no",
+    "TrainCrate": "no",
+    "TruckCrate": "no",
+    "AltHomeCell": "99",
+    "OneTimeOnly": "no",
+    "CarryOverCap": "0",
+    "NewINIFormat": "4",
+    "NextScenario": "",
+    "SkipMapSelect": "no",
+    "CarryOverMoney": "0.000000",
+    "AltNextScenario": "",
+    "MultiplayerOnly": "1",
+    "IceGrowthEnabled": "yes",
+    "VeinGrowthEnabled": "yes",
+    "TiberiumGrowthEnabled": "yes",
+    "IgnoreGlobalAITriggers": "yes",
+    "TiberiumDeathToVisceroid": "no"
+  },
+  "triggers": [
+    {
+      "id": "01000000",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P1,0,1,1,1,0"
+    },
+    {
+      "id": "01000002",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P2,0,1,1,1,0"
+    },
+    {
+      "id": "01000004",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P3",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P3,0,1,1,1,0"
+    },
+    {
+      "id": "01000006",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P4",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P4,0,1,1,1,0"
+    },
+    {
+      "id": "01000008",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P3 Unit",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P3 Unit,0,1,1,1,0"
+    },
+    {
+      "id": "01000010",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CHANGE]/P4 Unit",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CHANGE]/P4 Unit,0,1,1,1,0"
+    },
+    {
+      "id": "01000012",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CASH]/Give P1",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CASH]/Give P1,0,1,1,1,0"
+    },
+    {
+      "id": "01000014",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CASH]/Give P2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CASH]/Give P2,0,1,1,1,0"
+    },
+    {
+      "id": "01000016",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BRIEF1]/1.Establish",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BRIEF1]/1.Establish,0,1,1,1,0"
+    },
+    {
+      "id": "01000018",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BRIEF1]/2.Euro",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BRIEF1]/2.Euro,0,1,1,1,0"
+    },
+    {
+      "id": "01000020",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BRIEF1]/3.Euro 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BRIEF1]/3.Euro 2,0,1,1,1,0"
+    },
+    {
+      "id": "01000022",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BRIEF1]/4.Online",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BRIEF1]/4.Online,0,1,1,1,0"
+    },
+    {
+      "id": "01000024",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BRIEF1]/5.Obj",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BRIEF1]/5.Obj,0,1,1,1,0"
+    },
+    {
+      "id": "01000030",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[LOSE]/Latin",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[LOSE]/Latin,0,1,1,1,0"
+    },
+    {
+      "id": "01000037",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[ATTACK]/1.Destroyers",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[ATTACK]/1.Destroyers,0,1,1,1,0"
+    },
+    {
+      "id": "01000042",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[ATTACK]/2.Rocketeers",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[ATTACK]/2.Rocketeers,0,1,1,1,0"
+    },
+    {
+      "id": "01000044",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[ATTACK]/3.Destroyers",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[ATTACK]/3.Destroyers,0,1,1,1,0"
+    },
+    {
+      "id": "01000046",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[ATTACK]/4.Rocketeers",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[ATTACK]/4.Rocketeers,0,1,1,1,0"
+    },
+    {
+      "id": "01000048",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/About Reinfo",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/About Reinfo,0,1,1,1,0"
+    },
+    {
+      "id": "01000050",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BASIC.TEAMS]",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BASIC.TEAMS],0,1,1,1,0"
+    },
+    {
+      "id": "01000055",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/GrandCans Destroyed",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/GrandCans Destroyed,0,1,1,1,0"
+    },
+    {
+      "id": "01000057",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Ground Reinforcements",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Ground Reinforcements,1,1,1,1,0"
+    },
+    {
+      "id": "01000059",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Change Airports 1",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Change Airports 1,1,1,1,1,0"
+    },
+    {
+      "id": "01000061",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Change Airports 2",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Change Airports 2,1,1,1,1,0"
+    },
+    {
+      "id": "01000067",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Crates",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Crates,0,1,1,1,0"
+    },
+    {
+      "id": "01000074",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[ATTACK]/5. Destroyers Looped",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[ATTACK]/5. Destroyers Looped,0,1,1,1,0"
+    },
+    {
+      "id": "01000079",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Pilots & Mortars",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Pilots & Mortars,1,1,1,1,0"
+    },
+    {
+      "id": "01000098",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BASIC.TEAMS]2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BASIC.TEAMS]2,0,1,1,1,0"
+    },
+    {
+      "id": "01000106",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BREACH]/1. Entered",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BREACH]/1. Entered,0,1,1,1,0"
+    },
+    {
+      "id": "01000111",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BREACH]/3. Paratroopers",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BREACH]/3. Paratroopers,1,1,1,1,0"
+    },
+    {
+      "id": "01000113",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[BREACH]/2. Desolators",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[BREACH]/2. Desolators,1,1,1,1,0"
+    },
+    {
+      "id": "01000128",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Sea Reinfo",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Sea Reinfo,0,1,1,1,0"
+    },
+    {
+      "id": "01000132",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Destroy P3 MCV",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Destroy P3 MCV,0,1,1,1,0"
+    },
+    {
+      "id": "01000135",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[CRATES]/Easy",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[CRATES]/Easy,0,1,1,1,0"
+    },
+    {
+      "id": "01000137",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[SEALS]/Warning SNIPE Hard",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[SEALS]/Warning SNIPE Hard,1,1,1,1,0"
+    },
+    {
+      "id": "01000139",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[SEALS]/Dead Hard",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[SEALS]/Dead Hard,1,1,1,1,0"
+    },
+    {
+      "id": "01000143",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[EASY]/Kill Basic Teams 2",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[EASY]/Kill Basic Teams 2,0,1,1,1,0"
+    },
+    {
+      "id": "01000145",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[EASY]/Kill Naval Attacks",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[EASY]/Kill Naval Attacks,0,1,1,1,0"
+    },
+    {
+      "id": "01000147",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[MEDIUM]/Kill Naval Loop",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[MEDIUM]/Kill Naval Loop,0,1,1,1,0"
+    },
+    {
+      "id": "01000149",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[LOSE]/Airfield",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[LOSE]/Airfield,0,1,1,1,0"
+    },
+    {
+      "id": "01000151",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[TAG]",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[TAG],1,1,1,1,0"
+    },
+    {
+      "id": "01000153",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[WIN] 01",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[WIN] 01,0,1,1,1,0"
+    },
+    {
+      "id": "01000155",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[WIN] 02",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[WIN] 02,1,1,1,1,0"
+    },
+    {
+      "id": "01000157",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[WIN] 03",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[WIN] 03,1,1,1,1,0"
+    },
+    {
+      "id": "01000159",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Destroy P4 MCV",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Destroy P4 MCV,0,1,1,1,0"
+    },
+    {
+      "id": "01000162",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Reveal GrandCannons",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Reveal GrandCannons,0,1,1,1,0"
+    },
+    {
+      "id": "01000164",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Pilots Hint",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Pilots Hint,1,1,1,1,0"
+    },
+    {
+      "id": "01000166",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Mortar Hints",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Mortar Hints,1,1,1,1,0"
+    },
+    {
+      "id": "01000176",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[HARD] Archon GIs",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[HARD] Archon GIs,0,1,1,1,0"
+    },
+    {
+      "id": "01000179",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[LOSE] No Dreadnoughts",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[LOSE] No Dreadnoughts,1,1,1,1,0"
+    },
+    {
+      "id": "01000181",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[LOSE] Fail",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[LOSE] Fail,1,1,1,1,0"
+    },
+    {
+      "id": "01000183",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Kill Driver Fix",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Kill Driver Fix,0,1,1,1,0"
+    },
+    {
+      "id": "01000185",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[OTHER]/Reveal Base Entrances",
+      "disabled": true,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[OTHER]/Reveal Base Entrances,1,1,1,1,0"
+    },
+    {
+      "id": "01000187",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[EGG]/01",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[EGG]/01,0,1,1,1,0"
+    },
+    {
+      "id": "01000189",
+      "house": "UnitedStates",
+      "linked_trigger_id": "<none>",
+      "name": "[EGG]/02",
+      "disabled": false,
+      "easy": true,
+      "medium": true,
+      "hard": true,
+      "unknown": "0",
+      "raw": "UnitedStates,<none>,[EGG]/02,0,1,1,1,0"
+    }
+  ],
+  "events": {
+    "01000000": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000002": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000004": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000006": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000008": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000010": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000012": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000014": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000016": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000018": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "7"
+        ]
+      }
+    ],
+    "01000020": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "14"
+        ]
+      }
+    ],
+    "01000022": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "21"
+        ]
+      }
+    ],
+    "01000024": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "28"
+        ]
+      }
+    ],
+    "01000030": [
+      {
+        "event_index": 0,
+        "event_type": 9,
+        "params": [
+          "0",
+          "4475"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 13,
+        "params": [
+          "0",
+          "10"
+        ]
+      },
+      {
+        "event_index": 2,
+        "event_type": 9,
+        "params": [
+          "0",
+          "4476"
+        ]
+      },
+      {
+        "event_index": 3,
+        "event_type": 37,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000037": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "25"
+        ]
+      }
+    ],
+    "01000042": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "35"
+        ]
+      }
+    ],
+    "01000044": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "90"
+        ]
+      }
+    ],
+    "01000046": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "110"
+        ]
+      }
+    ],
+    "01000048": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "50"
+        ]
+      }
+    ],
+    "01000050": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000055": [
+      {
+        "event_index": 0,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GTGCAN"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 13,
+        "params": [
+          "0",
+          "30"
+        ]
+      }
+    ],
+    "01000057": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "15"
+        ]
+      }
+    ],
+    "01000059": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "10"
+        ]
+      }
+    ],
+    "01000061": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "10"
+        ]
+      }
+    ],
+    "01000067": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000074": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "360"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 60,
+        "params": [
+          "2",
+          "1",
+          "GAYARD"
+        ]
+      }
+    ],
+    "01000079": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "40"
+        ]
+      }
+    ],
+    "01000098": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000106": [
+      {
+        "event_index": 0,
+        "event_type": 1,
+        "params": [
+          "0",
+          "4"
+        ]
+      }
+    ],
+    "01000111": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "210"
+        ]
+      }
+    ],
+    "01000113": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "6"
+        ]
+      }
+    ],
+    "01000128": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "202"
+        ]
+      }
+    ],
+    "01000132": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000135": [
+      {
+        "event_index": 0,
+        "event_type": 27,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000137": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "30"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 27,
+        "params": [
+          "0",
+          "2"
+        ]
+      }
+    ],
+    "01000139": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "15"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GHOST"
+        ]
+      },
+      {
+        "event_index": 2,
+        "event_type": 27,
+        "params": [
+          "0",
+          "2"
+        ]
+      }
+    ],
+    "01000143": [
+      {
+        "event_index": 0,
+        "event_type": 27,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000145": [
+      {
+        "event_index": 0,
+        "event_type": 27,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000147": [
+      {
+        "event_index": 0,
+        "event_type": 27,
+        "params": [
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "01000149": [
+      {
+        "event_index": 0,
+        "event_type": 36,
+        "params": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "CAAIRP"
+        ]
+      }
+    ],
+    "01000151": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "450"
+        ]
+      }
+    ],
+    "01000153": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "5"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GAPOWR"
+        ]
+      },
+      {
+        "event_index": 2,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GAPILE"
+        ]
+      },
+      {
+        "event_index": 3,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GACNST"
+        ]
+      },
+      {
+        "event_index": 4,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GAREFN"
+        ]
+      },
+      {
+        "event_index": 5,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GAWEAP"
+        ]
+      },
+      {
+        "event_index": 6,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GAAIRC"
+        ]
+      },
+      {
+        "event_index": 7,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "GADEPO"
+        ]
+      }
+    ],
+    "01000155": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000157": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "10"
+        ]
+      }
+    ],
+    "01000159": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000162": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "28"
+        ]
+      }
+    ],
+    "01000164": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "30"
+        ]
+      }
+    ],
+    "01000166": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "24"
+        ]
+      }
+    ],
+    "01000176": [
+      {
+        "event_index": 0,
+        "event_type": 27,
+        "params": [
+          "0",
+          "2"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 13,
+        "params": [
+          "0",
+          "3"
+        ]
+      }
+    ],
+    "01000179": [
+      {
+        "event_index": 0,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "DRED"
+        ]
+      },
+      {
+        "event_index": 1,
+        "event_type": 61,
+        "params": [
+          "2",
+          "0",
+          "SWLF"
+        ]
+      }
+    ],
+    "01000181": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "10"
+        ]
+      }
+    ],
+    "01000183": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000185": [
+      {
+        "event_index": 0,
+        "event_type": 13,
+        "params": [
+          "0",
+          "12"
+        ]
+      }
+    ],
+    "01000187": [
+      {
+        "event_index": 0,
+        "event_type": 48,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "01000189": [
+      {
+        "event_index": 0,
+        "event_type": 48,
+        "params": [
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "tags": [
+    {
+      "id": "01000001",
+      "persistence": 0,
+      "name": "[CHANGE]/P1 1",
+      "trigger_id": "01000000",
+      "raw": "0,[CHANGE]/P1 1,01000000"
+    },
+    {
+      "id": "01000003",
+      "persistence": 0,
+      "name": "[CHANGE]/P2 1",
+      "trigger_id": "01000002",
+      "raw": "0,[CHANGE]/P2 1,01000002"
+    },
+    {
+      "id": "01000005",
+      "persistence": 0,
+      "name": "[CHANGE]/P3 1",
+      "trigger_id": "01000004",
+      "raw": "0,[CHANGE]/P3 1,01000004"
+    },
+    {
+      "id": "01000007",
+      "persistence": 0,
+      "name": "[CHANGE]/P4 1",
+      "trigger_id": "01000006",
+      "raw": "0,[CHANGE]/P4 1,01000006"
+    },
+    {
+      "id": "01000009",
+      "persistence": 0,
+      "name": "[CHANGE]/P3 Unit 1",
+      "trigger_id": "01000008",
+      "raw": "0,[CHANGE]/P3 Unit 1,01000008"
+    },
+    {
+      "id": "01000011",
+      "persistence": 0,
+      "name": "[CHANGE]/P4 Unit 1",
+      "trigger_id": "01000010",
+      "raw": "0,[CHANGE]/P4 Unit 1,01000010"
+    },
+    {
+      "id": "01000013",
+      "persistence": 0,
+      "name": "[CASH]/Give P1 1",
+      "trigger_id": "01000012",
+      "raw": "0,[CASH]/Give P1 1,01000012"
+    },
+    {
+      "id": "01000015",
+      "persistence": 0,
+      "name": "[CASH]/Give P2 1",
+      "trigger_id": "01000014",
+      "raw": "0,[CASH]/Give P2 1,01000014"
+    },
+    {
+      "id": "01000017",
+      "persistence": 0,
+      "name": "[BRIEF1]/1.Establish 1",
+      "trigger_id": "01000016",
+      "raw": "0,[BRIEF1]/1.Establish 1,01000016"
+    },
+    {
+      "id": "01000019",
+      "persistence": 0,
+      "name": "[BRIEF1]/2.Euro 1",
+      "trigger_id": "01000018",
+      "raw": "0,[BRIEF1]/2.Euro 1,01000018"
+    },
+    {
+      "id": "01000021",
+      "persistence": 0,
+      "name": "[BRIEF1]/3.Euro 2 1",
+      "trigger_id": "01000020",
+      "raw": "0,[BRIEF1]/3.Euro 2 1,01000020"
+    },
+    {
+      "id": "01000023",
+      "persistence": 0,
+      "name": "[BRIEF1]/4.Online 1",
+      "trigger_id": "01000022",
+      "raw": "0,[BRIEF1]/4.Online 1,01000022"
+    },
+    {
+      "id": "01000025",
+      "persistence": 0,
+      "name": "[BRIEF1]/5.Obj 1",
+      "trigger_id": "01000024",
+      "raw": "0,[BRIEF1]/5.Obj 1,01000024"
+    },
+    {
+      "id": "01000031",
+      "persistence": 0,
+      "name": "[LOSE]/Latin 1",
+      "trigger_id": "01000030",
+      "raw": "0,[LOSE]/Latin 1,01000030"
+    },
+    {
+      "id": "01000038",
+      "persistence": 0,
+      "name": "[ATTACK]/1.Destroyers 1",
+      "trigger_id": "01000037",
+      "raw": "0,[ATTACK]/1.Destroyers 1,01000037"
+    },
+    {
+      "id": "01000043",
+      "persistence": 0,
+      "name": "[ATTACK]/2.Rocketeers 1",
+      "trigger_id": "01000042",
+      "raw": "0,[ATTACK]/2.Rocketeers 1,01000042"
+    },
+    {
+      "id": "01000045",
+      "persistence": 0,
+      "name": "[ATTACK]/3.Destroyers 1",
+      "trigger_id": "01000044",
+      "raw": "0,[ATTACK]/3.Destroyers 1,01000044"
+    },
+    {
+      "id": "01000047",
+      "persistence": 0,
+      "name": "[ATTACK]/4.Rocketeers 1",
+      "trigger_id": "01000046",
+      "raw": "0,[ATTACK]/4.Rocketeers 1,01000046"
+    },
+    {
+      "id": "01000049",
+      "persistence": 0,
+      "name": "[OTHER]/About Reinfo 1",
+      "trigger_id": "01000048",
+      "raw": "0,[OTHER]/About Reinfo 1,01000048"
+    },
+    {
+      "id": "01000051",
+      "persistence": 0,
+      "name": "[BASIC.TEAMS] 1",
+      "trigger_id": "01000050",
+      "raw": "0,[BASIC.TEAMS] 1,01000050"
+    },
+    {
+      "id": "01000056",
+      "persistence": 0,
+      "name": "[OTHER]/GrandCans Destroyed 1",
+      "trigger_id": "01000055",
+      "raw": "0,[OTHER]/GrandCans Destroyed 1,01000055"
+    },
+    {
+      "id": "01000058",
+      "persistence": 0,
+      "name": "[OTHER]/Ground Reinforcements 1",
+      "trigger_id": "01000057",
+      "raw": "0,[OTHER]/Ground Reinforcements 1,01000057"
+    },
+    {
+      "id": "01000060",
+      "persistence": 0,
+      "name": "[OTHER]/Change Airports 1 1",
+      "trigger_id": "01000059",
+      "raw": "0,[OTHER]/Change Airports 1 1,01000059"
+    },
+    {
+      "id": "01000062",
+      "persistence": 0,
+      "name": "[OTHER]/Change Airports 2 1",
+      "trigger_id": "01000061",
+      "raw": "0,[OTHER]/Change Airports 2 1,01000061"
+    },
+    {
+      "id": "01000068",
+      "persistence": 0,
+      "name": "[OTHER]/Crates 1",
+      "trigger_id": "01000067",
+      "raw": "0,[OTHER]/Crates 1,01000067"
+    },
+    {
+      "id": "01000075",
+      "persistence": 2,
+      "name": "[ATTACK]/5. Destroyers Looped 1",
+      "trigger_id": "01000074",
+      "raw": "2,[ATTACK]/5. Destroyers Looped 1,01000074"
+    },
+    {
+      "id": "01000080",
+      "persistence": 0,
+      "name": "[OTHER]/Pilots & Mortars 1",
+      "trigger_id": "01000079",
+      "raw": "0,[OTHER]/Pilots & Mortars 1,01000079"
+    },
+    {
+      "id": "01000099",
+      "persistence": 0,
+      "name": "[BASIC.TEAMS]2 1",
+      "trigger_id": "01000098",
+      "raw": "0,[BASIC.TEAMS]2 1,01000098"
+    },
+    {
+      "id": "01000107",
+      "persistence": 0,
+      "name": "[BREACH]/1. Entered 1",
+      "trigger_id": "01000106",
+      "raw": "0,[BREACH]/1. Entered 1,01000106"
+    },
+    {
+      "id": "01000112",
+      "persistence": 0,
+      "name": "[BREACH]/3. Paratroopers 1",
+      "trigger_id": "01000111",
+      "raw": "0,[BREACH]/3. Paratroopers 1,01000111"
+    },
+    {
+      "id": "01000114",
+      "persistence": 0,
+      "name": "[BREACH]/2. Desolators 1",
+      "trigger_id": "01000113",
+      "raw": "0,[BREACH]/2. Desolators 1,01000113"
+    },
+    {
+      "id": "01000129",
+      "persistence": 0,
+      "name": "[OTHER]/Sea Reinfo 1",
+      "trigger_id": "01000128",
+      "raw": "0,[OTHER]/Sea Reinfo 1,01000128"
+    },
+    {
+      "id": "01000133",
+      "persistence": 0,
+      "name": "[OTHER]/Destroy P3 MCV 1",
+      "trigger_id": "01000132",
+      "raw": "0,[OTHER]/Destroy P3 MCV 1,01000132"
+    },
+    {
+      "id": "01000138",
+      "persistence": 0,
+      "name": "[SEALS]/Warning SNIPE Hard 1",
+      "trigger_id": "01000137",
+      "raw": "0,[SEALS]/Warning SNIPE Hard 1,01000137"
+    },
+    {
+      "id": "01000140",
+      "persistence": 0,
+      "name": "[SEALS]/Dead Hard 1",
+      "trigger_id": "01000139",
+      "raw": "0,[SEALS]/Dead Hard 1,01000139"
+    },
+    {
+      "id": "01000142",
+      "persistence": 0,
+      "name": "[CRATES]/Easy 1",
+      "trigger_id": "01000135",
+      "raw": "0,[CRATES]/Easy 1,01000135"
+    },
+    {
+      "id": "01000144",
+      "persistence": 0,
+      "name": "[EASY]/Kill Basic Teams 2 1",
+      "trigger_id": "01000143",
+      "raw": "0,[EASY]/Kill Basic Teams 2 1,01000143"
+    },
+    {
+      "id": "01000146",
+      "persistence": 0,
+      "name": "[EASY]/Kill Naval Attacks 1",
+      "trigger_id": "01000145",
+      "raw": "0,[EASY]/Kill Naval Attacks 1,01000145"
+    },
+    {
+      "id": "01000148",
+      "persistence": 0,
+      "name": "[MEDIUM]/Kill Naval Loop 1",
+      "trigger_id": "01000147",
+      "raw": "0,[MEDIUM]/Kill Naval Loop 1,01000147"
+    },
+    {
+      "id": "01000150",
+      "persistence": 0,
+      "name": "[LOSE]/Airfield 1",
+      "trigger_id": "01000149",
+      "raw": "0,[LOSE]/Airfield 1,01000149"
+    },
+    {
+      "id": "01000152",
+      "persistence": 2,
+      "name": "[TAG] 1",
+      "trigger_id": "01000151",
+      "raw": "2,[TAG] 1,01000151"
+    },
+    {
+      "id": "01000154",
+      "persistence": 0,
+      "name": "[WIN] 01 1",
+      "trigger_id": "01000153",
+      "raw": "0,[WIN] 01 1,01000153"
+    },
+    {
+      "id": "01000156",
+      "persistence": 2,
+      "name": "[WIN] 02 1",
+      "trigger_id": "01000155",
+      "raw": "2,[WIN] 02 1,01000155"
+    },
+    {
+      "id": "01000158",
+      "persistence": 0,
+      "name": "[WIN] 03 1",
+      "trigger_id": "01000157",
+      "raw": "0,[WIN] 03 1,01000157"
+    },
+    {
+      "id": "01000160",
+      "persistence": 0,
+      "name": "[OTHER]/Destroy P4 MCV 1",
+      "trigger_id": "01000159",
+      "raw": "0,[OTHER]/Destroy P4 MCV 1,01000159"
+    },
+    {
+      "id": "01000163",
+      "persistence": 0,
+      "name": "[OTHER]/Reveal GrandCannons 1",
+      "trigger_id": "01000162",
+      "raw": "0,[OTHER]/Reveal GrandCannons 1,01000162"
+    },
+    {
+      "id": "01000165",
+      "persistence": 0,
+      "name": "[OTHER]/Pilots Hint 1",
+      "trigger_id": "01000164",
+      "raw": "0,[OTHER]/Pilots Hint 1,01000164"
+    },
+    {
+      "id": "01000167",
+      "persistence": 0,
+      "name": "[OTHER]/Mortar Hints 1",
+      "trigger_id": "01000166",
+      "raw": "0,[OTHER]/Mortar Hints 1,01000166"
+    },
+    {
+      "id": "01000177",
+      "persistence": 0,
+      "name": "[HARD] Archon GIs 1",
+      "trigger_id": "01000176",
+      "raw": "0,[HARD] Archon GIs 1,01000176"
+    },
+    {
+      "id": "01000180",
+      "persistence": 0,
+      "name": "[LOSE] No Dreadnoughts 1",
+      "trigger_id": "01000179",
+      "raw": "0,[LOSE] No Dreadnoughts 1,01000179"
+    },
+    {
+      "id": "01000182",
+      "persistence": 0,
+      "name": "[LOSE] Fail 1",
+      "trigger_id": "01000181",
+      "raw": "0,[LOSE] Fail 1,01000181"
+    },
+    {
+      "id": "01000184",
+      "persistence": 0,
+      "name": "[OTHER]/Kill Driver Fix 1",
+      "trigger_id": "01000183",
+      "raw": "0,[OTHER]/Kill Driver Fix 1,01000183"
+    },
+    {
+      "id": "01000186",
+      "persistence": 0,
+      "name": "[OTHER]/Reveal Base Entrances 1",
+      "trigger_id": "01000185",
+      "raw": "0,[OTHER]/Reveal Base Entrances 1,01000185"
+    },
+    {
+      "id": "01000188",
+      "persistence": 0,
+      "name": "[EGG]/01 1",
+      "trigger_id": "01000187",
+      "raw": "0,[EGG]/01 1,01000187"
+    },
+    {
+      "id": "01000190",
+      "persistence": 0,
+      "name": "[EGG]/02 1",
+      "trigger_id": "01000189",
+      "raw": "0,[EGG]/02 1,01000189"
+    }
+  ],
+  "actions": {
+    "01000000": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4475",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000002": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4476",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000004": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4477",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000006": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4478",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000008": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4477",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000010": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4478",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000012": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4475",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 32,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000014": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4476",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 32,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000016": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_EstablishBattlefieldControl",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 46,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 4,
+        "params": [
+          "1",
+          "01000028",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 4,
+        "params": [
+          "1",
+          "01000029",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000018": [
+      {
+        "action_index": 0,
+        "action_type": 17,
+        "params": [
+          "0",
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 48,
+        "params": [
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "I"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE01",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE02",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000020": [
+      {
+        "action_index": 0,
+        "action_type": 48,
+        "params": [
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "J"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 17,
+        "params": [
+          "0",
+          "9",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000022": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_BattleControlOnline",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 112,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "K"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 19,
+        "params": [
+          "7",
+          "CameraSwitch",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 47,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000024": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "Objective",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_NewMissionObjective",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE03",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000151",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000179",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000030": [
+      {
+        "action_index": 0,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000181",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 20,
+        "params": [
+          "8",
+          "Nothing",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000037": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000035",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000036",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000042": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000039",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000041",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000044": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000035",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000036",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000046": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000039",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000041",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000048": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE04",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000185",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000050": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000054",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000071",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000073",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000083",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000085",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000088",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000090",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 7,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000093",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 8,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000095",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 9,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000097",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000055": [
+      {
+        "action_index": 0,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000057",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE05",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000074",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000179",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000057": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_ReinforcementsHaveArrived",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000059",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000061",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000065",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000066",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "X"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "V"
+        ]
+      },
+      {
+        "action_index": 7,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000079",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000059": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4475",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE06",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 56,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000061": [
+      {
+        "action_index": 0,
+        "action_type": 14,
+        "params": [
+          "0",
+          "4476",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000067": [
+      {
+        "action_index": 0,
+        "action_type": 108,
+        "params": [
+          "0",
+          "9",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Z"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 108,
+        "params": [
+          "0",
+          "9",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Y"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "BK"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "BL"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 108,
+        "params": [
+          "0",
+          "14",
+          "0",
+          "0",
+          "0",
+          "0",
+          "BM"
+        ]
+      }
+    ],
+    "01000074": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000035",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000036",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000079": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_ReinforcementsHaveArrived",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 55,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "V"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 55,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "X"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000077",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000078",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE07",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000164",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000098": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000101",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000103",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000105",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000106": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "AirRaidSiren",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000113",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000111": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000117",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000118",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000119",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000120",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000121",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000122",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_EnemyInfantryBattalionDetected",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 7,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000137",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000113": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_ReinforcementsHaveArrived",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "V"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "X"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000109",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000110",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE08",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 27,
+        "params": [
+          "0",
+          "210",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 7,
+        "action_type": 103,
+        "params": [
+          "4",
+          "MISSION:ROLE09",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 8,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000111",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000128": [
+      {
+        "action_index": 0,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_ReinforcementsHaveArrived",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "BJ"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 55,
+        "params": [
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "BH"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000126",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000127",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:P1F",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:P2F",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000132": [
+      {
+        "action_index": 0,
+        "action_type": 4,
+        "params": [
+          "1",
+          "01000131",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000135": [
+      {
+        "action_index": 0,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CA"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CB"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CC"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CD"
+        ]
+      }
+    ],
+    "01000137": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "WarningAlarm",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000136",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000139",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000178",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000139": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE12",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000143": [
+      {
+        "action_index": 0,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000098",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000145": [
+      {
+        "action_index": 0,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000037",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000042",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000044",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000046",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000074",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000147": [
+      {
+        "action_index": 0,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000074",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000149": [
+      {
+        "action_index": 0,
+        "action_type": 57,
+        "params": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000151": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:ROLE03",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000153": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "MISSION:OBJC",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_ObjectiveComplete",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 19,
+        "params": [
+          "7",
+          "ObjectiveComplete",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000151",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000155",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000157",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 6,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000149",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 7,
+        "action_type": 12,
+        "params": [
+          "2",
+          "01000030",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000155": [
+      {
+        "action_index": 0,
+        "action_type": 113,
+        "params": [
+          "0",
+          "4475",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 113,
+        "params": [
+          "0",
+          "4476",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000157": [
+      {
+        "action_index": 0,
+        "action_type": 2,
+        "params": [
+          "0",
+          "4477",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000159": [
+      {
+        "action_index": 0,
+        "action_type": 4,
+        "params": [
+          "1",
+          "01000161",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000162": [
+      {
+        "action_index": 0,
+        "action_type": 17,
+        "params": [
+          "0",
+          "82",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 17,
+        "params": [
+          "0",
+          "83",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 17,
+        "params": [
+          "0",
+          "84",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 17,
+        "params": [
+          "0",
+          "85",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 17,
+        "params": [
+          "0",
+          "86",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 5,
+        "action_type": 17,
+        "params": [
+          "0",
+          "87",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000164": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "mission:role13",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 17,
+        "params": [
+          "0",
+          "88",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 17,
+        "params": [
+          "0",
+          "89",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000166",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000166": [
+      {
+        "action_index": 0,
+        "action_type": 11,
+        "params": [
+          "4",
+          "mission:role14",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000176": [
+      {
+        "action_index": 0,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000169",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000172",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000174",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 7,
+        "params": [
+          "1",
+          "01000175",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000179": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "WarningAlarm",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 21,
+        "params": [
+          "6",
+          "EVA_CriticalUnitLost",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 20,
+        "params": [
+          "8",
+          "Nothing",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 3,
+        "action_type": 11,
+        "params": [
+          "4",
+          "mission:role15",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 4,
+        "action_type": 53,
+        "params": [
+          "2",
+          "01000181",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000181": [
+      {
+        "action_index": 0,
+        "action_type": 1,
+        "params": [
+          "0",
+          "4477",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000183": [
+      {
+        "action_index": 0,
+        "action_type": 147,
+        "params": [
+          "0",
+          "13",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000185": [
+      {
+        "action_index": 0,
+        "action_type": 17,
+        "params": [
+          "0",
+          "95",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 17,
+        "params": [
+          "0",
+          "96",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 2,
+        "action_type": 17,
+        "params": [
+          "0",
+          "97",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      }
+    ],
+    "01000187": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "CoreDestroyed",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CU"
+        ]
+      }
+    ],
+    "01000189": [
+      {
+        "action_index": 0,
+        "action_type": 19,
+        "params": [
+          "7",
+          "CoreDestroyed",
+          "0",
+          "0",
+          "0",
+          "0",
+          "A"
+        ]
+      },
+      {
+        "action_index": 1,
+        "action_type": 108,
+        "params": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "CV"
+        ]
+      }
+    ]
+  },
+  "csf_actions": [
+    {
+      "trigger_id": "01000018",
+      "trigger_name": "[BRIEF1]/2.Euro",
+      "action_index": 2,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE01"
+    },
+    {
+      "trigger_id": "01000018",
+      "trigger_name": "[BRIEF1]/2.Euro",
+      "action_index": 3,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE02"
+    },
+    {
+      "trigger_id": "01000024",
+      "trigger_name": "[BRIEF1]/5.Obj",
+      "action_index": 2,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE03"
+    },
+    {
+      "trigger_id": "01000048",
+      "trigger_name": "[OTHER]/About Reinfo",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE04"
+    },
+    {
+      "trigger_id": "01000055",
+      "trigger_name": "[OTHER]/GrandCans Destroyed",
+      "action_index": 1,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE05"
+    },
+    {
+      "trigger_id": "01000059",
+      "trigger_name": "[OTHER]/Change Airports 1",
+      "action_index": 1,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE06"
+    },
+    {
+      "trigger_id": "01000079",
+      "trigger_name": "[OTHER]/Pilots & Mortars",
+      "action_index": 5,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE07"
+    },
+    {
+      "trigger_id": "01000113",
+      "trigger_name": "[BREACH]/2. Desolators",
+      "action_index": 5,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE08"
+    },
+    {
+      "trigger_id": "01000113",
+      "trigger_name": "[BREACH]/2. Desolators",
+      "action_index": 7,
+      "action_type": 103,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE09"
+    },
+    {
+      "trigger_id": "01000128",
+      "trigger_name": "[OTHER]/Sea Reinfo",
+      "action_index": 5,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:P1F"
+    },
+    {
+      "trigger_id": "01000128",
+      "trigger_name": "[OTHER]/Sea Reinfo",
+      "action_index": 6,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:P2F"
+    },
+    {
+      "trigger_id": "01000137",
+      "trigger_name": "[SEALS]/Warning SNIPE Hard",
+      "action_index": 1,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE10"
+    },
+    {
+      "trigger_id": "01000137",
+      "trigger_name": "[SEALS]/Warning SNIPE Hard",
+      "action_index": 3,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE11"
+    },
+    {
+      "trigger_id": "01000139",
+      "trigger_name": "[SEALS]/Dead Hard",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE12"
+    },
+    {
+      "trigger_id": "01000151",
+      "trigger_name": "[TAG]",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:ROLE03"
+    },
+    {
+      "trigger_id": "01000153",
+      "trigger_name": "[WIN] 01",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "MISSION:OBJC"
+    },
+    {
+      "trigger_id": "01000164",
+      "trigger_name": "[OTHER]/Pilots Hint",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "mission:role13"
+    },
+    {
+      "trigger_id": "01000166",
+      "trigger_name": "[OTHER]/Mortar Hints",
+      "action_index": 0,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "mission:role14"
+    },
+    {
+      "trigger_id": "01000179",
+      "trigger_name": "[LOSE] No Dreadnoughts",
+      "action_index": 3,
+      "action_type": 11,
+      "param1": "4",
+      "csf_key": "mission:role15"
+    }
+  ],
+  "trigger_links": [
+    {
+      "source_trigger_id": "01000024",
+      "source_trigger_name": "[BRIEF1]/5.Obj",
+      "action_index": 3,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000151",
+      "target_trigger_name": "[TAG]"
+    },
+    {
+      "source_trigger_id": "01000024",
+      "source_trigger_name": "[BRIEF1]/5.Obj",
+      "action_index": 4,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000179",
+      "target_trigger_name": "[LOSE] No Dreadnoughts"
+    },
+    {
+      "source_trigger_id": "01000030",
+      "source_trigger_name": "[LOSE]/Latin",
+      "action_index": 0,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000181",
+      "target_trigger_name": "[LOSE] Fail"
+    },
+    {
+      "source_trigger_id": "01000048",
+      "source_trigger_name": "[OTHER]/About Reinfo",
+      "action_index": 1,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000185",
+      "target_trigger_name": "[OTHER]/Reveal Base Entrances"
+    },
+    {
+      "source_trigger_id": "01000055",
+      "source_trigger_name": "[OTHER]/GrandCans Destroyed",
+      "action_index": 0,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000057",
+      "target_trigger_name": "[OTHER]/Ground Reinforcements"
+    },
+    {
+      "source_trigger_id": "01000057",
+      "source_trigger_name": "[OTHER]/Ground Reinforcements",
+      "action_index": 1,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000059",
+      "target_trigger_name": "[OTHER]/Change Airports 1"
+    },
+    {
+      "source_trigger_id": "01000057",
+      "source_trigger_name": "[OTHER]/Ground Reinforcements",
+      "action_index": 2,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000061",
+      "target_trigger_name": "[OTHER]/Change Airports 2"
+    },
+    {
+      "source_trigger_id": "01000057",
+      "source_trigger_name": "[OTHER]/Ground Reinforcements",
+      "action_index": 7,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000079",
+      "target_trigger_name": "[OTHER]/Pilots & Mortars"
+    },
+    {
+      "source_trigger_id": "01000079",
+      "source_trigger_name": "[OTHER]/Pilots & Mortars",
+      "action_index": 6,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000164",
+      "target_trigger_name": "[OTHER]/Pilots Hint"
+    },
+    {
+      "source_trigger_id": "01000106",
+      "source_trigger_name": "[BREACH]/1. Entered",
+      "action_index": 1,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000113",
+      "target_trigger_name": "[BREACH]/2. Desolators"
+    },
+    {
+      "source_trigger_id": "01000111",
+      "source_trigger_name": "[BREACH]/3. Paratroopers",
+      "action_index": 7,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000137",
+      "target_trigger_name": "[SEALS]/Warning SNIPE Hard"
+    },
+    {
+      "source_trigger_id": "01000113",
+      "source_trigger_name": "[BREACH]/2. Desolators",
+      "action_index": 8,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000111",
+      "target_trigger_name": "[BREACH]/3. Paratroopers"
+    },
+    {
+      "source_trigger_id": "01000137",
+      "source_trigger_name": "[SEALS]/Warning SNIPE Hard",
+      "action_index": 4,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000139",
+      "target_trigger_name": "[SEALS]/Dead Hard"
+    },
+    {
+      "source_trigger_id": "01000153",
+      "source_trigger_name": "[WIN] 01",
+      "action_index": 4,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000155",
+      "target_trigger_name": "[WIN] 02"
+    },
+    {
+      "source_trigger_id": "01000153",
+      "source_trigger_name": "[WIN] 01",
+      "action_index": 5,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000157",
+      "target_trigger_name": "[WIN] 03"
+    },
+    {
+      "source_trigger_id": "01000164",
+      "source_trigger_name": "[OTHER]/Pilots Hint",
+      "action_index": 3,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000166",
+      "target_trigger_name": "[OTHER]/Mortar Hints"
+    },
+    {
+      "source_trigger_id": "01000179",
+      "source_trigger_name": "[LOSE] No Dreadnoughts",
+      "action_index": 4,
+      "action_type": 53,
+      "param1": "2",
+      "target_trigger_id": "01000181",
+      "target_trigger_name": "[LOSE] Fail"
+    }
+  ],
+  "trigger_parent_links": [],
+  "stats": {
+    "trigger_count": 55,
+    "event_count": 73,
+    "tag_count": 55,
+    "action_count": 172,
+    "action_11_count": 18,
+    "action_103_count": 1,
+    "action_53_count": 17,
+    "unique_csf_keys_count": 18
+  },
+  "unique_csf_keys": [
+    "MISSION:ROLE01",
+    "MISSION:ROLE02",
+    "MISSION:ROLE03",
+    "MISSION:ROLE04",
+    "MISSION:ROLE05",
+    "MISSION:ROLE06",
+    "MISSION:ROLE07",
+    "MISSION:ROLE08",
+    "MISSION:ROLE09",
+    "MISSION:P1F",
+    "MISSION:P2F",
+    "MISSION:ROLE10",
+    "MISSION:ROLE11",
+    "MISSION:ROLE12",
+    "MISSION:OBJC",
+    "mission:role13",
+    "mission:role14",
+    "mission:role15"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "chapter": 6,
+  "factOps": {
+    "expire": [
+      {
+        "subject": "世界局势",
+        "predicate": "当前时间线"
+      },
+      {
+        "subject": "凯伦·沃森",
+        "predicate": "当前位置与装备状态"
+      },
+      {
+        "subject": "谭雅",
+        "predicate": "当前位置与状态"
+      },
+      {
+        "subject": "谭雅",
+        "predicate": "最新调令（英国联络官通报）"
+      },
+      {
+        "subject": "西格弗里德",
+        "predicate": "当前状态与视野"
+      },
+      {
+        "subject": "安迪",
+        "predicate": "伤势与装备状态"
+      }
+    ],
+    "upsert": [
+      {
+        "subject": "世界局势",
+        "predicate": "当前时间线",
+        "object": "1982年秋：艾恩与茨威破坏马祖里雷达阻滞苏联无人超级天启坦克集群，盟军抢在柏林沦陷前抢运命运科技大学核心硬盘（谭雅断后被俘下落不明）；残部经诺曼底撤至英伦，依托英国长剑防空网、冥卫坦克、海豚与海上防空反舰编队守住英吉利海峡并拦截瞄准伦敦的末枚MIDAS，战事转入两年对峙；日本本土失守且太平洋阵线内裂，友川纪夫着“金翅鸟”在青森摧毁叛军夺取的新型长剑毁灭装甲并带研究资料与忠于阵线的官兵南撤澳洲。"
+      },
+      {
+        "subject": "凯伦·沃森",
+        "predicate": "当前位置与装备状态",
+        "object": "自诺曼底与海峡防线生还，驻泊朴茨茅斯海堤，已接获调往英国试验装甲排试装“圣骑士”新型猎杀坦克的调令；随身仍带着染灰的帆布条与米奇留下的半副备用风镜。"
+      },
+      {
+        "subject": "谭雅",
+        "predicate": "当前位置与状态",
+        "object": "在柏林命运科技大学断后掩护硬盘车队撤离时右大腿外侧被弹片擦伤、防心灵控制脉冲贴片碎裂且耗尽最后C4炸毁路障，遭合围苏军击昏俘获；莫斯科红十字会战俘交换清单上查无其名，对盟军而言下落不明。"
+      },
+      {
+        "subject": "西格弗里德",
+        "predicate": "当前状态与视野",
+        "object": "在柏林合围前经超时空传送撤离，于英吉利海峡一战向盟军交付“冥卫坦克”图纸；回到朴茨茅斯海滨试验室后从柏林硬盘读取记录中发现，爱因斯坦早期超时空仪索引竟在3月8日开战前两周遭第三条未知加密线路悄然复制，且莫斯科战俘清单全无谭雅下落。"
+      },
+      {
+        "subject": "安迪",
+        "predicate": "伤势与装备状态",
+        "object": "戴左缘留有磨掉半截白漆竖条的橄榄绿钢盔，左手腕两英寸伤痕已结淡红新疤，胸袋贴身戴着“一铝一铜”两枚铭牌，扛“POTOMAC”M60；在诺曼底拖回腿部负伤的欧洲下士并在海峡长剑三号地堡并肩作战，现于朴茨茅斯海堤旁与凯伦同喝热咖啡待命。"
+      },
+      {
+        "subject": "友川纪夫",
+        "predicate": "身份与行动状态",
+        "object": "太平洋阵线空中英雄，驾驶“金翅鸟”飞行动力装甲（岚式六连发导弹及不反甲的冰蓝冷光逆温射线）；在青森保存“逆转力场”“暴风雪”与“未来坦克X-0”原型资料，击毁叛军夺走的新型长剑毁灭装甲后率太平洋阵线忠实残部飞赴澳洲，且疑惑于北京秘密协定之下中朝却反常突袭南韩。"
+      }
+    ]
+  },
+  "hookOps": {
+    "upsert": [
+      {
+        "hookId": "hook_v1_tanya_warsaw_decoy",
+        "startChapter": 0,
+        "type": "plot_promise",
+        "status": "progressing",
+        "lastAdvancedChapter": 6,
+        "expectedPayoff": "谭雅柏林被俘两年后获西格弗里德超时空救出，却在Ch 08摩洛哥识破尤里调虎离山伦敦之计",
+        "notes": "Ch 06：谭雅在柏林断后掩护硬盘车队撤离，防心控脉冲贴片碎裂、C4耗尽后遭苏军击昏俘获；莫斯科红十字会战俘清单上完全没有她的名字。",
+        "paysOffInArc": "ch06_to_ch09"
+      },
+      {
+        "hookId": "hook_v1_pf_tokyo_treason",
+        "startChapter": 0,
+        "type": "plot_promise",
+        "status": "progressing",
+        "lastAdvancedChapter": 6,
+        "expectedPayoff": "高桥健二为保前线盟军于库页岛泄密断送仕途，友川纪夫坚守荣誉南撤大洋洲并最终战死于天秤之手",
+        "notes": "Ch 06：日本本土失守、太平洋阵线分裂，友川纪夫在青森摧毁叛军夺取的新型长剑毁灭装甲并携科研备份南撤澳洲；且明知北京与东京有秘密协议却出现中朝反常攻韩之局。",
+        "paysOffInArc": "ch04_to_ch12"
+      },
+      {
+        "hookId": "hook_v1_vandenberg_inside_betrayal",
+        "startChapter": 0,
+        "type": "mystery",
+        "status": "progressing",
+        "lastAdvancedChapter": 6,
+        "expectedPayoff": "揭示范登堡控制室零干扰下内部同步拧断密钥的真凶并非苏联电子战，而是潜伏的心灵军团渗透",
+        "notes": "Ch 06：西格弗里德在柏林抢出的命运科技硬盘日志中发现，爱因斯坦早期超时空仪索引在3月8日开战前两周已被一条既非莫斯科亦非华盛顿的第三方加密通道提前复制；同时谭雅未进莫斯科正规战俘名录。",
+        "paysOffInArc": "ch01_to_ch07"
+      },
+      {
+        "hookId": "hook_v1_andy_eastern_europe_debt",
+        "startChapter": 0,
+        "type": "character_arc",
+        "status": "progressing",
+        "lastAdvancedChapter": 6,
+        "expectedPayoff": "一铝一铜两枚铭牌并置与东欧阳台三秒犹豫旧债，驱使安迪在诺曼底死拉伤兵并在南极带伤死守直至坠入希望角",
+        "notes": "Ch 06：诺曼底泥泞撤退时安迪险些丧命，硬把腿部负伤的欧洲下士拖上最后一艘气垫船，后在英吉利海峡长剑三号地堡与这名下士并肩迎击。",
+        "paysOffInArc": "ch01_to_ch12"
+      },
+      {
+        "hookId": "hook_v1_karen_armor_sacrifice",
+        "startChapter": 0,
+        "type": "character_arc",
+        "status": "progressing",
+        "lastAdvancedChapter": 6,
+        "expectedPayoff": "凯伦从失去214斗牛犬与装填手到换装圣骑士，最终于南极威德尔海/南极点殿后护送悖论引擎而殉职",
+        "notes": "Ch 06：凯伦完成诺曼底撤退掩护并熬过海峡决战，在朴茨茅斯接过英国试验装甲排试装“圣骑士”新型猎杀坦克的新调令。",
+        "paysOffInArc": "ch01_to_ch12"
+      }
+    ],
+    "mention": [
+      "hook_v1_paradox_einstein_dilemma"
+    ],
+    "resolve": [],
+    "defer": []
+  },
+  "newHookCandidates": [],
+  "chapterSummary": {
+    "chapter": 6,
+    "title": "第6章 英伦残照",
+    "characters": "艾恩、茨威、谭雅、西格弗里德、安迪、凯伦·沃森、友川纪夫、英国长剑地堡与海峡编队官兵",
+    "events": "艾恩与茨威潜入马祖里工业区破坏雷达并阻滞苏联无人超级天启坦克集群南下；柏林命运科技大学硬盘抢运战中，西格弗里德超时空撤离，谭雅断后炸毁路障后受伤耗尽C4被俘且未见于莫斯科战俘清单；安迪在诺曼底拖回负伤欧洲下士，英法海空编队与“冥卫坦克”配合长剑防空网守住英吉利海峡并拦截MIDAS；西格弗里德在朴茨茅斯从柏林硬盘发现开战前两周的第三方秘密抄录日志；日本本土陷落之际，友川纪夫着“金翅鸟”在青森击毁叛军夺走的新型长剑毁灭装甲，护送科研备份与太平洋阵线残部南撤澳洲。",
+    "stateChanges": "柏林、法国本土及日本本土陷落，英伦海峡稳固，欧洲战局步入两年对峙期；谭雅被俘后未入莫斯科战俘名录；西格弗里德发现战前超时空索引第三方窃取线索；凯伦接获英国试验装甲排“圣骑士”新型猎杀坦克调令；友川纪夫率太平洋阵线忠实残部南撤澳洲。",
+    "hookActivity": "推进 hook_v1_tanya_warsaw_decoy、hook_v1_pf_tokyo_treason、hook_v1_vandenberg_inside_betrayal、hook_v1_andy_eastern_europe_debt、hook_v1_karen_armor_sacrifice 至 ch06；mention hook_v1_paradox_einstein_dilemma",
+    "mood": "惨烈断后、跨海死守后的沉郁蓄势",
+    "chapterType": "战局总收束与阶段转折章"
+  }
+}
