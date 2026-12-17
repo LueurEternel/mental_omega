@@ -986,7 +986,7 @@ Auditor **不输出任何总分或及格线判断**，只输出绑定精确行�
 
 ---
 
-## 2. [PROTECTED] 当前运行时真值状态（Runtime Truth · lastAppliedChapter=2, projectionVersion=3）
+## 2. [PROTECTED] 当前运行时真值状态（Runtime Truth · lastAppliedChapter=2, projectionVersion=12）
 
 ### 2.1 Active Facts (`runtime/current_state.json`)
 - [马特奥·席尔瓦] 初次登场与随身锚点: 1982年春在德克萨斯州圣安东尼奥首次登场，任莫拉莱斯专属观察手（称其为Jefe），常嚼干古柯叶、钢盔帽衬内夹波哥大旧铜护身符、配12.7毫米穿甲燃烧弹；在北部跑道拾取击毙杜根后退膛落下的1982年阿拉莫黄铜弹壳，后于城郊油站放上油桶盖 (validFrom=2, src=2)

@@ -7,5 +7,5 @@
 | hook_v2_sino_soviet_kashmir_flash | 0 | cross_volume_sync | resolved | 9 | 中苏从鹿儿岛密约破裂到新加坡破局、新疆上海交火，最终莫拉莱斯死于克什米尔最后MIDAS核闪，马特奥携其名牌归队 | Ch 06推进：西藏心灵信标冲突、日本鹿儿岛大川瀑布揭穿中日/太平洋阵线公投旧案密约、滨海边疆区交火与桑坦德撤退（末队野牛艇遭拉丁同盟伏击困守加那利群岛）；克麦罗沃塌方掩体底下的地下钻井车已掘向克什米尔 |
 | hook_v2_boris_poison_and_moon_echo | 0 | mystery | resolved | 10 | 鲍里斯在纽约遭尤里毒杀后，十年后的月球战场上竟然走出携带其声纹的重装克隆改造兵（CBRIS） | Ch 02推进：沃罗宁以折断白海运河香烟与右颈一寸轻点将鲍里斯被害及液氮箱飞往莫斯科真相告知莫拉莱斯，两人结成无声暗线默契 |
 | hook_v2_moon_warning_and_s_hand | 0 | cross_volume_sync | resolved | 11 | 在克里姆林宫击毙尤里两天后红场沦陷，总司令以最后意志向月球发出“千万不要回到莫斯科”遗令 | SOVEND严格同步EPSEND与MO第三间歇期起点 |
-| hook_v2_volkov_chitzkoi_tragedy | 0 | character_arc | resolved | 11 | 沃尔科夫与契特卡伊在西藏夺信标、乌苏里斯克被EMP俘获并剥离敌我识别后，最终于1984莫斯科政变中受尤里死手协议控制，人犬分离或互噬 | Ch 06推进：边境EMP瘫痪俘获后，云茹仅经前胸与左前臂接口强行剥离底层密钥；获救后在远东修理棚右手掌心朝上托着契特卡伊下颌 |
+| hook_v2_volkov_chitzkoi_tragedy | 0 | character_arc | resolved | 11 | 沃尔科夫与契特卡伊在西藏夺信标、乌苏里斯克被EMP俘获并剥离敌我识别后，最终于1984莫斯科政变中受尤里死手协议控制，人犬分离或互噬 | Ch 06推进：边境EMP瘫痪俘获后，云茹仅经前胸与左前臂接口强行剥离底层密钥；获救后在远东修理棚冷峻检修、契特卡伊伺服重启伏于靴侧警戒 |
 | hook_v2_voronin_conscience_price | 0 | character_arc | resolved | 11 | 沃罗宁拒绝虐杀战俘换来清除危机，由雷泽诺夫与库可夫救出后杀回莫斯科，却在SOVEND清醒沦为紫光傀儡 | Ch 05推进：克麦罗沃劳改营勾连父亲矿井旧影，面对内卫联络官求救未轻诺、只问“几口人？”并收下家眷字条 |

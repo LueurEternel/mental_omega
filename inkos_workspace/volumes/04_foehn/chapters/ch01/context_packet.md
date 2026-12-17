@@ -986,7 +986,7 @@ Auditor **不输出任何总分或及格线判断**，只输出绑定精确行�
 
 ---
 
-## 2. [PROTECTED] 当前运行时真值状态（Runtime Truth · lastAppliedChapter=0, projectionVersion=1）
+## 2. [PROTECTED] 当前运行时真值状态（Runtime Truth · lastAppliedChapter=0, projectionVersion=9）
 
 ### 2.1 Active Facts (`runtime/current_state.json`)
 - [世界局势] 起始时间锚点: 1983年阿富汗巴米扬峡谷（第二次大战间歇期；尤里已脱离苏联并开始在亚洲腹地秘密收割心灵实验体） (validFrom=0, src=0)
